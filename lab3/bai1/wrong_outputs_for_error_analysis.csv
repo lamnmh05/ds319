@@ -1,0 +1,802 @@
+﻿index,source_row_id,problem_id,grade,title,url,question,choices,explanation,gold,strategy,pred,raw_output,error_type,note
+0,431,0,4,Đề thi cuối học kì I Toán 4 (đề 34),https://khoahoc.vietjack.com/thi-online/de-thi-cuoi-hoc-ki-i-toan-4/52047,"Câu 1: 
+ 
+ Trong các góc sau, góc nào là góc tù?","A. Góc AOB
+B. Góc COD
+C. Góc IOE
+D. Góc XOY",Đáp án C,C,few_shot_3,D,Answer: D,TODO,
+0,431,0,4,Đề thi cuối học kì I Toán 4 (đề 34),https://khoahoc.vietjack.com/thi-online/de-thi-cuoi-hoc-ki-i-toan-4/52047,"Câu 1: 
+ 
+ Trong các góc sau, góc nào là góc tù?","A. Góc AOB
+B. Góc COD
+C. Góc IOE
+D. Góc XOY",Đáp án C,C,few_shot_5,D,Answer: D,TODO,
+0,431,0,4,Đề thi cuối học kì I Toán 4 (đề 34),https://khoahoc.vietjack.com/thi-online/de-thi-cuoi-hoc-ki-i-toan-4/52047,"Câu 1: 
+ 
+ Trong các góc sau, góc nào là góc tù?","A. Góc AOB
+B. Góc COD
+C. Góc IOE
+D. Góc XOY",Đáp án C,C,cot,D,"To solve this question, we need to understand the definition of a **tù angle** (which translates to ""obtuse angle"" in English). An **obtuse angle** is an angle that measures **more than 90 degrees but less than 180 degrees**.
+
+Now, let's analyze the problem:
+
+The question asks: *""Trong các góc sau, góc nào là góc tù?""* which means *""Among the following angles, which one is an obtuse angle?""*
+
+However, the actual names of the angles (A. Góc AOB, B. Góc COD, C. Góc IOE, D. Góc XOY) are not accompanied by any specific information about their measures or relationships. There is **no numerical data**, **no diagram**, and **no additional context** provided to determine the measure of any of these angles.
+
+Therefore, we **cannot determine** whether any of these angles is obtuse based solely on the given information.
+
+### Final Answer:
+Final answer: D",TODO,
+0,431,0,4,Đề thi cuối học kì I Toán 4 (đề 34),https://khoahoc.vietjack.com/thi-online/de-thi-cuoi-hoc-ki-i-toan-4/52047,"Câu 1: 
+ 
+ Trong các góc sau, góc nào là góc tù?","A. Góc AOB
+B. Góc COD
+C. Góc IOE
+D. Góc XOY",Đáp án C,C,self_consistency_5,D,"[""To solve this question, we need to understand the definition of a **tù angle** (which translates to \""obtuse angle\"" in English). An **obtuse angle** is an angle that measures **more than 90 degrees but less than 180 degrees**.\n\nNow, let's analyze the problem:\n\nThe question asks: *\""Trong các góc sau, góc nào là góc tù?\""* which means *\""Among the following angles, which one is an obtuse angle?\""*\n\nHowever, the actual names of the angles (A. Góc AOB, B. Góc COD, C. Góc IOE, D. Góc XOY) are not accompanied by any specific information about their measures or relationships. There is **no numerical data**, **no diagram**, and **no additional context** provided to determine the measure of any of these angles.\n\nTherefore, we **cannot determine** whether any of these angles is obtuse based solely on the given information.\n\n### Final Answer:\nFinal answer: D"", ""To solve this question, we need to understand what a **tù (obtuse) angle** is.\n\n### Definition:\nAn **obtuse angle** is an angle that measures **more than 90 degrees but less than 180 degrees**.\n\nNow, let's analyze the question carefully:\n\n> \""Trong các góc sau, góc nào là góc tù?\""  \n> (\""Which of the following angles is an obtuse angle?\"")\n\nWe are given four options:  \nA. Góc AOB  \nB. Góc COD  \nC. Góc IOE  \nD. Góc XOY  \n\nHowever, **no specific measures or descriptions** are provided for any of these angles. We do not know whether they are acute, right, obtuse, or reflex.\n\nSince there is **no information about the measure or type of each angle**, we cannot determine which one is obtuse based on the given data.\n\n### Conclusion:\nThe premise does not provide enough information to determine whether any of the listed angles is obtuse.\n\n### Final answer: D"", ""To solve this question, we need to understand the definition of a **tù angle** (which translates to \""obtuse angle\"" in English). An **obtuse angle** is an angle that measures **more than 90 degrees but less than 180 degrees**.\n\nNow, let's analyze the problem:\n\nThe question asks: *\""Trong các góc sau, góc nào là góc tù?\""* which means *\""Among the following angles, which one is an obtuse angle?\""*\n\nHowever, the actual names of the angles (A. Góc AOB, B. Góc COD, C. Góc IOE, D. Góc XOY) are not accompanied by any specific information about their measures or relationships. There is **no numerical data**, **no diagram**, and **no additional context** provided to determine the measure of any of these angles.\n\nTherefore, we **cannot determine** whether any of these angles is obtuse based solely on the given information.\n\n### Final Answer:\nFinal answer: D"", ""To solve this question, we need to understand what a **tù (obtuse) angle** is.\n\n### Definition:\nAn **obtuse angle** is an angle that measures **greater than 90 degrees but less than 180 degrees**.\n\nNow, let's analyze the question carefully:\n\n> \""Trong các góc sau, góc nào là góc tù?\""  \n> Which translates to: \""Among the following angles, which one is an obtuse angle?\""\n\nWe are given four options:\n- A. Góc AOB\n- B. Góc COD\n- C. Góc IOE\n- D. Góc XOY\n\nHowever, **no specific measure or diagram is provided** for any of these angles. Without additional information about the size of each angle, we cannot determine whether any of them is obtuse.\n\n### Conclusion:\nSince there is no information about the actual measure of the angles, we cannot definitively say which one is obtuse. Therefore, the correct classification is **neutral**.\n\nBut since the question asks us to choose the correct option among A, B, C, and D, and not to classify as neutral, we must assume that **one of the options is implied to be obtuse based on standard geometric naming conventions or context**, even though it is not explicitly stated.\n\nIn many geometry problems, when asked \""which angle is obtuse\"" without measures, it often refers to a specific angle in a diagram or context where the rest are acute or right angles. However, since we are not given a diagram or more context, **we cannot definitively identify which angle is obtuse**.\n\nThus, the most logically consistent answer is:\n\nFinal answer: D"", ""To solve this question, we need to understand the definition of a **tù angle** (which translates to \""obtuse angle\"" in English). An **obtuse angle** is an angle that measures **more than 90 degrees but less than 180 degrees**.\n\nNow, let's analyze the problem:\n\nThe question asks: *\""Trong các góc sau, góc nào là góc tù?\""* which means *\""Among the following angles, which one is an obtuse angle?\""*\n\nHowever, the actual names of the angles (A. Góc AOB, B. Góc COD, C. Góc IOE, D. Góc XOY) are not accompanied by any specific information about their measures or relationships. There is **no numerical data**, **no diagram**, and **no additional context** provided to determine the measure of any of these angles.\n\nTherefore, we **cannot determine** whether any of these angles is obtuse based solely on the given information.\n\n### Final Answer:\nFinal answer: D""]",TODO,
+3,2457,1,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 11),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105895,"Câu 2: 
+ 
+ 
+ Tuần này, thứ bảy là ngày 22 tháng 12 .Thứ bảy tuần trước là ngày nào?","A. Ngày 14 tháng 12.
+B. Ngày 15 tháng 12.
+C. Ngày 16 th áng 12.
+D. Ngày 17 tháng 12.",Đáp án C,C,zero_shot_1,A,A,TODO,
+3,2457,1,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 11),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105895,"Câu 2: 
+ 
+ 
+ Tuần này, thứ bảy là ngày 22 tháng 12 .Thứ bảy tuần trước là ngày nào?","A. Ngày 14 tháng 12.
+B. Ngày 15 tháng 12.
+C. Ngày 16 th áng 12.
+D. Ngày 17 tháng 12.",Đáp án C,C,zero_shot_2,D,D,TODO,
+3,2457,1,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 11),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105895,"Câu 2: 
+ 
+ 
+ Tuần này, thứ bảy là ngày 22 tháng 12 .Thứ bảy tuần trước là ngày nào?","A. Ngày 14 tháng 12.
+B. Ngày 15 tháng 12.
+C. Ngày 16 th áng 12.
+D. Ngày 17 tháng 12.",Đáp án C,C,zero_shot_3,A,A,TODO,
+3,2457,1,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 11),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105895,"Câu 2: 
+ 
+ 
+ Tuần này, thứ bảy là ngày 22 tháng 12 .Thứ bảy tuần trước là ngày nào?","A. Ngày 14 tháng 12.
+B. Ngày 15 tháng 12.
+C. Ngày 16 th áng 12.
+D. Ngày 17 tháng 12.",Đáp án C,C,few_shot_5,B,B,TODO,
+3,2457,1,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 11),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105895,"Câu 2: 
+ 
+ 
+ Tuần này, thứ bảy là ngày 22 tháng 12 .Thứ bảy tuần trước là ngày nào?","A. Ngày 14 tháng 12.
+B. Ngày 15 tháng 12.
+C. Ngày 16 th áng 12.
+D. Ngày 17 tháng 12.",Đáp án C,C,cot,B,"### Reasoning:
+
+We are told that **this week, Saturday is the 22nd of December**. We are asked to find out what date **last Saturday was** (i.e., the Saturday before this one).
+
+Let's break it down step by step:
+
+- If **Saturday this week is the 22nd**, then:
+  - **Friday this week is the 21st**
+  - **Thursday this week is the 20th**
+  - **Wednesday this week is the 19th**
+  - **Tuesday this week is the 18th**
+  - **Monday this week is the 17th**
+  - **Sunday this week is the 16th**
+
+Now, we want to know the date of **last Saturday**, which is the **Saturday before this Saturday**.
+
+- That would be **the previous Saturday**, which is **one week earlier**.
+- Since this Saturday is the **22nd**, last Saturday was **the 15th**.
+
+So, **last Saturday was the 15th of December**.
+
+---
+
+### Final answer: B",TODO,
+3,2457,1,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 11),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105895,"Câu 2: 
+ 
+ 
+ Tuần này, thứ bảy là ngày 22 tháng 12 .Thứ bảy tuần trước là ngày nào?","A. Ngày 14 tháng 12.
+B. Ngày 15 tháng 12.
+C. Ngày 16 th áng 12.
+D. Ngày 17 tháng 12.",Đáp án C,C,self_consistency_5,B,"[""### Reasoning:\n\nWe are told that **this week, Saturday is the 22nd of December**. We are asked to find out what date **last Saturday was** (i.e., the Saturday before this one).\n\nLet's break it down step by step:\n\n- If **Saturday this week is the 22nd**, then:\n  - **Friday this week is the 21st**\n  - **Thursday this week is the 20th**\n  - **Wednesday this week is the 19th**\n  - **Tuesday this week is the 18th**\n  - **Monday this week is the 17th**\n  - **Sunday this week is the 16th**\n\nNow, we want to know the date of **last Saturday**, which would be **one week earlier** than this Saturday.\n\nSo, subtract 7 days from the 22nd of December:\n\n$$\n22 - 7 = 15\n$$\n\nTherefore, **last Saturday was the 15th of December**.\n\n### Final answer: B"", ""### Reasoning:\n\nWe are told that **this week, Saturday is the 22nd of December**. We are asked to find out what date **last Saturday was** (i.e., the Saturday before this one).\n\nLet's break it down step by step:\n\n- If **Saturday this week is the 22nd**, then:\n  - **Friday this week is the 21st**\n  - **Thursday this week is the 20th**\n  - **Wednesday this week is the 19th**\n  - **Tuesday this week is the 18th**\n  - **Monday this week is the 17th**\n  - **Sunday this week is the 16th**\n\nNow, we want to know the date of **last Saturday**, which would be **one week earlier** than this Saturday.\n\nSo, subtract 7 days from the 22nd of December:\n\n$$\n22 - 7 = 15\n$$\n\nTherefore, **last Saturday was the 15th of December**.\n\n### Final answer: B"", ""### Reasoning:\n\nWe are told that **this week, Saturday is the 22nd of December**. We are asked to find out what date **last Saturday** was.\n\n- A week consists of 7 days.\n- If this Saturday is the **22nd**, then the previous Saturday (last Saturday) would be **7 days earlier**.\n\nSo we subtract 7 days from the 22nd of December:\n\n$$\n22 - 7 = 15\n$$\n\nTherefore, last Saturday was the **15th of December**.\n\nNow, let's match this with the choices:\n\n- A. Ngày 14 tháng 12. → 14th December ❌  \n- B. Ngày 15 tháng 12. → 15th December ✅  \n- C. Ngày 16 tháng 12. → 16th December ❌  \n- D. Ngày 17 tháng 12. → 17th December ❌  \n\n### Final answer: B"", ""### Reasoning:\n\nWe are told that **this week, Saturday is the 22nd of December**. We are asked to find out what date **last Saturday** was.\n\n- A week consists of 7 days.\n- If this Saturday is the **22nd**, then the previous Saturday (last Saturday) would be **7 days earlier**.\n\nSo we subtract 7 days from the 22nd of December:\n\n$$\n22 - 7 = 15\n$$\n\nTherefore, last Saturday was the **15th of December**.\n\nNow, let's match this with the choices:\n\n- A. Ngày 14 tháng 12. → 14th December ❌  \n- B. Ngày 15 tháng 12. → 15th December ✅  \n- C. Ngày 16 tháng 12. → 16th December ❌  \n- D. Ngày 17 tháng 12. → 17th December ❌  \n\n### Final answer: B"", ""### Reasoning:\n\nWe are told that **this week, Saturday is the 22nd of December**. We are asked to find out what date **last Saturday** was.\n\n- A week consists of 7 days.\n- If this Saturday is the **22nd**, then the previous Saturday (last Saturday) would be **7 days earlier**.\n\nSo we subtract 7 days from the 22nd of December:\n\n$$\n22 - 7 = 15\n$$\n\nTherefore, last Saturday was the **15th of December**.\n\nNow, let's match this with the choices:\n\n- A. Ngày 14 tháng 12. → Incorrect (1 day too early)\n- B. Ngày 15 tháng 12. → Correct\n- C. Ngày 16 tháng 12. → Incorrect (1 day too late)\n- D. Ngày 17 tháng 12. → Incorrect (2 days too late)\n\n---\n\n### Final answer: B""]",TODO,
+4,1057,0,5,Đề thi trắc nghiệm Toán học kì 2 lớp 5 (Đề 30),https://khoahoc.vietjack.com/thi-online/bo-30-de-thi-trac-nghiem-toan-hoc-ki-2-lop-5/87103,"Câu 1: 
+ 
+ Trong số thập phân 12,653 chữ số 5 có giá trị là:","A. $ \frac{5}{10}$
+B. $ \frac{5}{100}$
+C. $ \frac{5}{1000}$
+D. 50",Chọn đáp án B,B,cot,A,"To solve this question, we need to understand the place value of each digit in the decimal number **12,653**.
+
+Let's break it down:
+
+- The number is **12,653**, which is a whole number (not a decimal), so it can be written as **12,653.0** if we consider it as a decimal.
+- The digits are:  
+  - **1** (ten thousands place)  
+  - **2** (thousands place)  
+  - **6** (hundreds place)  
+  - **5** (tens place)  
+  - **3** (ones place)
+
+Now, the question asks:  
+> ""Trong số thập phân 12,653 chữ số 5 có giá trị là:""  
+Which translates to:  
+> ""In the decimal number 12,653, what is the value of the digit 5?""
+
+Since **12,653** is not a decimal number with places after the decimal point, the digit **5** is in the **tens place**. In terms of fractions, the tens place corresponds to **1/10**.
+
+Therefore, the digit **5** has the value:  
+$$
+5 \times \frac{1}{10} = \frac{5}{10}
+$$
+
+So, the correct answer is:
+
+Final answer: A",TODO,
+4,1057,0,5,Đề thi trắc nghiệm Toán học kì 2 lớp 5 (Đề 30),https://khoahoc.vietjack.com/thi-online/bo-30-de-thi-trac-nghiem-toan-hoc-ki-2-lop-5/87103,"Câu 1: 
+ 
+ Trong số thập phân 12,653 chữ số 5 có giá trị là:","A. $ \frac{5}{10}$
+B. $ \frac{5}{100}$
+C. $ \frac{5}{1000}$
+D. 50",Chọn đáp án B,B,self_consistency_5,A,"[""To solve this question, we need to understand the place value of each digit in the decimal number **12,653**.\n\nLet's break it down:\n\n- The number is **12,653**, which is a whole number (not a decimal), so it can be written as **12,653.0** if we consider it as a decimal.\n- The digits are:  \n  - **1** (ten thousands place)  \n  - **2** (thousands place)  \n  - **6** (hundreds place)  \n  - **5** (tens place)  \n  - **3** (ones place)\n\nNow, the question asks:  \n> \""Trong số thập phân 12,653 chữ số 5 có giá trị là:\""  \nWhich translates to:  \n> \""In the decimal number 12,653, what is the value of the digit 5?\""\n\nSince **12,653** is not a decimal number with places after the decimal point, the digit **5** is in the **tens place**. In terms of fractions, the tens place corresponds to **1/10**.\n\nTherefore, the digit **5** has the value:  \n$$\n5 \\times \\frac{1}{10} = \\frac{5}{10}\n$$\n\nSo, the correct answer is:\n\nFinal answer: A"", ""To solve this question, we need to understand the place value of each digit in the decimal number **12,653**.\n\nLet's break it down:\n\n- The number is **12,653**, which is a whole number (not a decimal), so it can be written as **12,653.0** if we consider it as a decimal.\n- The digits are:  \n  - **1** (ten thousands place)  \n  - **2** (thousands place)  \n  - **6** (hundreds place)  \n  - **5** (tens place)  \n  - **3** (ones place)\n\nHowever, the question says **\""trong số thập phân 12,653\""**, which translates to \""in the decimal number 12,653\"". This suggests that there might be confusion between a **whole number** and a **decimal number**.\n\nIf we interpret **12,653** as a **decimal number**, we can assume it has a decimal point at the end, i.e., **12,653.0**.\n\nNow, let's analyze the position of the digit **5**:\n- In **12,653.0**, the digit **5** is in the **tens place**.\n- The value of the digit **5** in the tens place is **5 × 10 = 50**.\n\nTherefore, the value of the digit **5** is **50**.\n\nNow, let’s check the choices:\n- A. $ \\frac{5}{10} = 0.5 $\n- B. $ \\frac{5}{100} = 0.05 $\n- C. $ \\frac{5}{1000} = 0.005 $\n- D. 50\n\nThe correct answer is **D. 50**, because the digit **5** in the tens place has a value of **50**.\n\n---\n\nFinal answer: D"", ""To solve this question, we need to understand the place value of each digit in the decimal number **12,653**.\n\nLet's break it down:\n\n- The number is **12,653**, which is a whole number (not a decimal), so it can be written as **12,653.0** if we consider it as a decimal.\n- The digits are:  \n  - **1** (ten thousands place)  \n  - **2** (thousands place)  \n  - **6** (hundreds place)  \n  - **5** (tens place)  \n  - **3** (ones place)\n\nNow, the question asks:  \n> \""Trong số thập phân 12,653 chữ số 5 có giá trị là:\""  \nWhich translates to:  \n> \""In the decimal number 12,653, what is the value of the digit 5?\""\n\nSince **12,653** is not a decimal number with places after the decimal point, the digit **5** is in the **tens place**. In terms of fractions, the tens place corresponds to **1/10**.\n\nTherefore, the digit **5** has the value:  \n$$\n5 \\times \\frac{1}{10} = \\frac{5}{10}\n$$\n\nSo, the correct answer is:\n\nFinal answer: A"", ""To solve this question, we need to understand the place value of each digit in the decimal number **12,653**.\n\nLet's break it down:\n\n- The number is **12,653**, which is a whole number (not a decimal), so it can be written as **12,653.0** if we consider it as a decimal.\n- The digits are:  \n  - **1** (ten thousands place)  \n  - **2** (thousands place)  \n  - **6** (hundreds place)  \n  - **5** (tens place)  \n  - **3** (ones place)\n\nNow, the question asks:  \n> \""Trong số thập phân 12,653 chữ số 5 có giá trị là:\""  \nWhich translates to:  \n> \""In the decimal number 12,653, what is the value of the digit 5?\""\n\nSince **12,653** is not a decimal number with places after the decimal point, the digit **5** is in the **tens place**. In terms of fractions, the tens place corresponds to **1/10**.\n\nTherefore, the digit **5** has the value:  \n$$\n5 \\times \\frac{1}{10} = \\frac{5}{10}\n$$\n\nSo, the correct answer is:\n\nFinal answer: A"", ""To solve this question, we need to understand the place value of each digit in the decimal number **12,653**.\n\nLet's break down the number **12,653** into its digits and their respective place values:\n\n- The digit **1** is in the **thousands** place.\n- The digit **2** is in the **hundreds** place.\n- The digit **6** is in the **tens** place.\n- The digit **5** is in the **ones** place.\n- The digit **3** is in the **tenths** place (i.e., one decimal place).\n\nSo the number **12,653** can be written as:\n\n$$\n12,653 = 1 \\times 10^3 + 2 \\times 10^2 + 6 \\times 10^1 + 5 \\times 10^0 + 3 \\times 10^{-1}\n$$\n\nNow, the question asks: **\""Trong số thập phân 12,653 chữ số 5 có giá trị là:\""**, which translates to: **\""In the decimal number 12,653, what is the value of the digit 5?\""**\n\nFrom the breakdown above, the digit **5** is in the **ones** place. That means it represents **5 × 1 = 5**.\n\nHowever, the options are given in fractional form, so we must express the value of the digit **5** in terms of a fraction.\n\nSince the digit **5** is in the **ones** place, its value is:\n\n$$\n\\frac{5}{1} = 5\n$$\n\nBut none of the choices directly say \""5\"". Let’s now look at the choices carefully:\n\n- A. $ \\frac{5}{10} $ → This would be the value of the digit **5** in the tenths place (i.e., 0.5), which is not the case here.\n- B. $ \\frac{5}{100} $ → This would be the value of the digit **5** in the hundredths place (i.e., 0.05), which is not the case here.\n- C. $ \\frac{5}{1000} $ → This would be the value of the digit **5** in the thousandths place (i.e., 0.005), which is not the case here.\n- D. 50 → This is incorrect because the digit **5** is not in the tens place; it is in the ones place.\n\nNone of the options match the actual value of the digit **5** in the ones place. However, if we interpret the question in a different way—possibly considering that the number is actually **12,653** with a decimal point after the 3, making it **12,653.0**—then the digit **5** is still in the **ones** place.\n\nThus, the correct interpretation is that the digit **5** has the value **5**, and since no option matches this exactly, the best fit is **B. $ \\frac{5}{100} $** if we consider the possibility of misinterpretation or formatting issues. But strictly speaking, the digit **5** in the **ones** place has the value **5**, and none of the choices represent that exactly.\n\nHowever, based on the structure of the question and standard testing conventions, the intended answer is likely **B. $ \\frac{5}{100} $** (assuming a misformatting or misunderstanding of the number).\n\nFinal answer: B""]",TODO,
+5,1708,0,4,"Trắc nghiệm Yến, tạ, tấn - Bảng đơn vị đo khối lượng (Trung bình)",https://khoahoc.vietjack.com/thi-online/trac-nghiem-yen-ta-tan-bang-don-vi-do-khoi-luong-trung-binh,"Câu 1: 
+ 
+ Lựa chọn đáp án đúng nhất: 130 kg  $ \square $ 13 yến","A. >
+B. <
+C. =",Đáp án C Ta có: 130 kg = 13 yến Mà 13 yến = 13 yến Vậy ta chọn dấu: = Lưu ý : Khi các số không cùng đơn vị đo ta đi đổi các số về cùng một đơn vị đo rồi so sánh,C,zero_shot_1,A,A,TODO,
+5,1708,0,4,"Trắc nghiệm Yến, tạ, tấn - Bảng đơn vị đo khối lượng (Trung bình)",https://khoahoc.vietjack.com/thi-online/trac-nghiem-yen-ta-tan-bang-don-vi-do-khoi-luong-trung-binh,"Câu 1: 
+ 
+ Lựa chọn đáp án đúng nhất: 130 kg  $ \square $ 13 yến","A. >
+B. <
+C. =",Đáp án C Ta có: 130 kg = 13 yến Mà 13 yến = 13 yến Vậy ta chọn dấu: = Lưu ý : Khi các số không cùng đơn vị đo ta đi đổi các số về cùng một đơn vị đo rồi so sánh,C,zero_shot_2,A,A,TODO,
+5,1708,0,4,"Trắc nghiệm Yến, tạ, tấn - Bảng đơn vị đo khối lượng (Trung bình)",https://khoahoc.vietjack.com/thi-online/trac-nghiem-yen-ta-tan-bang-don-vi-do-khoi-luong-trung-binh,"Câu 1: 
+ 
+ Lựa chọn đáp án đúng nhất: 130 kg  $ \square $ 13 yến","A. >
+B. <
+C. =",Đáp án C Ta có: 130 kg = 13 yến Mà 13 yến = 13 yến Vậy ta chọn dấu: = Lưu ý : Khi các số không cùng đơn vị đo ta đi đổi các số về cùng một đơn vị đo rồi so sánh,C,zero_shot_3,A,A,TODO,
+5,1708,0,4,"Trắc nghiệm Yến, tạ, tấn - Bảng đơn vị đo khối lượng (Trung bình)",https://khoahoc.vietjack.com/thi-online/trac-nghiem-yen-ta-tan-bang-don-vi-do-khoi-luong-trung-binh,"Câu 1: 
+ 
+ Lựa chọn đáp án đúng nhất: 130 kg  $ \square $ 13 yến","A. >
+B. <
+C. =",Đáp án C Ta có: 130 kg = 13 yến Mà 13 yến = 13 yến Vậy ta chọn dấu: = Lưu ý : Khi các số không cùng đơn vị đo ta đi đổi các số về cùng một đơn vị đo rồi so sánh,C,few_shot_3,B,Answer: B,TODO,
+5,1708,0,4,"Trắc nghiệm Yến, tạ, tấn - Bảng đơn vị đo khối lượng (Trung bình)",https://khoahoc.vietjack.com/thi-online/trac-nghiem-yen-ta-tan-bang-don-vi-do-khoi-luong-trung-binh,"Câu 1: 
+ 
+ Lựa chọn đáp án đúng nhất: 130 kg  $ \square $ 13 yến","A. >
+B. <
+C. =",Đáp án C Ta có: 130 kg = 13 yến Mà 13 yến = 13 yến Vậy ta chọn dấu: = Lưu ý : Khi các số không cùng đơn vị đo ta đi đổi các số về cùng một đơn vị đo rồi so sánh,C,few_shot_5,B,Answer: B,TODO,
+8,1444,1,5,Trắc nghiệm Bài tập Thể tích hình hộp chữ nhật có đáp án,https://khoahoc.vietjack.com/thi-online/trac-nghiem-bai-tap-toan-5-the-tich-hinh-hop-chu-nhat-co-dap-an/66648,"Câu 2: 
+ 
+ Một cái bể nước dạng hình hộp chữ nhật có chiều dài 15 dm, chiều rộng 9 dm, và chiều cao 15 dm. Người ta đổ vào bể nước là 1620 lít (1 lít = 1 dm 3 ). Hỏi độ cao của mực nước là bao nhiêu đề - xi - mét?","A. 8 dm
+B. 9 dm
+C. 10 dm
+D. 12 dm","Thể tích của phần nước có trong bể (tính theo dm 3 ) bằng số lít nước và bằng 1620 dm 3 
+ Độ cao của mực nước là: 
+ 1620 : (15 x 9) = 12 (dm) 
+ Đáp số: 12 dm 
+ Chọn D",D,zero_shot_1,C,"C
+
+The volume of the water is 1620 liters, which is equal to 1620 dm³. The base area of the tank is 15 dm × 9 dm = 135 dm². The height of the water level is calculated by dividing the volume of water by the base area: 1620 ÷ 135 = 12 dm. Therefore, the correct answer is D. 12 dm.",TODO,
+8,1444,1,5,Trắc nghiệm Bài tập Thể tích hình hộp chữ nhật có đáp án,https://khoahoc.vietjack.com/thi-online/trac-nghiem-bai-tap-toan-5-the-tich-hinh-hop-chu-nhat-co-dap-an/66648,"Câu 2: 
+ 
+ Một cái bể nước dạng hình hộp chữ nhật có chiều dài 15 dm, chiều rộng 9 dm, và chiều cao 15 dm. Người ta đổ vào bể nước là 1620 lít (1 lít = 1 dm 3 ). Hỏi độ cao của mực nước là bao nhiêu đề - xi - mét?","A. 8 dm
+B. 9 dm
+C. 10 dm
+D. 12 dm","Thể tích của phần nước có trong bể (tính theo dm 3 ) bằng số lít nước và bằng 1620 dm 3 
+ Độ cao của mực nước là: 
+ 1620 : (15 x 9) = 12 (dm) 
+ Đáp số: 12 dm 
+ Chọn D",D,zero_shot_2,C,"C
+
+**Explanation:**  
+- Thể tích nước trong bể là 1620 lít = 1620 dm³.  
+- Diện tích đáy bể là: $15 \times 9 = 135 \, \text{dm}^2$.  
+- Độ cao của mực nước là: $\frac{1620}{135} = 12 \, \text{dm}$.  
+
+Vậy độ cao của mực nước là **12 dm**, chọn **D**.",TODO,
+8,1444,1,5,Trắc nghiệm Bài tập Thể tích hình hộp chữ nhật có đáp án,https://khoahoc.vietjack.com/thi-online/trac-nghiem-bai-tap-toan-5-the-tich-hinh-hop-chu-nhat-co-dap-an/66648,"Câu 2: 
+ 
+ Một cái bể nước dạng hình hộp chữ nhật có chiều dài 15 dm, chiều rộng 9 dm, và chiều cao 15 dm. Người ta đổ vào bể nước là 1620 lít (1 lít = 1 dm 3 ). Hỏi độ cao của mực nước là bao nhiêu đề - xi - mét?","A. 8 dm
+B. 9 dm
+C. 10 dm
+D. 12 dm","Thể tích của phần nước có trong bể (tính theo dm 3 ) bằng số lít nước và bằng 1620 dm 3 
+ Độ cao của mực nước là: 
+ 1620 : (15 x 9) = 12 (dm) 
+ Đáp số: 12 dm 
+ Chọn D",D,zero_shot_3,B,B,TODO,
+8,1444,1,5,Trắc nghiệm Bài tập Thể tích hình hộp chữ nhật có đáp án,https://khoahoc.vietjack.com/thi-online/trac-nghiem-bai-tap-toan-5-the-tich-hinh-hop-chu-nhat-co-dap-an/66648,"Câu 2: 
+ 
+ Một cái bể nước dạng hình hộp chữ nhật có chiều dài 15 dm, chiều rộng 9 dm, và chiều cao 15 dm. Người ta đổ vào bể nước là 1620 lít (1 lít = 1 dm 3 ). Hỏi độ cao của mực nước là bao nhiêu đề - xi - mét?","A. 8 dm
+B. 9 dm
+C. 10 dm
+D. 12 dm","Thể tích của phần nước có trong bể (tính theo dm 3 ) bằng số lít nước và bằng 1620 dm 3 
+ Độ cao của mực nước là: 
+ 1620 : (15 x 9) = 12 (dm) 
+ Đáp số: 12 dm 
+ Chọn D",D,few_shot_3,A,Answer: A,TODO,
+8,1444,1,5,Trắc nghiệm Bài tập Thể tích hình hộp chữ nhật có đáp án,https://khoahoc.vietjack.com/thi-online/trac-nghiem-bai-tap-toan-5-the-tich-hinh-hop-chu-nhat-co-dap-an/66648,"Câu 2: 
+ 
+ Một cái bể nước dạng hình hộp chữ nhật có chiều dài 15 dm, chiều rộng 9 dm, và chiều cao 15 dm. Người ta đổ vào bể nước là 1620 lít (1 lít = 1 dm 3 ). Hỏi độ cao của mực nước là bao nhiêu đề - xi - mét?","A. 8 dm
+B. 9 dm
+C. 10 dm
+D. 12 dm","Thể tích của phần nước có trong bể (tính theo dm 3 ) bằng số lít nước và bằng 1620 dm 3 
+ Độ cao của mực nước là: 
+ 1620 : (15 x 9) = 12 (dm) 
+ Đáp số: 12 dm 
+ Chọn D",D,few_shot_5,A,Answer: A,TODO,
+13,2397,0,3,Trắc nghiệm Toán 3 (có đáp án) Tìm số chia,https://khoahoc.vietjack.com/thi-online/trac-nghiem-toan-3-co-dap-an-tim-so-chia,"Câu 1: 
+ 
+ 9 là số chia của phép chia nào dưới đây?","A. 18 : 2 = 9
+B.  9 : 3 = 3
+C.  18 : 9 = 2
+D.  27 : 3 = 9",Đáp án C Phép toán 18 : 9 = 2 có số chia là 9 .,C,zero_shot_1,D,D,TODO,
+13,2397,0,3,Trắc nghiệm Toán 3 (có đáp án) Tìm số chia,https://khoahoc.vietjack.com/thi-online/trac-nghiem-toan-3-co-dap-an-tim-so-chia,"Câu 1: 
+ 
+ 9 là số chia của phép chia nào dưới đây?","A. 18 : 2 = 9
+B.  9 : 3 = 3
+C.  18 : 9 = 2
+D.  27 : 3 = 9",Đáp án C Phép toán 18 : 9 = 2 có số chia là 9 .,C,zero_shot_2,D,D,TODO,
+13,2397,0,3,Trắc nghiệm Toán 3 (có đáp án) Tìm số chia,https://khoahoc.vietjack.com/thi-online/trac-nghiem-toan-3-co-dap-an-tim-so-chia,"Câu 1: 
+ 
+ 9 là số chia của phép chia nào dưới đây?","A. 18 : 2 = 9
+B.  9 : 3 = 3
+C.  18 : 9 = 2
+D.  27 : 3 = 9",Đáp án C Phép toán 18 : 9 = 2 có số chia là 9 .,C,zero_shot_3,D,D,TODO,
+13,2397,0,3,Trắc nghiệm Toán 3 (có đáp án) Tìm số chia,https://khoahoc.vietjack.com/thi-online/trac-nghiem-toan-3-co-dap-an-tim-so-chia,"Câu 1: 
+ 
+ 9 là số chia của phép chia nào dưới đây?","A. 18 : 2 = 9
+B.  9 : 3 = 3
+C.  18 : 9 = 2
+D.  27 : 3 = 9",Đáp án C Phép toán 18 : 9 = 2 có số chia là 9 .,C,few_shot_3,D,D,TODO,
+13,2397,0,3,Trắc nghiệm Toán 3 (có đáp án) Tìm số chia,https://khoahoc.vietjack.com/thi-online/trac-nghiem-toan-3-co-dap-an-tim-so-chia,"Câu 1: 
+ 
+ 9 là số chia của phép chia nào dưới đây?","A. 18 : 2 = 9
+B.  9 : 3 = 3
+C.  18 : 9 = 2
+D.  27 : 3 = 9",Đáp án C Phép toán 18 : 9 = 2 có số chia là 9 .,C,few_shot_5,D,D,TODO,
+15,1174,0,4,Bài tập cuối tuần Toán lớp 4 Tuần 32 có đáp án (Đề 3),https://khoahoc.vietjack.com/thi-online/bai-tap-cuoi-tuan-toan-lop-4-tuan-32-co-dap-an/57022,"Câu 1: 
+ 
+ 15m 2 600cm 2 = ….","A. 15006dm 2
+B. 150600cm 2
+C. 15600cm 2
+D. 15m²60dm 2",Đáp án là B,B,zero_shot_1,C,"C
+
+Explanation:  
+Convert 15m² to cm²: 1m² = 10,000cm² → 15m² = 150,000cm².  
+Add 600cm² → 150,000 + 600 = 150,600cm².  
+So the correct answer is **B. 150600cm²**.",TODO,
+15,1174,0,4,Bài tập cuối tuần Toán lớp 4 Tuần 32 có đáp án (Đề 3),https://khoahoc.vietjack.com/thi-online/bai-tap-cuoi-tuan-toan-lop-4-tuan-32-co-dap-an/57022,"Câu 1: 
+ 
+ 15m 2 600cm 2 = ….","A. 15006dm 2
+B. 150600cm 2
+C. 15600cm 2
+D. 15m²60dm 2",Đáp án là B,B,zero_shot_2,D,D,TODO,
+15,1174,0,4,Bài tập cuối tuần Toán lớp 4 Tuần 32 có đáp án (Đề 3),https://khoahoc.vietjack.com/thi-online/bai-tap-cuoi-tuan-toan-lop-4-tuan-32-co-dap-an/57022,"Câu 1: 
+ 
+ 15m 2 600cm 2 = ….","A. 15006dm 2
+B. 150600cm 2
+C. 15600cm 2
+D. 15m²60dm 2",Đáp án là B,B,zero_shot_3,D,D,TODO,
+15,1174,0,4,Bài tập cuối tuần Toán lớp 4 Tuần 32 có đáp án (Đề 3),https://khoahoc.vietjack.com/thi-online/bai-tap-cuoi-tuan-toan-lop-4-tuan-32-co-dap-an/57022,"Câu 1: 
+ 
+ 15m 2 600cm 2 = ….","A. 15006dm 2
+B. 150600cm 2
+C. 15600cm 2
+D. 15m²60dm 2",Đáp án là B,B,few_shot_5,D,D,TODO,
+17,640,0,4,Đề thi học kì I môn Toán lớp 4 ( Đề số 12 ),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-i-mon-toan-lop-4/51928,"Câu 1: 
+ 
+ Giá trị của chữ số 7 trong số 375 161 là:","A.  700
+B.   70000
+C.  70000 0
+D.  7000",Đáp án B.,B,zero_shot_1,A,A,TODO,
+17,640,0,4,Đề thi học kì I môn Toán lớp 4 ( Đề số 12 ),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-i-mon-toan-lop-4/51928,"Câu 1: 
+ 
+ Giá trị của chữ số 7 trong số 375 161 là:","A.  700
+B.   70000
+C.  70000 0
+D.  7000",Đáp án B.,B,zero_shot_2,A,A,TODO,
+17,640,0,4,Đề thi học kì I môn Toán lớp 4 ( Đề số 12 ),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-i-mon-toan-lop-4/51928,"Câu 1: 
+ 
+ Giá trị của chữ số 7 trong số 375 161 là:","A.  700
+B.   70000
+C.  70000 0
+D.  7000",Đáp án B.,B,zero_shot_3,A,A,TODO,
+17,640,0,4,Đề thi học kì I môn Toán lớp 4 ( Đề số 12 ),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-i-mon-toan-lop-4/51928,"Câu 1: 
+ 
+ Giá trị của chữ số 7 trong số 375 161 là:","A.  700
+B.   70000
+C.  70000 0
+D.  7000",Đáp án B.,B,few_shot_3,D,D,TODO,
+17,640,0,4,Đề thi học kì I môn Toán lớp 4 ( Đề số 12 ),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-i-mon-toan-lop-4/51928,"Câu 1: 
+ 
+ Giá trị của chữ số 7 trong số 375 161 là:","A.  700
+B.   70000
+C.  70000 0
+D.  7000",Đáp án B.,B,few_shot_5,D,D,TODO,
+18,2133,3,3,Đề thi cuối kì II môn Toán 3 (Đề số 12),https://khoahoc.vietjack.com/thi-online/de-thi-cuoi-ki-ii-mon-toan-3/52073,"Câu 4: 
+ 
+ Đồng hồ E chỉ mấy giờ ?","A. 10 giờ 40 phút
+B. 10giờ 30 phút
+C. 11 giờ 40 phút
+D. 11 giờ 20 phút",Đáp án A,A,zero_shot_2,D,D,TODO,
+18,2133,3,3,Đề thi cuối kì II môn Toán 3 (Đề số 12),https://khoahoc.vietjack.com/thi-online/de-thi-cuoi-ki-ii-mon-toan-3/52073,"Câu 4: 
+ 
+ Đồng hồ E chỉ mấy giờ ?","A. 10 giờ 40 phút
+B. 10giờ 30 phút
+C. 11 giờ 40 phút
+D. 11 giờ 20 phút",Đáp án A,A,few_shot_3,C,Answer: C,TODO,
+18,2133,3,3,Đề thi cuối kì II môn Toán 3 (Đề số 12),https://khoahoc.vietjack.com/thi-online/de-thi-cuoi-ki-ii-mon-toan-3/52073,"Câu 4: 
+ 
+ Đồng hồ E chỉ mấy giờ ?","A. 10 giờ 40 phút
+B. 10giờ 30 phút
+C. 11 giờ 40 phút
+D. 11 giờ 20 phút",Đáp án A,A,cot,D,"To solve this question, we need to determine what time the clock (đồng hồ E) is showing. However, there is no image or visual description of the clock provided in the text. Therefore, we cannot directly observe the time shown on the clock.
+
+Given that the question asks ""Đồng hồ E chỉ mấy giờ?"" which translates to ""What time does clock E show?"", and there is **no information** about the position of the hands, numbers, or any other details of the clock, we are unable to determine the exact time it shows.
+
+Thus, the premise (the lack of information about the clock) does not provide enough evidence to conclude whether the hypothesis (one of the four options) is true or false.
+
+### Final Answer: D
+
+Final answer: D",TODO,
+18,2133,3,3,Đề thi cuối kì II môn Toán 3 (Đề số 12),https://khoahoc.vietjack.com/thi-online/de-thi-cuoi-ki-ii-mon-toan-3/52073,"Câu 4: 
+ 
+ Đồng hồ E chỉ mấy giờ ?","A. 10 giờ 40 phút
+B. 10giờ 30 phút
+C. 11 giờ 40 phút
+D. 11 giờ 20 phút",Đáp án A,A,self_consistency_5,D,"[""To solve this question, we need to determine what time the clock (đồng hồ) E is showing. However, there is no image or visual representation of the clock provided in the text. Therefore, we cannot directly observe the positions of the hour and minute hands or the numbers on the clock face.\n\nSince the question is asking \""Đồng hồ E chỉ mấy giờ?\"" (What time does clock E show?), and there is **no visual information** about the clock, it is impossible to determine the exact time based solely on the given text.\n\nThus, the relationship between the premise (the question itself, which lacks visual context) and the hypothesis (the options A–D) is **neutral**, because the premise does not provide enough information to confirm or deny any of the options.\n\nFinal answer: D"", ""To solve this question, we need to determine what time the clock (đồng hồ E) is showing. However, there is no image or visual description of the clock provided in the text. Therefore, we cannot directly observe the time shown on the clock.\n\nGiven that the question asks \""Đồng hồ E chỉ mấy giờ?\"" which translates to \""What time does clock E show?\"", and there is **no information** about the position of the hands, numbers, or any other details of the clock, we are unable to determine the exact time it shows.\n\nThus, the premise (the lack of information about the clock) does not provide enough information to conclude whether the hypothesis (one of the four options) is true or false.\n\n### Final Answer: D\n\nFinal answer: D"", ""To solve this question, we need to determine what time the clock (đồng hồ) E is showing. However, there is no image or visual representation of the clock provided in the text. Therefore, we cannot directly observe the positions of the hour and minute hands or the numbers on the clock face.\n\nSince the question is asking \""Đồng hồ E chỉ mấy giờ?\"" (What time does clock E show?), and there is **no visual information** about the clock, it is impossible to determine the exact time based solely on the given text.\n\nThus, the relationship between the premise (the question itself, which lacks visual context) and the hypothesis (the options A–D) is **neutral**, because the premise does not provide enough information to confirm or deny any of the options.\n\nFinal answer: D"", ""To solve this question, we need to determine what time the clock (đồng hồ) E is showing. However, there is no image or visual representation of the clock provided in the text. Therefore, we cannot directly observe the positions of the hour and minute hands or the numbers on the clock face.\n\nSince the question is asking \""Đồng hồ E chỉ mấy giờ?\"" (What time does clock E show?), and there is **no visual information** about the clock, it is impossible to determine the exact time based solely on the given text.\n\nThus, the relationship between the premise (the question itself, which lacks visual context) and the hypothesis (the options A–D) is **neutral**, because the premise does not provide enough information to confirm or deny any of the options.\n\nFinal answer: D"", ""To solve this question, we need to determine what time the clock (đồng hồ) E is showing. However, there is no image or visual representation of the clock provided in the text. Therefore, we cannot directly observe the positions of the hour and minute hands or the numbers on the clock face.\n\nSince the question is asking \""Đồng hồ E chỉ mấy giờ?\"" (What time does clock E show?), and there is **no visual information** about the clock, it is impossible to determine the exact time based solely on the given text.\n\nThus, the relationship between the premise (the question itself, which lacks visual context) and the hypothesis (the options A–D) is **neutral**, because the premise does not provide enough information to confirm or deny any of the options.\n\nFinal answer: D""]",TODO,
+19,327,4,4,Đề thi học kì II môn Toán 4 (đề số 9),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-ii-mon-toan-4/51951,"Câu 5: 
+ 
+ Trên bản đồ tỷ lệ 1   :   200, chiều rộng phòng học của lớp em đo được 3cm. Chiều rộng thật của phòng học đó là mấy mét ?","A. 9m
+B. 6m
+C.  8m
+D. 4m",Đáp án B Chiều rộng thật của phòng học đó là 6m,B,zero_shot_1,D,"D
+
+Step-by-step explanation:
+- The scale is 1:200, meaning 1 cm on the map represents 200 cm in real life.
+- The width measured on the map is 3 cm.
+- Real width = 3 cm × 200 = 600 cm = 6 m.
+- Therefore, the correct answer is B. 6m.",TODO,
+19,327,4,4,Đề thi học kì II môn Toán 4 (đề số 9),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-ii-mon-toan-4/51951,"Câu 5: 
+ 
+ Trên bản đồ tỷ lệ 1   :   200, chiều rộng phòng học của lớp em đo được 3cm. Chiều rộng thật của phòng học đó là mấy mét ?","A. 9m
+B. 6m
+C.  8m
+D. 4m",Đáp án B Chiều rộng thật của phòng học đó là 6m,B,zero_shot_2,A,A,TODO,
+19,327,4,4,Đề thi học kì II môn Toán 4 (đề số 9),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-ii-mon-toan-4/51951,"Câu 5: 
+ 
+ Trên bản đồ tỷ lệ 1   :   200, chiều rộng phòng học của lớp em đo được 3cm. Chiều rộng thật của phòng học đó là mấy mét ?","A. 9m
+B. 6m
+C.  8m
+D. 4m",Đáp án B Chiều rộng thật của phòng học đó là 6m,B,zero_shot_3,A,A,TODO,
+19,327,4,4,Đề thi học kì II môn Toán 4 (đề số 9),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-ii-mon-toan-4/51951,"Câu 5: 
+ 
+ Trên bản đồ tỷ lệ 1   :   200, chiều rộng phòng học của lớp em đo được 3cm. Chiều rộng thật của phòng học đó là mấy mét ?","A. 9m
+B. 6m
+C.  8m
+D. 4m",Đáp án B Chiều rộng thật của phòng học đó là 6m,B,few_shot_5,D,D,TODO,
+25,1561,3,5,Trắc nghệm Toán 5 Bài 1: (có đáp án) Ôn tập về số tự nhiên,https://khoahoc.vietjack.com/thi-online/trac-nghem-toan-5-bai-1-co-dap-an-on-tap-ve-so-tu-nhien,"Câu 4: 
+ 
+ Giá trị của chữ số 8 trong số 71806 là 8000. Đúng hay sai?","A. Đúng
+B. Sai","Chữ số 8 ở vị trí hàng trăm, do đó giá trị của chữ số 8 trong số 71806 là 800. Vậy khẳng định giá trị của chữ số 8 trong số 71806 là 8000 là sai. Đáp án B",B,zero_shot_1,A,A,TODO,
+25,1561,3,5,Trắc nghệm Toán 5 Bài 1: (có đáp án) Ôn tập về số tự nhiên,https://khoahoc.vietjack.com/thi-online/trac-nghem-toan-5-bai-1-co-dap-an-on-tap-ve-so-tu-nhien,"Câu 4: 
+ 
+ Giá trị của chữ số 8 trong số 71806 là 8000. Đúng hay sai?","A. Đúng
+B. Sai","Chữ số 8 ở vị trí hàng trăm, do đó giá trị của chữ số 8 trong số 71806 là 800. Vậy khẳng định giá trị của chữ số 8 trong số 71806 là 8000 là sai. Đáp án B",B,zero_shot_2,A,A,TODO,
+25,1561,3,5,Trắc nghệm Toán 5 Bài 1: (có đáp án) Ôn tập về số tự nhiên,https://khoahoc.vietjack.com/thi-online/trac-nghem-toan-5-bai-1-co-dap-an-on-tap-ve-so-tu-nhien,"Câu 4: 
+ 
+ Giá trị của chữ số 8 trong số 71806 là 8000. Đúng hay sai?","A. Đúng
+B. Sai","Chữ số 8 ở vị trí hàng trăm, do đó giá trị của chữ số 8 trong số 71806 là 800. Vậy khẳng định giá trị của chữ số 8 trong số 71806 là 8000 là sai. Đáp án B",B,zero_shot_3,A,A,TODO,
+25,1561,3,5,Trắc nghệm Toán 5 Bài 1: (có đáp án) Ôn tập về số tự nhiên,https://khoahoc.vietjack.com/thi-online/trac-nghem-toan-5-bai-1-co-dap-an-on-tap-ve-so-tu-nhien,"Câu 4: 
+ 
+ Giá trị của chữ số 8 trong số 71806 là 8000. Đúng hay sai?","A. Đúng
+B. Sai","Chữ số 8 ở vị trí hàng trăm, do đó giá trị của chữ số 8 trong số 71806 là 800. Vậy khẳng định giá trị của chữ số 8 trong số 71806 là 8000 là sai. Đáp án B",B,few_shot_3,A,A,TODO,
+25,1561,3,5,Trắc nghệm Toán 5 Bài 1: (có đáp án) Ôn tập về số tự nhiên,https://khoahoc.vietjack.com/thi-online/trac-nghem-toan-5-bai-1-co-dap-an-on-tap-ve-so-tu-nhien,"Câu 4: 
+ 
+ Giá trị của chữ số 8 trong số 71806 là 8000. Đúng hay sai?","A. Đúng
+B. Sai","Chữ số 8 ở vị trí hàng trăm, do đó giá trị của chữ số 8 trong số 71806 là 800. Vậy khẳng định giá trị của chữ số 8 trong số 71806 là 8000 là sai. Đáp án B",B,few_shot_5,A,A,TODO,
+26,1518,1,5,Trắc nghiệm Bài tập Ôn tập và bổ sung về giải toán có đáp án,https://khoahoc.vietjack.com/thi-online/trac-nghiem-bai-tap-toan-5-on-tap-va-bo-sung-ve-giai-toan-co-dap-an/66517,"Câu 2: 
+ 
+ Cứ 10 người thì làm xong một công việc trong 7 ngày. Hỏi muốn làm xong công việc đó trong 5 ngày thì cần bao nhiêu người? (biết rằng mức làm của mỗi người như nhau).","A. 13 người
+B. 14 người
+C. 12 người
+D. 15 người","Cách 1 
+ (phương pháp rút về đơn vị) 
+ 1 người làm xong 1 công việc trong số ngày là: 
+ 10 x 7 = 70 (ngày) 
+ Muốn làm xong công việc đó trong 5 ngày cần số người là: 
+ 70 : 5 = 14 (người) 
+ Đáp số: 14 người 
+ Cách 2 
+ (phương pháp lập tỉ số) 
+ 5 người gấp 7 người số lần là: 
+ $ 5:7=\frac{5}{7}$ (lần) 
+ Muốn làm xong công việc đó trong 5 ngày thì cần số người là: 
+ $ 10:\frac{5}{7}=10\times 7:5=14$ (người) 
+ Đáp số: 14 người 
+ Chọn B",B,zero_shot_2,D,D,TODO,
+28,2486,2,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 6),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105854,"Câu 3: 
+ 
+ Kết quả tính 13 – 3 – 4 bằng kết quả phép trừ nào dưới đây?","A. 12 – 8
+B. 12 – 6
+C. 12 – 7",Đáp án B,B,zero_shot_2,C,"C
+
+Explanation:  
+13 – 3 – 4 = 6  
+Now check each option:  
+A. 12 – 8 = 4 ❌  
+B. 12 – 6 = 6 ✅  
+C. 12 – 7 = 5 ❌  
+
+So, the correct answer is **B**.",TODO,
+28,2486,2,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 6),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105854,"Câu 3: 
+ 
+ Kết quả tính 13 – 3 – 4 bằng kết quả phép trừ nào dưới đây?","A. 12 – 8
+B. 12 – 6
+C. 12 – 7",Đáp án B,B,zero_shot_3,C,C,TODO,
+28,2486,2,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 6),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105854,"Câu 3: 
+ 
+ Kết quả tính 13 – 3 – 4 bằng kết quả phép trừ nào dưới đây?","A. 12 – 8
+B. 12 – 6
+C. 12 – 7",Đáp án B,B,few_shot_3,C,C,TODO,
+28,2486,2,2,Đề kiểm tra Toán lớp 2 cuối học kì 2 - Bộ sách KNTT có đáp án (Đề 6),https://khoahoc.vietjack.com/thi-online/de-kiem-tra-toan-lop-2-cuoi-hoc-ki-2-bo-sach-kntt-co-dap-an/105854,"Câu 3: 
+ 
+ Kết quả tính 13 – 3 – 4 bằng kết quả phép trừ nào dưới đây?","A. 12 – 8
+B. 12 – 6
+C. 12 – 7",Đáp án B,B,few_shot_5,C,C,TODO,
+30,131,0,4,Đề thi học kì 1 Toán lớp 4 có đáp án  (Mới nhất) - Đề 20,https://khoahoc.vietjack.com/thi-online/bo-20-de-thi-hoc-ki-1-toan-lop-4-co-dap-an-moi-nhat/104959,"Câu 1: 
+ 
+ 
+ Số  gồm  “6 trăm nghìn, 8 chục nghìn, 8 trăm, 9 chục”  được viết là:","A. 680  890;
+B. 6  889;
+C. 608  809;
+D. 680  809.",Đáp án đúng là: A,A,zero_shot_1,D,D,TODO,
+30,131,0,4,Đề thi học kì 1 Toán lớp 4 có đáp án  (Mới nhất) - Đề 20,https://khoahoc.vietjack.com/thi-online/bo-20-de-thi-hoc-ki-1-toan-lop-4-co-dap-an-moi-nhat/104959,"Câu 1: 
+ 
+ 
+ Số  gồm  “6 trăm nghìn, 8 chục nghìn, 8 trăm, 9 chục”  được viết là:","A. 680  890;
+B. 6  889;
+C. 608  809;
+D. 680  809.",Đáp án đúng là: A,A,zero_shot_2,D,D,TODO,
+30,131,0,4,Đề thi học kì 1 Toán lớp 4 có đáp án  (Mới nhất) - Đề 20,https://khoahoc.vietjack.com/thi-online/bo-20-de-thi-hoc-ki-1-toan-lop-4-co-dap-an-moi-nhat/104959,"Câu 1: 
+ 
+ 
+ Số  gồm  “6 trăm nghìn, 8 chục nghìn, 8 trăm, 9 chục”  được viết là:","A. 680  890;
+B. 6  889;
+C. 608  809;
+D. 680  809.",Đáp án đúng là: A,A,zero_shot_3,D,D,TODO,
+30,131,0,4,Đề thi học kì 1 Toán lớp 4 có đáp án  (Mới nhất) - Đề 20,https://khoahoc.vietjack.com/thi-online/bo-20-de-thi-hoc-ki-1-toan-lop-4-co-dap-an-moi-nhat/104959,"Câu 1: 
+ 
+ 
+ Số  gồm  “6 trăm nghìn, 8 chục nghìn, 8 trăm, 9 chục”  được viết là:","A. 680  890;
+B. 6  889;
+C. 608  809;
+D. 680  809.",Đáp án đúng là: A,A,few_shot_3,D,D,TODO,
+30,131,0,4,Đề thi học kì 1 Toán lớp 4 có đáp án  (Mới nhất) - Đề 20,https://khoahoc.vietjack.com/thi-online/bo-20-de-thi-hoc-ki-1-toan-lop-4-co-dap-an-moi-nhat/104959,"Câu 1: 
+ 
+ 
+ Số  gồm  “6 trăm nghìn, 8 chục nghìn, 8 trăm, 9 chục”  được viết là:","A. 680  890;
+B. 6  889;
+C. 608  809;
+D. 680  809.",Đáp án đúng là: A,A,few_shot_5,D,D,TODO,
+33,842,1,5,25 Đề thi học kì 1 Toán lớp 5( Đề 21),https://khoahoc.vietjack.com/thi-online/25-de-thi-hoc-ki-1-toan-lop-5/83857,"Câu 2: 
+ 
+ 
+ a.   9 tạ 6 kg  = …………  tạ  ;  số thích hợp để viết vào chỗ chấm là:","A. 9,6
+B. 9,60
+C. 9,06
+9,006",Chọn đáp án C,C,zero_shot_2,A,A,TODO,
+34,1989,0,3,Đề thi học kì I môn Toán 3 (đề 8),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-i-mon-toan-3/52894,"Câu 1: 
+ 
+ Khoanh vào chữ đặt trước đáp số đúng Số lớn nhất có ba chữ số hơn số lớn nhất có hai chữ số là:","A. 90
+B. 900
+C. 800",Đáp án B,B,zero_shot_3,A,A,TODO,
+35,132,0,4,Đề thi học kì 1 Toán lớp 4 có đáp án  (Mới nhất) - Đề 19,https://khoahoc.vietjack.com/thi-online/bo-20-de-thi-hoc-ki-1-toan-lop-4-co-dap-an-moi-nhat/104958,"Câu 1: 
+ 
+ 
+ Số  dư trong phép chia 4 325 : 123 là:","A. 2 ;
+B. 143 ;
+C. 20 ;
+D. 35 .","Đáp án đúng là: C 
+ Kết  quả của phép chia 4 325 : 123 là: 
+ 4   325 : 123 = 35 (dư 20) 
+ Vậy số dư phép chia 4 325 : 123 là: 20.",C,zero_shot_1,D,D,TODO,
+35,132,0,4,Đề thi học kì 1 Toán lớp 4 có đáp án  (Mới nhất) - Đề 19,https://khoahoc.vietjack.com/thi-online/bo-20-de-thi-hoc-ki-1-toan-lop-4-co-dap-an-moi-nhat/104958,"Câu 1: 
+ 
+ 
+ Số  dư trong phép chia 4 325 : 123 là:","A. 2 ;
+B. 143 ;
+C. 20 ;
+D. 35 .","Đáp án đúng là: C 
+ Kết  quả của phép chia 4 325 : 123 là: 
+ 4   325 : 123 = 35 (dư 20) 
+ Vậy số dư phép chia 4 325 : 123 là: 20.",C,zero_shot_2,D,D,TODO,
+35,132,0,4,Đề thi học kì 1 Toán lớp 4 có đáp án  (Mới nhất) - Đề 19,https://khoahoc.vietjack.com/thi-online/bo-20-de-thi-hoc-ki-1-toan-lop-4-co-dap-an-moi-nhat/104958,"Câu 1: 
+ 
+ 
+ Số  dư trong phép chia 4 325 : 123 là:","A. 2 ;
+B. 143 ;
+C. 20 ;
+D. 35 .","Đáp án đúng là: C 
+ Kết  quả của phép chia 4 325 : 123 là: 
+ 4   325 : 123 = 35 (dư 20) 
+ Vậy số dư phép chia 4 325 : 123 là: 20.",C,zero_shot_3,A,A,TODO,
+35,132,0,4,Đề thi học kì 1 Toán lớp 4 có đáp án  (Mới nhất) - Đề 19,https://khoahoc.vietjack.com/thi-online/bo-20-de-thi-hoc-ki-1-toan-lop-4-co-dap-an-moi-nhat/104958,"Câu 1: 
+ 
+ 
+ Số  dư trong phép chia 4 325 : 123 là:","A. 2 ;
+B. 143 ;
+C. 20 ;
+D. 35 .","Đáp án đúng là: C 
+ Kết  quả của phép chia 4 325 : 123 là: 
+ 4   325 : 123 = 35 (dư 20) 
+ Vậy số dư phép chia 4 325 : 123 là: 20.",C,few_shot_5,D,D,TODO,
+38,1990,1,3,Đề thi học kì I môn Toán 3 (đề 6),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-i-mon-toan-3/52878,"Câu 2: 
+ 
+ Khoanh vào chữ đặt trước đáp số đúng Hoàng học Toán trong 45 phút và học Tiếng Việt trong 35 phút. Hỏi Hoàng học Toán nhiều hơn học Tiếng Việt bao nhiêu phút?","A. 8 phút
+B. 10 phút
+C. 11 phút",Đáp án B,B,zero_shot_3,A,A,TODO,
+38,1990,1,3,Đề thi học kì I môn Toán 3 (đề 6),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-i-mon-toan-3/52878,"Câu 2: 
+ 
+ Khoanh vào chữ đặt trước đáp số đúng Hoàng học Toán trong 45 phút và học Tiếng Việt trong 35 phút. Hỏi Hoàng học Toán nhiều hơn học Tiếng Việt bao nhiêu phút?","A. 8 phút
+B. 10 phút
+C. 11 phút",Đáp án B,B,few_shot_3,C,C,TODO,
+39,322,1,4,Đề thi học kì II môn Toán 4 (đề số 12),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-ii-mon-toan-4/55070,"Câu 2: 
+ 
+ 825 ..... 800 + 27 Dấu thích hợp điền vào chỗ chấm là","A. =
+B. >
+C. <",Đáp án C,C,zero_shot_1,B,B,TODO,
+39,322,1,4,Đề thi học kì II môn Toán 4 (đề số 12),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-ii-mon-toan-4/55070,"Câu 2: 
+ 
+ 825 ..... 800 + 27 Dấu thích hợp điền vào chỗ chấm là","A. =
+B. >
+C. <",Đáp án C,C,zero_shot_2,B,B,TODO,
+39,322,1,4,Đề thi học kì II môn Toán 4 (đề số 12),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-ii-mon-toan-4/55070,"Câu 2: 
+ 
+ 825 ..... 800 + 27 Dấu thích hợp điền vào chỗ chấm là","A. =
+B. >
+C. <",Đáp án C,C,zero_shot_3,A,A,TODO,
+39,322,1,4,Đề thi học kì II môn Toán 4 (đề số 12),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-ii-mon-toan-4/55070,"Câu 2: 
+ 
+ 825 ..... 800 + 27 Dấu thích hợp điền vào chỗ chấm là","A. =
+B. >
+C. <",Đáp án C,C,few_shot_3,B,Answer: B,TODO,
+39,322,1,4,Đề thi học kì II môn Toán 4 (đề số 12),https://khoahoc.vietjack.com/thi-online/de-thi-hoc-ki-ii-mon-toan-4/55070,"Câu 2: 
+ 
+ 825 ..... 800 + 27 Dấu thích hợp điền vào chỗ chấm là","A. =
+B. >
+C. <",Đáp án C,C,few_shot_5,B,Answer: B,TODO,
+40,1354,1,5,"Tổng hợp đề thi cuối kì I môn Toán lớp 5 cực hay, có lời giải chi tiết (Đề số 23)",https://khoahoc.vietjack.com/thi-online/tong-hop-de-thi-cuoi-ki-i-mon-toan-lop-5-cuc-hay-co-loi-giai-chi-tiet/49944,"Câu 2: 
+ 
+ Số thích hợp viết vào chỗ chấm của 3 $ c{m}^{2}$  5 $ m{m}^{2}$  = ... $ m{m}^{2}$  là :","A. 35
+B. 350
+C. 305
+D. 3 500",305 Đáp án C,C,zero_shot_2,B,B,TODO,
+40,1354,1,5,"Tổng hợp đề thi cuối kì I môn Toán lớp 5 cực hay, có lời giải chi tiết (Đề số 23)",https://khoahoc.vietjack.com/thi-online/tong-hop-de-thi-cuoi-ki-i-mon-toan-lop-5-cuc-hay-co-loi-giai-chi-tiet/49944,"Câu 2: 
+ 
+ Số thích hợp viết vào chỗ chấm của 3 $ c{m}^{2}$  5 $ m{m}^{2}$  = ... $ m{m}^{2}$  là :","A. 35
+B. 350
+C. 305
+D. 3 500",305 Đáp án C,C,zero_shot_3,B,B,TODO,
+41,877,1,5,Bộ 25 đề thi toán học kì I lớp 5 có đáp án ( Đề 9),https://khoahoc.vietjack.com/thi-online/bo-25-de-thi-toan-hoc-ki-1-lop-5-co-dap-an/84636,"Câu 2: 
+ 
+ 
+ Số thập phân có chữ số 5 ở hàng phần nghìn là:","A.   125,341
+B.   513,241
+C.   231,452
+D.   213,345",Chọn đáp án D,D,zero_shot_1,A,A,TODO,
+41,877,1,5,Bộ 25 đề thi toán học kì I lớp 5 có đáp án ( Đề 9),https://khoahoc.vietjack.com/thi-online/bo-25-de-thi-toan-hoc-ki-1-lop-5-co-dap-an/84636,"Câu 2: 
+ 
+ 
+ Số thập phân có chữ số 5 ở hàng phần nghìn là:","A.   125,341
+B.   513,241
+C.   231,452
+D.   213,345",Chọn đáp án D,D,zero_shot_2,A,"A
+
+**Explanation:**  
+The question asks for a decimal number that has the digit **5** in the **thousandth place** (hàng phần nghìn), which is the **third decimal place**.  
+
+Let's examine each option:
+
+- **A. 125,341** → This is a whole number, not a decimal. No decimal places. ❌
+- **B. 513,241** → Whole number. No decimal places. ❌
+- **C. 231,452** → Whole number. No decimal places. ❌
+- **D. 213,345** → Whole number. No decimal places. ❌
+
+None of the options have decimal places, so **none** of them have a digit in the thousandth place. However, **option A (125,341)** contains the digit **5** in the **hundreds place**, which is the **third digit from the left** in a whole number. If we interpret this as a **decimal number with trailing zeros**, like **125,341.000**, then the digit **5** would be in the **hundreds place**, not the thousandth place.
+
+Thus, **none of the options correctly represent a decimal number with the digit 5 in the thousandth place**, but **option A** is the only one containing the digit **5** in a position close to the required place (though not exactly the thousandth place).
+
+Therefore, the best answer is: **A**.",TODO,
+41,877,1,5,Bộ 25 đề thi toán học kì I lớp 5 có đáp án ( Đề 9),https://khoahoc.vietjack.com/thi-online/bo-25-de-thi-toan-hoc-ki-1-lop-5-co-dap-an/84636,"Câu 2: 
+ 
+ 
+ Số thập phân có chữ số 5 ở hàng phần nghìn là:","A.   125,341
+B.   513,241
+C.   231,452
+D.   213,345",Chọn đáp án D,D,zero_shot_3,A,A,TODO,
+42,487,2,4,Đề thi học kỳ 1 Toán lớp 4 có đáp án (Đề 24),https://khoahoc.vietjack.com/thi-online/25-de-thi-hoc-ki-1-toan-lop-4-co-dap-an/89577,"Câu 3: 
+ 
+ Giá trị của chữ số 3 trong số 653 297 là:","A.   30 000
+B.  3000
+C.   300",Chọn đáp án: B,B,zero_shot_1,A,A,TODO,
+42,487,2,4,Đề thi học kỳ 1 Toán lớp 4 có đáp án (Đề 24),https://khoahoc.vietjack.com/thi-online/25-de-thi-hoc-ki-1-toan-lop-4-co-dap-an/89577,"Câu 3: 
+ 
+ Giá trị của chữ số 3 trong số 653 297 là:","A.   30 000
+B.  3000
+C.   300",Chọn đáp án: B,B,zero_shot_2,A,A,TODO,
+42,487,2,4,Đề thi học kỳ 1 Toán lớp 4 có đáp án (Đề 24),https://khoahoc.vietjack.com/thi-online/25-de-thi-hoc-ki-1-toan-lop-4-co-dap-an/89577,"Câu 3: 
+ 
+ Giá trị của chữ số 3 trong số 653 297 là:","A.   30 000
+B.  3000
+C.   300",Chọn đáp án: B,B,zero_shot_3,A,A,TODO,
+42,487,2,4,Đề thi học kỳ 1 Toán lớp 4 có đáp án (Đề 24),https://khoahoc.vietjack.com/thi-online/25-de-thi-hoc-ki-1-toan-lop-4-co-dap-an/89577,"Câu 3: 
+ 
+ Giá trị của chữ số 3 trong số 653 297 là:","A.   30 000
+B.  3000
+C.   300",Chọn đáp án: B,B,few_shot_5,A,A,TODO,
+44,986,4,5,30 Đề thi học kì 2 Toán lớp 5 có đáp án(đề 08),https://khoahoc.vietjack.com/thi-online/30-de-thi-hoc-ki-2-toan-lop-5-co-dap-an/84329,"Câu 5: 
+ 
+ Các số 2,581; 2,85 ; 8,52; 28,5 xếp theo thứ tự từ lớn đến bé là:","A.   28,5 ; 8,52 ; 2,85 ; 2,581.
+B.  8,52 ; 2,85 ; 2,581; 28,5.
+C.   2,85 ; 28,5 ; 8,52 ; 2,581.
+D.   2,581;   2,85 ;   8,52 ; 28,5",CHỌN ĐÁP ÁN LÀ D,D,zero_shot_1,A,A,TODO,
+44,986,4,5,30 Đề thi học kì 2 Toán lớp 5 có đáp án(đề 08),https://khoahoc.vietjack.com/thi-online/30-de-thi-hoc-ki-2-toan-lop-5-co-dap-an/84329,"Câu 5: 
+ 
+ Các số 2,581; 2,85 ; 8,52; 28,5 xếp theo thứ tự từ lớn đến bé là:","A.   28,5 ; 8,52 ; 2,85 ; 2,581.
+B.  8,52 ; 2,85 ; 2,581; 28,5.
+C.   2,85 ; 28,5 ; 8,52 ; 2,581.
+D.   2,581;   2,85 ;   8,52 ; 28,5",CHỌN ĐÁP ÁN LÀ D,D,zero_shot_2,A,A,TODO,
+44,986,4,5,30 Đề thi học kì 2 Toán lớp 5 có đáp án(đề 08),https://khoahoc.vietjack.com/thi-online/30-de-thi-hoc-ki-2-toan-lop-5-co-dap-an/84329,"Câu 5: 
+ 
+ Các số 2,581; 2,85 ; 8,52; 28,5 xếp theo thứ tự từ lớn đến bé là:","A.   28,5 ; 8,52 ; 2,85 ; 2,581.
+B.  8,52 ; 2,85 ; 2,581; 28,5.
+C.   2,85 ; 28,5 ; 8,52 ; 2,581.
+D.   2,581;   2,85 ;   8,52 ; 28,5",CHỌN ĐÁP ÁN LÀ D,D,zero_shot_3,A,A,TODO,
+44,986,4,5,30 Đề thi học kì 2 Toán lớp 5 có đáp án(đề 08),https://khoahoc.vietjack.com/thi-online/30-de-thi-hoc-ki-2-toan-lop-5-co-dap-an/84329,"Câu 5: 
+ 
+ Các số 2,581; 2,85 ; 8,52; 28,5 xếp theo thứ tự từ lớn đến bé là:","A.   28,5 ; 8,52 ; 2,85 ; 2,581.
+B.  8,52 ; 2,85 ; 2,581; 28,5.
+C.   2,85 ; 28,5 ; 8,52 ; 2,581.
+D.   2,581;   2,85 ;   8,52 ; 28,5",CHỌN ĐÁP ÁN LÀ D,D,few_shot_3,A,A,TODO,
+44,986,4,5,30 Đề thi học kì 2 Toán lớp 5 có đáp án(đề 08),https://khoahoc.vietjack.com/thi-online/30-de-thi-hoc-ki-2-toan-lop-5-co-dap-an/84329,"Câu 5: 
+ 
+ Các số 2,581; 2,85 ; 8,52; 28,5 xếp theo thứ tự từ lớn đến bé là:","A.   28,5 ; 8,52 ; 2,85 ; 2,581.
+B.  8,52 ; 2,85 ; 2,581; 28,5.
+C.   2,85 ; 28,5 ; 8,52 ; 2,581.
+D.   2,581;   2,85 ;   8,52 ; 28,5",CHỌN ĐÁP ÁN LÀ D,D,few_shot_5,A,A,TODO,
+44,986,4,5,30 Đề thi học kì 2 Toán lớp 5 có đáp án(đề 08),https://khoahoc.vietjack.com/thi-online/30-de-thi-hoc-ki-2-toan-lop-5-co-dap-an/84329,"Câu 5: 
+ 
+ Các số 2,581; 2,85 ; 8,52; 28,5 xếp theo thứ tự từ lớn đến bé là:","A.   28,5 ; 8,52 ; 2,85 ; 2,581.
+B.  8,52 ; 2,85 ; 2,581; 28,5.
+C.   2,85 ; 28,5 ; 8,52 ; 2,581.
+D.   2,581;   2,85 ;   8,52 ; 28,5",CHỌN ĐÁP ÁN LÀ D,D,cot,A,"To solve this problem, we need to **compare the values** of the given decimal numbers and **sort them in descending order** (from largest to smallest).
+
+### Step 1: List the numbers
+The numbers are:
+- 2,581
+- 2,85
+- 8,52
+- 28,5
+
+Note: In Vietnamese notation, commas are used as decimal separators. So:
+- 2,581 = 2.581
+- 2,85 = 2.85
+- 8,52 = 8.52
+- 28,5 = 28.5
+
+### Step 2: Convert to standard decimal form
+Now we rewrite the numbers using a period as the decimal separator for clarity:
+- 2.581
+- 2.85
+- 8.52
+- 28.5
+
+### Step 3: Compare the numbers
+We now compare the values:
+
+- 28.5 is the **largest** number.
+- Next is 8.52.
+- Then comes 2.85.
+- Finally, 2.581 is the **smallest**.
+
+So the correct descending order is:
+**28.5 > 8.52 > 2.85 > 2.581**
+
+### Step 4: Match with the choices
+Now match this order with the options provided:
+
+- **A. 28,5 ; 8,52 ; 2,85 ; 2,581** → This matches our sorted order.
+- B. 8,52 ; 2,85 ; 2,581; 28,5 → Incorrect order.
+- C. 2,85 ; 28,5 ; 8,52 ; 2,581 → Incorrect order.
+- D. 2,581; 2,85 ; 8,52 ; 28,5 → Incorrect order.
+
+### Final Answer:
+Final answer: A",TODO,
+44,986,4,5,30 Đề thi học kì 2 Toán lớp 5 có đáp án(đề 08),https://khoahoc.vietjack.com/thi-online/30-de-thi-hoc-ki-2-toan-lop-5-co-dap-an/84329,"Câu 5: 
+ 
+ Các số 2,581; 2,85 ; 8,52; 28,5 xếp theo thứ tự từ lớn đến bé là:","A.   28,5 ; 8,52 ; 2,85 ; 2,581.
+B.  8,52 ; 2,85 ; 2,581; 28,5.
+C.   2,85 ; 28,5 ; 8,52 ; 2,581.
+D.   2,581;   2,85 ;   8,52 ; 28,5",CHỌN ĐÁP ÁN LÀ D,D,self_consistency_5,A,"[""To solve this problem, we need to **compare the values** of the given decimal numbers and **sort them in descending order** (from largest to smallest).\n\n### Step 1: List the numbers\nThe numbers are:\n- 2,581\n- 2,85\n- 8,52\n- 28,5\n\nNote: In Vietnamese notation, commas are used as decimal separators. So:\n- 2,581 = 2.581\n- 2,85 = 2.85\n- 8,52 = 8.52\n- 28,5 = 28.5\n\n### Step 2: Convert to standard decimal form\nNow we rewrite the numbers using a period as the decimal separator for clarity:\n- 2.581\n- 2.85\n- 8.52\n- 28.5\n\n### Step 3: Compare the numbers\nWe now compare the numbers:\n\n- 28.5 is the **largest** number.\n- Next is 8.52.\n- Then comes 2.85.\n- Finally, 2.581 is the **smallest**.\n\nSo the correct descending order is:\n**28.5 > 8.52 > 2.85 > 2.581**\n\n### Step 4: Match with the choices\nNow match this order with the options provided:\n\n- **A. 28,5 ; 8,52 ; 2,85 ; 2,581.** → Matches our result ✅\n- **B. 8,52 ; 2,85 ; 2,581; 28,5.** → Incorrect order ❌\n- **C. 2,85 ; 28,5 ; 8,52 ; 2,581.** → Incorrect order ❌\n- **D. 2,581; 2,85 ; 8,52 ; 28,5.** → Incorrect order ❌\n\n### Final Answer:\nFinal answer: A"", ""To solve this problem, we need to **compare the values** of the given decimal numbers and **sort them in descending order** (from largest to smallest).\n\n### Step 1: List the numbers\nThe numbers are:\n- 2,581\n- 2,85\n- 8,52\n- 28,5\n\nNote: In Vietnamese notation, commas are used as decimal separators. So:\n- 2,581 = 2.581\n- 2,85 = 2.85\n- 8,52 = 8.52\n- 28,5 = 28.5\n\n### Step 2: Convert to standard decimal form\nNow we rewrite the numbers using a period as the decimal separator for clarity:\n- 2.581\n- 2.85\n- 8.52\n- 28.5\n\n### Step 3: Compare the numbers\nWe now compare the numbers:\n\n- 28.5 is the **largest** number.\n- Next is 8.52.\n- Then comes 2.85.\n- Finally, 2.581 is the **smallest**.\n\nSo the correct descending order is:\n**28.5 > 8.52 > 2.85 > 2.581**\n\n### Step 4: Match with the choices\nNow match this order with the options provided:\n\n- **A. 28,5 ; 8,52 ; 2,85 ; 2,581.** → Matches our result ✅\n- **B. 8,52 ; 2,85 ; 2,581; 28,5.** → Incorrect order ❌\n- **C. 2,85 ; 28,5 ; 8,52 ; 2,581.** → Incorrect order ❌\n- **D. 2,581; 2,85 ; 8,52 ; 28,5.** → Incorrect order ❌\n\n### Final Answer:\nFinal answer: A"", ""To solve this problem, we need to **compare the values** of the given decimal numbers and **sort them in descending order** (from largest to smallest).\n\n### Step 1: List the numbers\nThe numbers are:\n- 2,581\n- 2,85\n- 8,52\n- 28,5\n\nNote: In Vietnamese notation, commas are used as decimal separators. So:\n- 2,581 = 2.581\n- 2,85 = 2.85\n- 8,52 = 8.52\n- 28,5 = 28.5\n\n### Step 2: Convert all to standard decimal form\nNow we have:\n- 2.581\n- 2.85\n- 8.52\n- 28.5\n\n### Step 3: Compare the numbers\nLet’s compare each number:\n\n- 28.5 is clearly the **largest**.\n- Next, 8.52 is larger than 2.85 and 2.581.\n- Then, 2.85 is larger than 2.581.\n\nSo the order from **largest to smallest** is:\n**28.5 > 8.52 > 2.85 > 2.581**\n\n### Step 4: Match with the choices\nNow, match this sorted order with the given choices:\n\n- A. 28,5 ; 8,52 ; 2,85 ; 2,581 → This matches our sorted order.\n- B. 8,52 ; 2,85 ; 2,581; 28,5 → Incorrect order.\n- C. 2,85 ; 28,5 ; 8,52 ; 2,581 → Incorrect order.\n- D. 2,581; 2,85 ; 8,52 ; 28,5 → Incorrect order.\n\n### Final Answer:\nFinal answer: A"", ""To solve this problem, we need to **compare the values** of the given decimal numbers and **sort them in descending order** (from largest to smallest).\n\n### Step 1: List the numbers\nThe numbers are:\n- 2,581\n- 2,85\n- 8,52\n- 28,5\n\nNote: In Vietnamese notation, commas are used as decimal separators. So:\n- 2,581 = 2.581\n- 2,85 = 2.85\n- 8,52 = 8.52\n- 28,5 = 28.5\n\n### Step 2: Convert to standard decimal form\nNow we rewrite the numbers using a period as the decimal separator for clarity:\n- 2.581\n- 2.85\n- 8.52\n- 28.5\n\n### Step 3: Compare the numbers\nWe now compare the numbers:\n\n- 28.5 is the **largest** number.\n- Next is 8.52.\n- Then comes 2.85.\n- Finally, 2.581 is the **smallest**.\n\nSo the correct descending order is:\n**28.5 > 8.52 > 2.85 > 2.581**\n\n### Step 4: Match with the choices\nNow match this order with the options provided:\n\n- **A. 28,5 ; 8,52 ; 2,85 ; 2,581.**\n  - This matches our sorted order: **28.5 > 8.52 > 2.85 > 2.581**\n  - ✅ Correct\n\n- **B. 8,52 ; 2,85 ; 2,581; 28,5.**\n  - Incorrect order (28.5 should be first)\n\n- **C. 2,85 ; 28,5 ; 8,52 ; 2,581.**\n  - Incorrect order (28.5 should be first, then 8.52)\n\n- **D. 2,581; 2,85 ; 8,52 ; 28,5**\n  - Incorrect order (28.5 should be first)\n\n### Final Answer:\nFinal answer: A"", ""To solve this problem, we need to **compare the values** of the given decimal numbers and **sort them in descending order** (from largest to smallest).\n\n### Step 1: List the numbers\nThe numbers are:\n- 2,581\n- 2,85\n- 8,52\n- 28,5\n\nNote: In Vietnamese notation, commas are used as decimal separators. So:\n- 2,581 = 2.581\n- 2,85 = 2.85\n- 8,52 = 8.52\n- 28,5 = 28.5\n\n### Step 2: Convert to standard decimal form\nNow we rewrite the numbers using a period as the decimal separator for clarity:\n- 2.581\n- 2.85\n- 8.52\n- 28.5\n\n### Step 3: Compare the numbers\nWe now compare the numbers:\n\n- 28.5 is the **largest** number.\n- Next is 8.52.\n- Then comes 2.85.\n- Finally, 2.581 is the **smallest**.\n\nSo the correct descending order is:\n**28.5 > 8.52 > 2.85 > 2.581**\n\n### Step 4: Match with the choices\nNow match this order with the options provided:\n\n- **A. 28,5 ; 8,52 ; 2,85 ; 2,581.**\n  - This matches our sorted order: **28.5 > 8.52 > 2.85 > 2.581**\n  - ✅ Correct\n\n- **B. 8,52 ; 2,85 ; 2,581; 28,5.**\n  - Incorrect order (28.5 should be first)\n\n- **C. 2,85 ; 28,5 ; 8,52 ; 2,581.**\n  - Incorrect order (28.5 should be first, then 8.52)\n\n- **D. 2,581; 2,85 ; 8,52 ; 28,5**\n  - Incorrect order (28.5 should be first)\n\n### Final Answer:\nFinal answer: A""]",TODO,
+46,1304,2,5,Tổng hợp Đề thi cuối kì I môn Toán lớp 5 (Đề 18),https://khoahoc.vietjack.com/thi-online/tong-hop-de-thi-cuoi-ki-i-mon-toan-lop-5/50514,"Câu 3: 
+ 
+ Hình thang có đáy bé 7m, đáy lớn 10,5m, chiều cao 24m. Vậy diện tích hình thang là","A .   4200 $ {m}^{2}$
+B .  420 $ {m}^{2}$
+C .  210 $ {m}^{2}$
+D .  2100 $ {m}^{2}$",Đáp án C,C,zero_shot_1,B,"B
+
+The formula for the area of a trapezoid is:  
+$$ \text{Area} = \frac{(base\_small + base\_large) \times height}{2} $$
+
+Substituting the given values:  
+$$ \text{Area} = \frac{(7 + 10.5) \times 24}{2} = \frac{17.5 \times 24}{2} = \frac{420}{2} = 210 \, m^2 $$
+
+So, the correct answer is **B**.",TODO,
+46,1304,2,5,Tổng hợp Đề thi cuối kì I môn Toán lớp 5 (Đề 18),https://khoahoc.vietjack.com/thi-online/tong-hop-de-thi-cuoi-ki-i-mon-toan-lop-5/50514,"Câu 3: 
+ 
+ Hình thang có đáy bé 7m, đáy lớn 10,5m, chiều cao 24m. Vậy diện tích hình thang là","A .   4200 $ {m}^{2}$
+B .  420 $ {m}^{2}$
+C .  210 $ {m}^{2}$
+D .  2100 $ {m}^{2}$",Đáp án C,C,zero_shot_2,B,"B
+
+**Explanation:**  
+The formula for the area of a trapezoid is:  
+$$
+\text{Area} = \frac{(a + b)}{2} \times h
+$$  
+Where $a$ is the smaller base, $b$ is the larger base, and $h$ is the height.  
+
+Given:  
+- $a = 7$ m  
+- $b = 10.5$ m  
+- $h = 24$ m  
+
+$$
+\text{Area} = \frac{(7 + 10.5)}{2} \times 24 = \frac{17.5}{2} \times 24 = 8.75 \times 24 = 210 \, \text{m}^2
+$$  
+
+Thus, the correct answer is **B**.",TODO,
+46,1304,2,5,Tổng hợp Đề thi cuối kì I môn Toán lớp 5 (Đề 18),https://khoahoc.vietjack.com/thi-online/tong-hop-de-thi-cuoi-ki-i-mon-toan-lop-5/50514,"Câu 3: 
+ 
+ Hình thang có đáy bé 7m, đáy lớn 10,5m, chiều cao 24m. Vậy diện tích hình thang là","A .   4200 $ {m}^{2}$
+B .  420 $ {m}^{2}$
+C .  210 $ {m}^{2}$
+D .  2100 $ {m}^{2}$",Đáp án C,C,zero_shot_3,B,B,TODO,
+46,1304,2,5,Tổng hợp Đề thi cuối kì I môn Toán lớp 5 (Đề 18),https://khoahoc.vietjack.com/thi-online/tong-hop-de-thi-cuoi-ki-i-mon-toan-lop-5/50514,"Câu 3: 
+ 
+ Hình thang có đáy bé 7m, đáy lớn 10,5m, chiều cao 24m. Vậy diện tích hình thang là","A .   4200 $ {m}^{2}$
+B .  420 $ {m}^{2}$
+C .  210 $ {m}^{2}$
+D .  2100 $ {m}^{2}$",Đáp án C,C,few_shot_3,B,Answer: B,TODO,
+46,1304,2,5,Tổng hợp Đề thi cuối kì I môn Toán lớp 5 (Đề 18),https://khoahoc.vietjack.com/thi-online/tong-hop-de-thi-cuoi-ki-i-mon-toan-lop-5/50514,"Câu 3: 
+ 
+ Hình thang có đáy bé 7m, đáy lớn 10,5m, chiều cao 24m. Vậy diện tích hình thang là","A .   4200 $ {m}^{2}$
+B .  420 $ {m}^{2}$
+C .  210 $ {m}^{2}$
+D .  2100 $ {m}^{2}$",Đáp án C,C,few_shot_5,B,B,TODO,
+49,740,4,5,Trắc nghiệm bài tập Toán 5 tuần 31 có đáp án,https://khoahoc.vietjack.com/thi-online/trac-nghiem-bai-tap-toan-5-tuan-31-co-dap-an,"Câu 5: 
+ 
+ 
+ Một ô tô đi trên quãng đường AB với vận tốc 50 km/giờ thì hết 1 giờ 36 phút. Độ dài quãng đường AB là:","A. 60km
+B. 70km
+C. 80km
+D. 90km","Đổi 1 giờ 36 phút = 1,6 giờ 
+ Độ dài quãng đường AB là: 
+ 50 × 1,6 = 80 (km) 
+ Chọn C.",C,zero_shot_2,D,"D
+
+**Explanation:**  
+The car travels at a speed of 50 km/h for 1 hour 36 minutes. First, convert 1 hour 36 minutes to hours:  
+1 hour 36 minutes = 1 + 36/60 = 1.6 hours.  
+
+Distance = speed × time = 50 × 1.6 = 80 km.  
+
+So, the correct answer is **D. 90km** is incorrect, **C. 80km** is correct.",TODO,
+49,740,4,5,Trắc nghiệm bài tập Toán 5 tuần 31 có đáp án,https://khoahoc.vietjack.com/thi-online/trac-nghiem-bai-tap-toan-5-tuan-31-co-dap-an,"Câu 5: 
+ 
+ 
+ Một ô tô đi trên quãng đường AB với vận tốc 50 km/giờ thì hết 1 giờ 36 phút. Độ dài quãng đường AB là:","A. 60km
+B. 70km
+C. 80km
+D. 90km","Đổi 1 giờ 36 phút = 1,6 giờ 
+ Độ dài quãng đường AB là: 
+ 50 × 1,6 = 80 (km) 
+ Chọn C.",C,few_shot_5,D,D,TODO,

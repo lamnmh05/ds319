@@ -1,0 +1,5 @@
+﻿Chiến lược,Aspect extraction accuracy,Sentiment classification accuracy,Exact match rate,JSON format error rate,Tokens trung bình / mẫu
+few_shot_3,0.6658333333333333,0.8823529411764706,0.35,0.025,682.925
+zero_shot,0.6799999999999999,0.8271604938271605,0.275,0.0,267.275
+cot,0.6795833333333333,0.813953488372093,0.25,0.0,589.325
+reasoning_before_json,0.5891666666666666,0.8450704225352113,0.175,0.0,375.275

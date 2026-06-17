@@ -1,0 +1,2255 @@
+﻿strategy,index,comment,gold,prediction,raw_output,error_types,note
+zero_shot,0,Mình thấy cái này ngon mà vân tay nhạy hiệu năng mạnh mà pin thì hơi yếu nói chung là tốt 5 sao,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+zero_shot,1,Mới mua máy này.ok.chất.mượt như 1 số chỗ.chạy ok.tóm lại là mk săn thành công sau 1 tuần mong nó,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+zero_shot,2,"Mình mua được 25 ngay rồi. Nói thật mọi thứ rất tuyệt vời không thể chê vào đây được, nhưng cái gì cũng có khuyết điểm của nó cả A51 này có mỗi 1 cái là kết nối bluetooth vơi loa kéo là kém. Còn mòn mọi mặt là rất ko.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+zero_shot,3,Nói chung cũng được. Nhưng phần viết tin nhắn hơi bực bội một chút.không hiển thị đầy đủ ví dụ như dấu sắc huyền hỏi ngã nặng.phải nhấn và giữ mới có. Làm mất  thời gian quá,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'GENERAL', 'sentiment': 'Neutral'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+zero_shot,4,Điện thoại mình mới mua hôm qua hết pin sạc 7 tiếng mà không đầy pin  vậy mà nói sạc nhanh thua cái điện bình thường nữa nên nghĩ lại khi mua điện thoại này,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+zero_shot,5,Đã dùng được hơn năm và đã mất. Máy tốt nên kg nói về ưu điểm. Về khuyết điểm là . Vân tay khá tệ khi ra mồ hôi tay là kg mở được. Phải lau khô cả phím home. Cái này phải học hỏi binh đoàn android. Đã lên đến 20 chai mà không có mở khóa gương mặt. Về bảo mật thì tôi bị mất máy. Phải dùng ip mới tìm được ip và kg tìm được. Ai cg nói là nó biến thành cục gạch tôi không tin.,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+zero_shot,6,Máy mua được hơn  một tháng  cập nhật phần mềm mới giờ  đđịnh vị cứ tắt mở hao pin nóng máy chán quá,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+zero_shot,7,Máy dùng cũng ok nhưng chơi game hơi dật .......................................,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+zero_shot,8,Mua sản phẩm về thường xuyên bị tình trạnh tự động gửi sms trừ tiền. Đã thử lấy sim mới lắp vào để không cũng tự bị trù tiền.,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+zero_shot,9,"Tốt sài mấy ngày đầu vẫn bình thường, pin trâu, với giá này thì dc vậy là tốt lắm r, cầm thấy chắc tay, phù hợp nhu cầu, đặc biệt là nhân viên phục vụ siêu tốt luôn","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect; Gán sai polarity,
+zero_shot,10,"mình thấy kiểu dáng của ip11 cũng rất đẹp,giá tiền hợp lý trong bộ 3 ip,chỉ có màn hình là bị cắt giảm chưa hợp lý lắm.","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+zero_shot,11,Mới rước e nó về đc tuần nói chung khá ổn ...pin sài lặt vặt lướt web đc 2 ngày ... thiết kế đẹp ổn trong tầm giá cho 5*,"[{'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",Gán sai polarity,
+zero_shot,12,"Mua đúng 1 tuần, hàng kém, đã trả lại chấp nhận lỗ 20% không muốn bình luận gì thêm.","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+zero_shot,13,điện thoại đẹp.camera ok pin ổn.nhân viên bán hàng vui vẻ nhiệt tình.mọi thứ điều ok,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Gán sai polarity,
+zero_shot,14,Mới ra mua thì ko có tặng gì .giờ lại có quà tặng . dùng thì đc tiếc ko có samsung pay vỏ bằng nhựa nên dễ bị trầy mặc dù đeo ốp còn mọi thứ đều ok..giá tàm này hơi mắc nói chubg thích là mua thui,"[{'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'PRICE', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {""aspect"": ""PRICE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Neutral""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect; Gán sai polarity,
+zero_shot,15,Sản phẩm dùng rất oki tôi rất hài lòng pin rất trâu và chụp ảnh rất nét và đẹp tôi đánh giá vivo s1pro là máy có tầm giá trung rất hợp lý chơi game tốt và chụp ảnh nét và máy vận hành mượt và tôi đánh giá IPhone vs sam sungs20 .utrall là 100 điểm thì tôi đánh giá vivo s1pro là 85 điểm,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+zero_shot,16,"Nhanh hao pin, không làm gì cũng hao, làm sao để hiển thị thông báo trên màn hình khoá","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Neutral'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Neutral""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+zero_shot,17,"Sạt thì nhanh nhưng pin cũg xài nhanh hêt
+Máy nhanh nóng
+Cảm ứng ko nhãy lăm chắc do xài cường lực
+- 3 cái nhược điểm mà mh đã xài máy trong 1 tháng qua,còn lại thì máy này xài rất ok.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect; Gán sai polarity,
+zero_shot,18,Mình mới mua.Dùng 1 ngày thấy pin trâu.cũng mượt. Dùng ok. Dùng làm máy phụ cày game ngon . Còn thời gian sẽ trả lời về sau máy ntn .😃 tầm giá đó là ổn,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",Gán sai polarity,
+zero_shot,19,Dạ cho em hỏi. 11 pro max sạc vào rất nóng máy. Xài bằng sạc dự phòng mua ở tgdd luôn. Đã thử lấy sạc sạc cho máy khác thì lại không nóng. Do dòng nay sạc nóng vậy hay sao ạ.,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+zero_shot,20,"Sử dụng được đúng 2 tháng. Bây giờ màn hình hay bị đơ ko thao tác được, phải tắt máy rồi mở lại mới thao tác đc tiếp tục trên màn hình. Tắt nguồn, khởi động lại vài chục lần rồi vẫn không ăn thua. Mong có hướng giải quyết","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+zero_shot,21,Ok mọi thứ. Nhưng k hiểu tại sao từ lúc mình mua máy tại tgdd về sạc 2h30p đầy. Sau 2 tháng sd thì h sạc tận 3h. Xin chỉ cách khắc phục ạ,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+zero_shot,22,"Vsmart active 3 rất ổn , giá cả tốt, chúc tập đoàn vingroup ngày càng vương cao, sản xuất nhiều sản phẩm thông minh hơn nữa.","[{'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+zero_shot,23,"máy ngon, mượt, không thấy đơ cảm ứng như mọi người đã nói trên này, pin tốt sạc nhanh nữa, mọi người yên tâm khi mua a70 này vì samsung biết lắng nghe người dùng nên thường xuyên cập nhật bản vá lỗi ...","[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+zero_shot,24,Mình đã xài 2  cái updat lên rồi loa hát rè như muốn đức cái màn nhỉ vậy đó kg đáng đồng tiền minh bỏ ra voi 14990 thua rồi,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","[{'aspect': 'SOUND', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""SOUND"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+zero_shot,25,"Sản phẩm không tốt máy chạy chậm nhiều lúc bị đơ ,mới mua chưa đc 1 tháng nhưng muốn đổi quá","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+zero_shot,26,"Ko giống như trong ảnh mô tả, cảm biến vân tay ko giống như màu máy. 1 sao là đủ","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}]","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+zero_shot,27,Quá tuyệt vời. Camera chụp đêm ngày gì cũng quá tuyêt. Sắc nét. Cấu hình ổn. Mỏng nhẹ. Nói chung tổng quát thì ok vs tầm khúc giá ♥,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Neutral""}
+  ]
+}",Correct,
+zero_shot,28,"Bắt wifi quá kém luôn, nhiều khi muốn đập đt
+Chơi game thì kế wifi vẫn lag, dc cái dòng máy đẹp","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+zero_shot,29,"GPU A70 cao vậy mà bạn PUBG HDR dưới nhị. Còn tuy chọn hỗ trợ HD Ultra mà. Số hiệu nặng còn mảnh hồn cả snapdragon 710 một số mấy khác ngang ngửa 712 những tiến trình kèm hơn 710. Chỉ mới hơn 710 thời còn tes hiệu năng ngang ngửa được với 712 xiaomi, vivo,..thông số thì tốt, đấu đá thì tốt. Trại nghiệm lúc đầu tốt, sau thấy nạn. PUBG không còn mượt nữa dù là chơi HD...","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Gán sai polarity,
+zero_shot,30,"Chơi thì rất ổn cấu hình ổn cho giá tầm 3 triệu này nhưng một điều khiến tôi rất khó chịu khi sử dụng chiếc điện thoại này vì bắt wifi quá yếu mặc dù đã cập nhật phần mềm lên 10 mà vẫn bắt wifi rất yêu,mong nhà sx khắc phục lỗi này.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",Gán sai polarity,
+zero_shot,31,Mới mua mà k cài được app messenger vói nhaccuatui trong Ch đem đến hỏi nhân viên thì nhân viên cũng k biết xử lí,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'STORAGE', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+zero_shot,32,"Mình nhận máy hôm 5/10, pin ổn, camera tạm, sóng 4g Viettel ngay trung tâm thành phố thì 2-3 vạch, màn hình thì như người bị viên gan b vàng vàng.nản","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect; Gán sai polarity,
+zero_shot,33,Cho mình hỏi mấy mình bị rơi như thế này sửa chữa bao nhiêu vậy ad..ad xem định giá giùm mình với....,[],[],"{
+  ""aspects"": []
+}",Correct,
+zero_shot,34,Có flat cũng như không đèn lên trước xong ms chụp chẳng nhìn thấy cái gì...còn về sau chưa bik,"[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+zero_shot,35,Tất cả đều Ok. Nhưng về khoảng sóng 4g thì rất tệ. Chơi game fps ping rất cao. Loa nghe rất to và rõ. Nhiệt độ máy cũng khá mát,"[{'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Neutral""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect; Gán sai polarity,
+zero_shot,36,Quá tốt pin trâu dụng thích 2 3 ngày ko cần sac máy mát cấu hình cho game khỏe OK,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+zero_shot,37,"Chơi game bị nhảy cảm ứng, 1 ngón di chuyển 1 ngón ra kill, khi lướt ngón ra kill thì ngón di chuyển bị mất","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+zero_shot,38,"Sản phẩm rất tuyệt vời, nhân viên vui vẻ nhiệt tình, pin trâu, chơi game rất mượt.","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""}
+  ]
+}",Correct,
+zero_shot,39,"Sản phẩm mình mua dùng tốt không xảy ra lỗi như các bạn nói, chơi game tốt 9/10 camera thì cho 8/10 hoi tổng quan là 1 sản phẩm tốt trong tầm giá","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",Gán sai polarity,
+few_shot_3,0,Mình thấy cái này ngon mà vân tay nhạy hiệu năng mạnh mà pin thì hơi yếu nói chung là tốt 5 sao,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Thiếu aspect,
+few_shot_3,1,Mới mua máy này.ok.chất.mượt như 1 số chỗ.chạy ok.tóm lại là mk săn thành công sau 1 tuần mong nó,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Thiếu aspect,
+few_shot_3,2,"Mình mua được 25 ngay rồi. Nói thật mọi thứ rất tuyệt vời không thể chê vào đây được, nhưng cái gì cũng có khuyết điểm của nó cả A51 này có mỗi 1 cái là kết nối bluetooth vơi loa kéo là kém. Còn mòn mọi mặt là rất ko.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""FEATURES"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Correct,
+few_shot_3,3,Nói chung cũng được. Nhưng phần viết tin nhắn hơi bực bội một chút.không hiển thị đầy đủ ví dụ như dấu sắc huyền hỏi ngã nặng.phải nhấn và giữ mới có. Làm mất  thời gian quá,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect; Gán sai polarity,
+few_shot_3,4,Điện thoại mình mới mua hôm qua hết pin sạc 7 tiếng mà không đầy pin  vậy mà nói sạc nhanh thua cái điện bình thường nữa nên nghĩ lại khi mua điện thoại này,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""FEATURES"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+few_shot_3,5,Đã dùng được hơn năm và đã mất. Máy tốt nên kg nói về ưu điểm. Về khuyết điểm là . Vân tay khá tệ khi ra mồ hôi tay là kg mở được. Phải lau khô cả phím home. Cái này phải học hỏi binh đoàn android. Đã lên đến 20 chai mà không có mở khóa gương mặt. Về bảo mật thì tôi bị mất máy. Phải dùng ip mới tìm được ip và kg tìm được. Ai cg nói là nó biến thành cục gạch tôi không tin.,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""FEATURES"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""SER&ACC"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+few_shot_3,6,Máy mua được hơn  một tháng  cập nhật phần mềm mới giờ  đđịnh vị cứ tắt mở hao pin nóng máy chán quá,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Correct,
+few_shot_3,7,Máy dùng cũng ok nhưng chơi game hơi dật .......................................,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Neutral""
+    }
+  ]
+}",Correct,
+few_shot_3,8,Mua sản phẩm về thường xuyên bị tình trạnh tự động gửi sms trừ tiền. Đã thử lấy sim mới lắp vào để không cũng tự bị trù tiền.,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""FEATURES"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+few_shot_3,9,"Tốt sài mấy ngày đầu vẫn bình thường, pin trâu, với giá này thì dc vậy là tốt lắm r, cầm thấy chắc tay, phù hợp nhu cầu, đặc biệt là nhân viên phục vụ siêu tốt luôn","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Neutral""
+    },
+    {
+      ""aspect"": ""DESIGN"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""SER&ACC"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Không tách đúng aspect,
+few_shot_3,10,"mình thấy kiểu dáng của ip11 cũng rất đẹp,giá tiền hợp lý trong bộ 3 ip,chỉ có màn hình là bị cắt giảm chưa hợp lý lắm.","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""DESIGN"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Neutral""
+    },
+    {
+      ""aspect"": ""SCREEN"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Gán sai polarity,
+few_shot_3,11,Mới rước e nó về đc tuần nói chung khá ổn ...pin sài lặt vặt lướt web đc 2 ngày ... thiết kế đẹp ổn trong tầm giá cho 5*,"[{'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Neutral""
+    },
+    {
+      ""aspect"": ""DESIGN"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Neutral""
+    }
+  ]
+}",Correct,
+few_shot_3,12,"Mua đúng 1 tuần, hàng kém, đã trả lại chấp nhận lỗ 20% không muốn bình luận gì thêm.","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Correct,
+few_shot_3,13,điện thoại đẹp.camera ok pin ổn.nhân viên bán hàng vui vẻ nhiệt tình.mọi thứ điều ok,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""DESIGN"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""CAMERA"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""SER&ACC"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Correct,
+few_shot_3,14,Mới ra mua thì ko có tặng gì .giờ lại có quà tặng . dùng thì đc tiếc ko có samsung pay vỏ bằng nhựa nên dễ bị trầy mặc dù đeo ốp còn mọi thứ đều ok..giá tàm này hơi mắc nói chubg thích là mua thui,"[{'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'PRICE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""DESIGN"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Thiếu aspect,
+few_shot_3,15,Sản phẩm dùng rất oki tôi rất hài lòng pin rất trâu và chụp ảnh rất nét và đẹp tôi đánh giá vivo s1pro là máy có tầm giá trung rất hợp lý chơi game tốt và chụp ảnh nét và máy vận hành mượt và tôi đánh giá IPhone vs sam sungs20 .utrall là 100 điểm thì tôi đánh giá vivo s1pro là 85 điểm,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""CAMERA"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+few_shot_3,16,"Nhanh hao pin, không làm gì cũng hao, làm sao để hiển thị thông báo trên màn hình khoá","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Neutral'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""FEATURES"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+few_shot_3,17,"Sạt thì nhanh nhưng pin cũg xài nhanh hêt
+Máy nhanh nóng
+Cảm ứng ko nhãy lăm chắc do xài cường lực
+- 3 cái nhược điểm mà mh đã xài máy trong 1 tháng qua,còn lại thì máy này xài rất ok.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""SCREEN"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect; Gán sai polarity,
+few_shot_3,18,Mình mới mua.Dùng 1 ngày thấy pin trâu.cũng mượt. Dùng ok. Dùng làm máy phụ cày game ngon . Còn thời gian sẽ trả lời về sau máy ntn .😃 tầm giá đó là ổn,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Neutral""
+    }
+  ]
+}",Gán sai polarity,
+few_shot_3,19,Dạ cho em hỏi. 11 pro max sạc vào rất nóng máy. Xài bằng sạc dự phòng mua ở tgdd luôn. Đã thử lấy sạc sạc cho máy khác thì lại không nóng. Do dòng nay sạc nóng vậy hay sao ạ.,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Correct,
+few_shot_3,20,"Sử dụng được đúng 2 tháng. Bây giờ màn hình hay bị đơ ko thao tác được, phải tắt máy rồi mở lại mới thao tác đc tiếp tục trên màn hình. Tắt nguồn, khởi động lại vài chục lần rồi vẫn không ăn thua. Mong có hướng giải quyết","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""SCREEN"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+few_shot_3,21,Ok mọi thứ. Nhưng k hiểu tại sao từ lúc mình mua máy tại tgdd về sạc 2h30p đầy. Sau 2 tháng sd thì h sạc tận 3h. Xin chỉ cách khắc phục ạ,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect,
+few_shot_3,22,"Vsmart active 3 rất ổn , giá cả tốt, chúc tập đoàn vingroup ngày càng vương cao, sản xuất nhiều sản phẩm thông minh hơn nữa.","[{'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Thiếu aspect,
+few_shot_3,23,"máy ngon, mượt, không thấy đơ cảm ứng như mọi người đã nói trên này, pin tốt sạc nhanh nữa, mọi người yên tâm khi mua a70 này vì samsung biết lắng nghe người dùng nên thường xuyên cập nhật bản vá lỗi ...","[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]",[],"{
+  ""aspects"": [
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Positive""
+    },
+    ""SCREEN"",
+      ""sentiment"": ""Neutral""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Output sai format JSON; Thiếu aspect,
+few_shot_3,24,Mình đã xài 2  cái updat lên rồi loa hát rè như muốn đức cái màn nhỉ vậy đó kg đáng đồng tiền minh bỏ ra voi 14990 thua rồi,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","[{'aspect': 'SOUND', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""SOUND"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+few_shot_3,25,"Sản phẩm không tốt máy chạy chậm nhiều lúc bị đơ ,mới mua chưa đc 1 tháng nhưng muốn đổi quá","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Correct,
+few_shot_3,26,"Ko giống như trong ảnh mô tả, cảm biến vân tay ko giống như màu máy. 1 sao là đủ","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}]","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""DESIGN"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Không tách đúng aspect,
+few_shot_3,27,Quá tuyệt vời. Camera chụp đêm ngày gì cũng quá tuyêt. Sắc nét. Cấu hình ổn. Mỏng nhẹ. Nói chung tổng quát thì ok vs tầm khúc giá ♥,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""CAMERA"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""DESIGN"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Neutral""
+    }
+  ]
+}",Correct,
+few_shot_3,28,"Bắt wifi quá kém luôn, nhiều khi muốn đập đt
+Chơi game thì kế wifi vẫn lag, dc cái dòng máy đẹp","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""DESIGN"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+few_shot_3,29,"GPU A70 cao vậy mà bạn PUBG HDR dưới nhị. Còn tuy chọn hỗ trợ HD Ultra mà. Số hiệu nặng còn mảnh hồn cả snapdragon 710 một số mấy khác ngang ngửa 712 những tiến trình kèm hơn 710. Chỉ mới hơn 710 thời còn tes hiệu năng ngang ngửa được với 712 xiaomi, vivo,..thông số thì tốt, đấu đá thì tốt. Trại nghiệm lúc đầu tốt, sau thấy nạn. PUBG không còn mượt nữa dù là chơi HD...","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+few_shot_3,30,"Chơi thì rất ổn cấu hình ổn cho giá tầm 3 triệu này nhưng một điều khiến tôi rất khó chịu khi sử dụng chiếc điện thoại này vì bắt wifi quá yếu mặc dù đã cập nhật phần mềm lên 10 mà vẫn bắt wifi rất yêu,mong nhà sx khắc phục lỗi này.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Neutral""
+    },
+    {
+      ""aspect"": ""FEATURES"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Correct,
+few_shot_3,31,Mới mua mà k cài được app messenger vói nhaccuatui trong Ch đem đến hỏi nhân viên thì nhân viên cũng k biết xử lí,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'STORAGE', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""SER&ACC"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+few_shot_3,32,"Mình nhận máy hôm 5/10, pin ổn, camera tạm, sóng 4g Viettel ngay trung tâm thành phố thì 2-3 vạch, màn hình thì như người bị viên gan b vàng vàng.nản","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""CAMERA"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""SCREEN"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""FEATURES"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Gán sai polarity,
+few_shot_3,33,Cho mình hỏi mấy mình bị rơi như thế này sửa chữa bao nhiêu vậy ad..ad xem định giá giùm mình với....,[],"[{'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Neutral""
+    }
+  ]
+}",Không tách đúng aspect,
+few_shot_3,34,Có flat cũng như không đèn lên trước xong ms chụp chẳng nhìn thấy cái gì...còn về sau chưa bik,"[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""CAMERA"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Correct,
+few_shot_3,35,Tất cả đều Ok. Nhưng về khoảng sóng 4g thì rất tệ. Chơi game fps ping rất cao. Loa nghe rất to và rõ. Nhiệt độ máy cũng khá mát,"[{'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""FEATURES"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""SER&ACC"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+few_shot_3,36,Quá tốt pin trâu dụng thích 2 3 ngày ko cần sac máy mát cấu hình cho game khỏe OK,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Correct,
+few_shot_3,37,"Chơi game bị nhảy cảm ứng, 1 ngón di chuyển 1 ngón ra kill, khi lướt ngón ra kill thì ngón di chuyển bị mất","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""SCREEN"",
+      ""sentiment"": ""Negative""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Negative""
+    }
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+few_shot_3,38,"Sản phẩm rất tuyệt vời, nhân viên vui vẻ nhiệt tình, pin trâu, chơi game rất mượt.","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""SER&ACC"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""BATTERY"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    }
+  ]
+}",Correct,
+few_shot_3,39,"Sản phẩm mình mua dùng tốt không xảy ra lỗi như các bạn nói, chơi game tốt 9/10 camera thì cho 8/10 hoi tổng quan là 1 sản phẩm tốt trong tầm giá","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {
+      ""aspect"": ""GENERAL"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PERFORMANCE"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""CAMERA"",
+      ""sentiment"": ""Positive""
+    },
+    {
+      ""aspect"": ""PRICE"",
+      ""sentiment"": ""Neutral""
+    }
+  ]
+}",Correct,
+cot,0,Mình thấy cái này ngon mà vân tay nhạy hiệu năng mạnh mà pin thì hơi yếu nói chung là tốt 5 sao,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The opinion expressions in the comment are: ""ngon"", ""vân tay nhạy"", ""hiệu năng mạnh"", ""pin thì hơi yếu"", ""nói chung là tốt"", ""5 sao"". These express sentiments about different aspects of the product.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""vân tay nhạy"" → **FEATURES** (related to fingerprint sensor functionality)  
+- ""hiệu năng mạnh"" → **PERFORMANCE**  
+- ""pin thì hơi yếu"" → **BATTERY**  
+- ""nói chung là tốt"" and ""5 sao"" → **GENERAL** (overall evaluation)  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- ""vân tay nhạy"" → **Positive**  
+- ""hiệu năng mạnh"" → **Positive**  
+- ""pin thì hơi yếu"" → **Negative**  
+- ""nói chung là tốt"" and ""5 sao"" → **Positive**  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Correct,
+cot,1,Mới mua máy này.ok.chất.mượt như 1 số chỗ.chạy ok.tóm lại là mk săn thành công sau 1 tuần mong nó,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The comment contains the following opinion expressions: ""mượt như 1 số chỗ"", ""chạy ok"", and ""mk săn thành công sau 1 tuần"". These indicate positive sentiments about performance and possibly general satisfaction.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""mượt như 1 số chỗ"" and ""chạy ok"" relate to the **PERFORMANCE** of the device.  
+- ""mk săn thành công sau 1 tuần"" implies a general sense of satisfaction, which maps to the **GENERAL** aspect.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- ""mượt như 1 số chỗ"" and ""chạy ok"" express positive sentiment about **PERFORMANCE**.  
+- ""mk săn thành công sau 1 tuần"" expresses a positive sentiment about the **GENERAL** experience.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+cot,2,"Mình mua được 25 ngay rồi. Nói thật mọi thứ rất tuyệt vời không thể chê vào đây được, nhưng cái gì cũng có khuyết điểm của nó cả A51 này có mỗi 1 cái là kết nối bluetooth vơi loa kéo là kém. Còn mòn mọi mặt là rất ko.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""mọi thứ rất tuyệt vời không thể chê vào đây được"" → Positive sentiment  
+- ""kết nối bluetooth với loa kéo là kém"" → Negative sentiment  
+- ""mòn mọi mặt là rất ko"" → Negative sentiment (likely a typo for ""không"", meaning ""not good"")  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""mọi thứ rất tuyệt vời không thể chê vào đây được"" → GENERAL (refers to overall product experience)  
+- ""kết nối bluetooth với loa kéo là kém"" → FEATURES (Bluetooth connectivity is a feature)  
+- ""mòn mọi mặt là rất ko"" → PERFORMANCE (implying poor performance or functionality)  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- GENERAL → Positive  
+- FEATURES → Negative  
+- PERFORMANCE → Negative  
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Không tách đúng aspect,
+cot,3,Nói chung cũng được. Nhưng phần viết tin nhắn hơi bực bội một chút.không hiển thị đầy đủ ví dụ như dấu sắc huyền hỏi ngã nặng.phải nhấn và giữ mới có. Làm mất  thời gian quá,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""Nói chung cũng được"" → General positive sentiment about the product overall.  
+- ""phần viết tin nhắn hơi bực bội một chút"" → Negative sentiment about the messaging feature.  
+- ""không hiển thị đầy đủ ví dụ như dấu sắc huyền hỏi ngã nặng"" → Negative sentiment about the display of special characters.  
+- ""phải nhấn và giữ mới có"" → Negative sentiment about the need for extra steps to access characters.  
+- ""Làm mất thời gian quá"" → Negative sentiment about the inconvenience caused.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""Nói chung cũng được"" → GENERAL  
+- ""phần viết tin nhắn hơi bực bội một chút"" → FEATURES (related to messaging functionality)  
+- ""không hiển thị đầy đủ ví dụ như dấu sắc huyền hỏi ngã nặng"" → SCREEN (related to screen display or keyboard input)  
+- ""phải nhấn và giữ mới có"" → FEATURES (related to input method or keyboard behavior)  
+- ""Làm mất thời gian quá"" → PERFORMANCE (as it relates to usability and efficiency)
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- GENERAL → Positive  
+- FEATURES → Negative  
+- SCREEN → Negative  
+- PERFORMANCE → Negative  
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+cot,4,Điện thoại mình mới mua hôm qua hết pin sạc 7 tiếng mà không đầy pin  vậy mà nói sạc nhanh thua cái điện bình thường nữa nên nghĩ lại khi mua điện thoại này,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The key opinion expressions in the comment are:  
+- ""hết pin sạc 7 tiếng mà không đầy pin"" (ran out of battery after charging for 7 hours but didn't fully charge)  
+- ""nói sạc nhanh thua cái điện bình thường nữa"" (claiming fast charging is worse than a regular phone)  
+- ""nên nghĩ lại khi mua điện thoại này"" (should reconsider buying this phone)  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""hết pin sạc 7 tiếng mà không đầy pin"" relates to **BATTERY** (charging performance).  
+- ""nói sạc nhanh thua cái điện bình thường nữa"" also relates to **BATTERY** (fast charging capability).  
+- ""nên nghĩ lại khi mua điện thoại này"" is a general negative sentiment about the product, which maps to **GENERAL**.  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- **BATTERY**: Negative (the user is expressing dissatisfaction with the battery and fast charging).  
+- **GENERAL**: Negative (the user is advising others to reconsider purchasing the phone, indicating overall dissatisfaction).  
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+cot,5,Đã dùng được hơn năm và đã mất. Máy tốt nên kg nói về ưu điểm. Về khuyết điểm là . Vân tay khá tệ khi ra mồ hôi tay là kg mở được. Phải lau khô cả phím home. Cái này phải học hỏi binh đoàn android. Đã lên đến 20 chai mà không có mở khóa gương mặt. Về bảo mật thì tôi bị mất máy. Phải dùng ip mới tìm được ip và kg tìm được. Ai cg nói là nó biến thành cục gạch tôi không tin.,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""Máy tốt nên kg nói về ưu điểm"" → indicates a positive sentiment towards the general quality of the device.  
+- ""Vân tay khá tệ khi ra mồ hôi tay là kg mở được"" → expresses a negative sentiment about the fingerprint sensor.  
+- ""Phải lau khô cả phím home"" → implies dissatisfaction with the fingerprint sensor functionality.  
+- ""Đã lên đến 20 chai mà không có mở khóa gương mặt"" → expresses a negative sentiment about facial unlock feature.  
+- ""Bảo mật thì tôi bị mất máy"" → indicates a negative sentiment about security features.  
+- ""Ai cg nói là nó biến thành cục gạch tôi không tin"" → suggests a neutral or slightly positive sentiment, as it's a personal belief and not directly an opinion on a specific aspect.  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""Máy tốt nên kg nói về ưu điểm"" → GENERAL  
+- ""Vân tay khá tệ khi ra mồ hôi tay là kg mở được"" → FEATURES (fingerprint sensor)  
+- ""Phải lau khô cả phím home"" → FEATURES (fingerprint sensor)  
+- ""Đã lên đến 20 chai mà không có mở khóa gương mặt"" → FEATURES (facial unlock)  
+- ""Bảo mật thì tôi bị mất máy"" → FEATURES (security)  
+- ""Ai cg nói là nó biến thành cục gạch tôi không tin"" → GENERAL  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- GENERAL: Positive (""Máy tốt"")  
+- FEATURES (fingerprint sensor): Negative (""vân tay khá tệ"", ""phải lau khô"")  
+- FEATURES (facial unlock): Negative (""không có mở khóa gương mặt"")  
+- FEATURES (security): Negative (""bị mất máy"")  
+- GENERAL: Neutral (""tôi không tin"" is a personal belief, not a direct sentiment on the product)  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""}
+  ]
+}",Gán sai polarity,
+cot,6,Máy mua được hơn  một tháng  cập nhật phần mềm mới giờ  đđịnh vị cứ tắt mở hao pin nóng máy chán quá,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The opinion expressions in the comment are: ""hao pin"", ""nóng máy"", and ""chán quá"". These convey negative sentiments about battery life, device temperature, and overall experience.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""hao pin"" relates to **BATTERY**.  
+- ""nóng máy"" relates to **PERFORMANCE** (as it refers to overheating, which is a performance issue).  
+- ""chán quá"" is a general expression of dissatisfaction, so it maps to **GENERAL**.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- ""hao pin"" → **Negative**  
+- ""nóng máy"" → **Negative**  
+- ""chán quá"" → **Negative**
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",Không tách đúng aspect,
+cot,7,Máy dùng cũng ok nhưng chơi game hơi dật .......................................,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'GENERAL', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""dùng cũng ok"" implies a neutral to slightly positive sentiment about the general usage of the device.  
+- ""chơi game hơi dật"" indicates a negative sentiment regarding performance when playing games.  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""dùng cũng ok"" relates to the **GENERAL** aspect.  
+- ""chơi game hơi dật"" relates to **PERFORMANCE**.  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- ""dùng cũng ok"" → **Neutral** (slightly positive but not strongly expressed).  
+- ""chơi game hơi dật"" → **Negative** (the phrase suggests instability or poor performance).  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+cot,8,Mua sản phẩm về thường xuyên bị tình trạnh tự động gửi sms trừ tiền. Đã thử lấy sim mới lắp vào để không cũng tự bị trù tiền.,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The key opinion expressions are: ""thường xuyên bị tình trạnh tự động gửi sms trừ tiền"" (often experiences the situation of automatically sending SMS and deducting money) and ""đã thử lấy sim mới lắp vào để không cũng tự bị trù tiền"" (tried using a new SIM card but still got charged automatically). These express dissatisfaction with the product's behavior.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+The issue described is related to the product's functionality or behavior, which falls under the **FEATURES** aspect, as it refers to how the product operates and interacts with the user (in this case, unauthorized charges via SMS).
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+The sentiment expressed is clearly **Negative**, as the user is frustrated with the automatic deduction of money without their consent.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+cot,9,"Tốt sài mấy ngày đầu vẫn bình thường, pin trâu, với giá này thì dc vậy là tốt lắm r, cầm thấy chắc tay, phù hợp nhu cầu, đặc biệt là nhân viên phục vụ siêu tốt luôn","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""Tốt sài mấy ngày đầu vẫn bình thường"" → indicates a positive sentiment about general usage or performance.  
+- ""pin trâu"" → ""trâu"" is slang for strong or long-lasting, indicating a positive sentiment about battery life.  
+- ""với giá này thì dc vậy là tốt lắm r"" → implies that the price is reasonable and the product is good for the price, indicating a positive sentiment about price.  
+- ""cầm thấy chắc tay"" → describes a positive tactile experience, likely related to design or build quality.  
+- ""phù hợp nhu cầu"" → indicates that the product meets the user's needs, which can be mapped to the GENERAL aspect.  
+- ""nhân viên phục vụ siêu tốt luôn"" → refers to excellent service, which maps to SER&ACC (Service & Accessories).  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""Tốt sài mấy ngày đầu vẫn bình thường"" → GENERAL  
+- ""pin trâu"" → BATTERY  
+- ""với giá này thì dc vậy là tốt lắm r"" → PRICE  
+- ""cầm thấy chắc tay"" → DESIGN  
+- ""phù hợp nhu cầu"" → GENERAL  
+- ""nhân viên phục vụ siêu tốt luôn"" → SER&ACC  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- GENERAL: Positive (""tốt"", ""phù hợp nhu cầu"")  
+- BATTERY: Positive (""pin trâu"")  
+- PRICE: Positive (""với giá này thì dc vậy là tốt lắm r"")  
+- DESIGN: Positive (""cầm thấy chắc tay"")  
+- SER&ACC: Positive (""siêu tốt"")  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""}
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+cot,10,"mình thấy kiểu dáng của ip11 cũng rất đẹp,giá tiền hợp lý trong bộ 3 ip,chỉ có màn hình là bị cắt giảm chưa hợp lý lắm.","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""kiểu dáng của ip11 cũng rất đẹp"" → expresses a positive opinion about the design.  
+- ""giá tiền hợp lý trong bộ 3 ip"" → expresses a positive opinion about the price.  
+- ""chỉ có màn hình là bị cắt giảm chưa hợp lý lắm"" → expresses a negative opinion about the screen.  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""kiểu dáng"" → DESIGN  
+- ""giá tiền"" → PRICE  
+- ""màn hình"" → SCREEN  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- DESIGN: Positive (""rất đẹp"")  
+- PRICE: Positive (""hợp lý"")  
+- SCREEN: Negative (""bị cắt giảm chưa hợp lý lắm"")  
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+cot,11,Mới rước e nó về đc tuần nói chung khá ổn ...pin sài lặt vặt lướt web đc 2 ngày ... thiết kế đẹp ổn trong tầm giá cho 5*,"[{'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""khá ổn"" → indicates a general positive sentiment.  
+- ""pin sài lặt vặt lướt web đc 2 ngày"" → expresses a negative sentiment about battery life (not lasting long enough for basic use).  
+- ""thiết kế đẹp ổn trong tầm giá"" → expresses a positive sentiment about design.  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""khá ổn"" → GENERAL (as it refers to overall performance or satisfaction).  
+- ""pin sài lặt vặt lướt web đc 2 ngày"" → BATTERY (as it refers to battery life).  
+- ""thiết kế đẹp ổn trong tầm giá"" → DESIGN (as it refers to the product's design).  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- ""khá ổn"" → Positive (general satisfaction).  
+- ""pin sài lặt vặt lướt web đc 2 ngày"" → Negative (battery life is insufficient).  
+- ""thiết kế đẹp ổn trong tầm giá"" → Positive (design is good for the price).  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Gán sai polarity,
+cot,12,"Mua đúng 1 tuần, hàng kém, đã trả lại chấp nhận lỗ 20% không muốn bình luận gì thêm.","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The key opinion expressions in the comment are: ""hàng kém"" (poor quality), ""đã trả lại chấp nhận lỗ 20%"" (returned and accepted a 20% loss), and ""không muốn bình luận gì thêm"" (do not want to add any more comments). These express dissatisfaction with the product.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+The phrase ""hàng kém"" refers to the **GENERAL** aspect, as it is a general comment about the product's quality. The act of returning the product and accepting a loss also relates to the **GENERAL** aspect, as it reflects an overall negative experience with the purchase.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+The sentiment expressed in the comment is clearly **Negative**, as the user is dissatisfied with the product and had to return it while accepting a loss.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+cot,13,điện thoại đẹp.camera ok pin ổn.nhân viên bán hàng vui vẻ nhiệt tình.mọi thứ điều ok,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""đẹp"" (beautiful) → refers to appearance/design  
+- ""camera ok"" (camera is okay) → refers to camera quality  
+- ""pin ổn"" (battery is stable/okay) → refers to battery performance  
+- ""nhân viên bán hàng vui vẻ nhiệt tình"" (sales staff are cheerful and enthusiastic) → refers to service and accessories (SER&ACC)  
+- ""mọi thứ điều ok"" (everything is okay) → general sentiment about the product  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""đẹp"" → DESIGN  
+- ""camera ok"" → CAMERA  
+- ""pin ổn"" → BATTERY  
+- ""nhân viên bán hàng vui vẻ nhiệt tình"" → SER&ACC  
+- ""mọi thứ điều ok"" → GENERAL  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- ""đẹp"" → Positive  
+- ""camera ok"" → Neutral  
+- ""pin ổn"" → Neutral  
+- ""nhân viên bán hàng vui vẻ nhiệt tình"" → Positive  
+- ""mọi thứ điều ok"" → Neutral  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""}
+  ]
+}",Gán sai polarity,
+cot,14,Mới ra mua thì ko có tặng gì .giờ lại có quà tặng . dùng thì đc tiếc ko có samsung pay vỏ bằng nhựa nên dễ bị trầy mặc dù đeo ốp còn mọi thứ đều ok..giá tàm này hơi mắc nói chubg thích là mua thui,"[{'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""ko có tặng gì"" (didn't give anything) → Negative sentiment about gift/offer.  
+- ""lại có quà tặng"" (now there is a gift) → Positive sentiment about gift/offer.  
+- ""dùng thì đc"" (it works fine) → Neutral or Positive sentiment about general usage.  
+- ""tiếc ko có samsung pay"" (regret not having Samsung Pay) → Negative sentiment about features (Samsung Pay).  
+- ""vỏ bằng nhựa nên dễ bị trầy"" (plastic body, easily scratched) → Negative sentiment about design.  
+- ""mặc dù đeo ốp"" (even though wearing a case) → Contextual clarification for the above point.  
+- ""mọi thứ đều ok"" (everything else is okay) → Neutral or Positive sentiment about general aspects.  
+- ""giá tàm này hơi mắc"" (this price is a bit expensive) → Negative sentiment about price.  
+- ""nói chung thích là mua thui"" (if you like it, just buy it) → Positive sentiment about overall product.  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""ko có tặng gì"", ""lại có quà tặng"" → **FEATURES** (gifts/offers can be considered as part of features or promotions).  
+- ""dùng thì đc"", ""mọi thứ đều ok"" → **GENERAL** (general usability and satisfaction).  
+- ""tiếc ko có samsung pay"" → **FEATURES** (Samsung Pay is a feature).  
+- ""vỏ bằng nhựa nên dễ bị trầy"" → **DESIGN** (body material and durability are part of design).  
+- ""giá tàm này hơi mắc"" → **PRICE** (price evaluation).  
+- ""nói chung thích là mua thui"" → **GENERAL** (overall recommendation).  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- **FEATURES**: Mixed (""ko có tặng gì"" = Negative, ""lại có quà tặng"" = Positive, ""tiếc ko có samsung pay"" = Negative) → Overall Negative (since the user expresses regret over missing a specific feature).  
+- **GENERAL**: Positive (user says ""dùng thì đc"", ""mọi thứ đều ok"", ""nói chung thích là mua thui"").  
+- **DESIGN**: Negative (""vỏ bằng nhựa nên dễ bị trầy"").  
+- **PRICE**: Negative (""giá tàm này hơi mắc"").  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+cot,15,Sản phẩm dùng rất oki tôi rất hài lòng pin rất trâu và chụp ảnh rất nét và đẹp tôi đánh giá vivo s1pro là máy có tầm giá trung rất hợp lý chơi game tốt và chụp ảnh nét và máy vận hành mượt và tôi đánh giá IPhone vs sam sungs20 .utrall là 100 điểm thì tôi đánh giá vivo s1pro là 85 điểm,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The opinion expressions in the comment are: ""dùng rất oki"", ""rất hài lòng"", ""pin rất trâu"", ""chụp ảnh rất nét và đẹp"", ""tầm giá trung rất hợp lý"", ""chơi game tốt"", ""chụp ảnh nét"", ""máy vận hành mượt"", ""đánh giá vivo s1pro là 85 điểm"".
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""dùng rất oki"" → GENERAL  
+- ""rất hài lòng"" → GENERAL  
+- ""pin rất trâu"" → BATTERY  
+- ""chụp ảnh rất nét và đẹp"" → CAMERA  
+- ""tầm giá trung rất hợp lý"" → PRICE  
+- ""chơi game tốt"" → PERFORMANCE  
+- ""chụp ảnh nét"" → CAMERA  
+- ""máy vận hành mượt"" → PERFORMANCE  
+- ""đánh giá vivo s1pro là 85 điểm"" → GENERAL  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- ""dùng rất oki"" → Positive  
+- ""rất hài lòng"" → Positive  
+- ""pin rất trâu"" → Positive  
+- ""chụp ảnh rất nét và đẹp"" → Positive  
+- ""tầm giá trung rất hợp lý"" → Positive  
+- ""chơi game tốt"" → Positive  
+- ""chụp ảnh nét"" → Positive  
+- ""máy vận hành mượt"" → Positive  
+- ""đánh giá vivo s1pro là 85 điểm"" → Positive  
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""}
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+cot,16,"Nhanh hao pin, không làm gì cũng hao, làm sao để hiển thị thông báo trên màn hình khoá","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Neutral'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Neutral'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""Nhanh hao pin"" (battery drains quickly)  
+- ""không làm gì cũng hao"" (drains even when doing nothing)  
+- ""làm sao để hiển thị thông báo trên màn hình khoá"" (how to display notifications on the lock screen)  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""Nhanh hao pin"" and ""không làm gì cũng hao"" relate to **BATTERY**.  
+- ""làm sao để hiển thị thông báo trên màn hình khoá"" relates to **SCREEN** (as it involves the lock screen display functionality).  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- For **BATTERY**, the expressions indicate dissatisfaction, so the sentiment is **Negative**.  
+- For **SCREEN**, the user is asking for a feature, which implies a neutral inquiry without clear positive or negative sentiment. So the sentiment is **Neutral**.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Neutral""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+cot,17,"Sạt thì nhanh nhưng pin cũg xài nhanh hêt
+Máy nhanh nóng
+Cảm ứng ko nhãy lăm chắc do xài cường lực
+- 3 cái nhược điểm mà mh đã xài máy trong 1 tháng qua,còn lại thì máy này xài rất ok.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""Sạt thì nhanh nhưng pin cũg xài nhanh hêt"" → expresses a negative opinion about battery life (""pin cũg xài nhanh hêt"").  
+- ""Máy nhanh nóng"" → expresses a negative opinion about performance or heat (""nóng"").  
+- ""Cảm ứng ko nhãy lăm chắc do xài cường lực"" → expresses a negative opinion about screen responsiveness (""cảm ứng ko nhãy lăm chắc"").  
+- ""3 cái nhược điểm mà mh đã xài máy trong 1 tháng qua, còn lại thì máy này xài rất ok"" → overall positive sentiment towards the phone, but only after listing three negatives.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""pin cũg xài nhanh hêt"" → **BATTERY**  
+- ""Máy nhanh nóng"" → **PERFORMANCE** (as it refers to overheating during performance)  
+- ""Cảm ứng ko nhãy lăm chắc"" → **SCREEN**  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- BATTERY: Negative (""xài nhanh hêt"")  
+- PERFORMANCE: Negative (""nóng"")  
+- SCREEN: Negative (""ko nhãy lăm chắc"")  
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect; Gán sai polarity,
+cot,18,Mình mới mua.Dùng 1 ngày thấy pin trâu.cũng mượt. Dùng ok. Dùng làm máy phụ cày game ngon . Còn thời gian sẽ trả lời về sau máy ntn .😃 tầm giá đó là ổn,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""pin trâu"" (battery is slow/weak) – Negative sentiment about battery.  
+- ""cũng mượt"" (also smooth) – Positive sentiment about performance.  
+- ""Dùng ok"" (It's okay to use) – Neutral sentiment about general usage.  
+- ""Dùng làm máy phụ cày game ngon"" (Good for playing games as a secondary device) – Positive sentiment about performance or general usage.  
+- ""tầm giá đó là ổn"" (the price is reasonable for that range) – Positive sentiment about price.  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""pin trâu"" → BATTERY  
+- ""cũng mượt"" → PERFORMANCE  
+- ""Dùng ok"" → GENERAL  
+- ""Dùng làm máy phụ cày game ngon"" → PERFORMANCE  
+- ""tầm giá đó là ổn"" → PRICE  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- BATTERY: Negative  
+- PERFORMANCE: Positive  
+- GENERAL: Neutral  
+- PRICE: Positive  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",Gán sai polarity,
+cot,19,Dạ cho em hỏi. 11 pro max sạc vào rất nóng máy. Xài bằng sạc dự phòng mua ở tgdd luôn. Đã thử lấy sạc sạc cho máy khác thì lại không nóng. Do dòng nay sạc nóng vậy hay sao ạ.,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The opinion expressions in the comment are:  
+- ""sạc vào rất nóng máy"" (charging causes the device to get very hot)  
+- ""Xài bằng sạc dự phòng mua ở tgdd luôn"" (always use a power bank bought from TGDĐ)  
+- ""Đã thử lấy sạc sạc cho máy khác thì lại không nóng"" (tested using the same charger on another device, and it didn't get hot)  
+- ""Do dòng nay sạc nóng vậy hay sao ạ"" (Is it because this model gets hot when charging?)  
+
+From these, the main opinion is about the device getting hot when charging.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+The opinion about the device getting hot during charging relates to the **BATTERY** aspect, as it involves the charging process and heat generation.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+The sentiment expressed is **Negative**, as the user is concerned about the device getting hot when charging, which is an undesirable experience.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+cot,20,"Sử dụng được đúng 2 tháng. Bây giờ màn hình hay bị đơ ko thao tác được, phải tắt máy rồi mở lại mới thao tác đc tiếp tục trên màn hình. Tắt nguồn, khởi động lại vài chục lần rồi vẫn không ăn thua. Mong có hướng giải quyết","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The key opinion expressions are: ""màn hình hay bị đơ ko thao tác được"", ""phải tắt máy rồi mở lại mới thao tác đc tiếp tục trên màn hình"", ""tắt nguồn, khởi động lại vài chục lần rồi vẫn không ăn thua"", and ""Mong có hướng giải quyết"". These express dissatisfaction with the screen's performance and the lack of a solution.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+The issue described (""màn hình hay bị đơ"") relates to the **SCREEN** aspect. The repeated need to restart the device suggests a broader **PERFORMANCE** issue, but since the specific problem is related to the screen freezing, it is more accurately mapped to **SCREEN**.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+The sentiment expressed toward the **SCREEN** is clearly **Negative**, as the user is frustrated with its malfunctioning behavior and inability to resolve it through restarting.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+cot,21,Ok mọi thứ. Nhưng k hiểu tại sao từ lúc mình mua máy tại tgdd về sạc 2h30p đầy. Sau 2 tháng sd thì h sạc tận 3h. Xin chỉ cách khắc phục ạ,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The user mentions ""sạc 2h30p đầy"" (charged fully in 2h30m) and ""sạc tận 3h"" (now takes up to 3h to charge), which are expressions related to charging time. These indicate a negative change in performance over time.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+The expressions about charging time relate to the **BATTERY** aspect, as they pertain to how quickly the device charges.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+The initial charging time was acceptable (2h30m), but now it has worsened to 3h, which is a **Negative** sentiment regarding battery performance.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+cot,22,"Vsmart active 3 rất ổn , giá cả tốt, chúc tập đoàn vingroup ngày càng vương cao, sản xuất nhiều sản phẩm thông minh hơn nữa.","[{'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""rất ổn"" (very stable/good)  
+- ""giá cả tốt"" (good price)  
+- ""chúc tập đoàn vingroup ngày càng vương cao"" (wishing VinGroup to rise higher and higher)  
+- ""sản xuất nhiều sản phẩm thông minh hơn nữa"" (produce more intelligent products)  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""rất ổn"" → GENERAL (general satisfaction with the product)  
+- ""giá cả tốt"" → PRICE (price is good)  
+- ""chúc tập đoàn vingroup ngày càng vương cao"" → GENERAL (general positive sentiment towards the company)  
+- ""sản xuất nhiều sản phẩm thông minh hơn nữa"" → GENERAL (general suggestion for future improvements)  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- ""rất ổn"" → Positive  
+- ""giá cả tốt"" → Positive  
+- ""chúc tập đoàn vingroup ngày càng vương cao"" → Positive  
+- ""sản xuất nhiều sản phẩm thông minh hơn nữa"" → Neutral (this is a suggestion, not an explicit sentiment about the current product)  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+cot,23,"máy ngon, mượt, không thấy đơ cảm ứng như mọi người đã nói trên này, pin tốt sạc nhanh nữa, mọi người yên tâm khi mua a70 này vì samsung biết lắng nghe người dùng nên thường xuyên cập nhật bản vá lỗi ...","[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""máy ngon"" → positive sentiment about overall performance  
+- ""mượt"" → positive sentiment about performance  
+- ""không thấy đơ cảm ứng"" → positive sentiment about performance or touch responsiveness  
+- ""pin tốt"" → positive sentiment about battery  
+- ""sạc nhanh"" → positive sentiment about battery  
+- ""yên tâm khi mua a70 này"" → positive sentiment about general purchase experience  
+- ""samsung biết lắng nghe người dùng nên thường xuyên cập nhật bản vá lỗi"" → positive sentiment about general product support  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""máy ngon"", ""mượt"", ""không thấy đơ cảm ứng"" → PERFORMANCE  
+- ""pin tốt"", ""sạc nhanh"" → BATTERY  
+- ""yên tâm khi mua a70 này"" → GENERAL  
+- ""samsung biết lắng nghe người dùng nên thường xuyên cập nhật bản vá lỗi"" → GENERAL  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- PERFORMANCE → Positive  
+- BATTERY → Positive  
+- GENERAL → Positive  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+cot,24,Mình đã xài 2  cái updat lên rồi loa hát rè như muốn đức cái màn nhỉ vậy đó kg đáng đồng tiền minh bỏ ra voi 14990 thua rồi,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The key opinion expressions are:  
+- ""loa hát rè như muốn đức cái màn"" (the speaker is criticizing the loudspeaker for sounding distorted or broken, implying a negative experience).  
+- ""kg đáng đồng tiền minh bỏ ra"" (not worth the money spent, clearly negative sentiment).  
+- ""voi 14990 thua rồi"" (spent 14,990 and it's a loss, also negative).  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""loa hát rè như muốn đức cái màn"" refers to the **SOUND QUALITY**, which is not explicitly listed in the allowed aspect labels. However, it can be mapped to **GENERAL** as it relates to the overall user experience of the product.  
+- ""kg đáng đồng tiền minh bỏ ra"" and ""voi 14990 thua rồi"" relate to the **PRICE** aspect since they express dissatisfaction with the cost relative to value.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- For **GENERAL**, the sentiment is **Negative** due to the poor sound quality.  
+- For **PRICE**, the sentiment is **Negative** because the user feels the price was not justified by the product's performance.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+cot,25,"Sản phẩm không tốt máy chạy chậm nhiều lúc bị đơ ,mới mua chưa đc 1 tháng nhưng muốn đổi quá","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The opinion expressions in the comment are: ""không tốt"", ""chạy chậm"", ""bị đơ"", ""muốn đổi"". These express dissatisfaction with the product's performance.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+The expressions ""không tốt"", ""chạy chậm"", and ""bị đơ"" are related to the **PERFORMANCE** of the product. The expression ""muốn đổi"" is a consequence of the poor performance, not an aspect itself.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+The sentiment associated with the PERFORMANCE aspect is **Negative**, as the user is expressing dissatisfaction with the product's performance.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+cot,26,"Ko giống như trong ảnh mô tả, cảm biến vân tay ko giống như màu máy. 1 sao là đủ","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}]","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The opinion expressions are: ""Ko giống như trong ảnh mô tả"" (Does not look like in the description), ""cảm biến vân tay ko giống như màu máy"" (fingerprint sensor does not match the phone's color), and ""1 sao là đủ"" (1 star is enough). These indicate dissatisfaction with the product's appearance compared to the description.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""Ko giống như trong ảnh mô tả"" and ""cảm biến vân tay ko giống như màu máy"" relate to the **DESIGN** of the product.  
+- ""1 sao là đủ"" is a general expression of dissatisfaction, which maps to the **GENERAL** aspect.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- DESIGN: Negative (the user is dissatisfied with the appearance and mismatch between the fingerprint sensor and the phone’s color).  
+- GENERAL: Negative (the user is clearly expressing dissatisfaction by giving it only 1 star).
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",Không tách đúng aspect,
+cot,27,Quá tuyệt vời. Camera chụp đêm ngày gì cũng quá tuyêt. Sắc nét. Cấu hình ổn. Mỏng nhẹ. Nói chung tổng quát thì ok vs tầm khúc giá ♥,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""Quá tuyệt vời"" → very good/awesome  
+- ""Camera chụp đêm ngày gì cũng quá tuyêt"" → camera takes great photos at night and during the day  
+- ""Sắc nét"" → sharp/clear  
+- ""Cấu hình ổn"" → configuration is stable/okay  
+- ""Mỏng nhẹ"" → thin and light  
+- ""Nói chung tổng quát thì ok vs tầm khúc giá"" → overall, it's okay for its price range  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""Camera chụp đêm ngày gì cũng quá tuyêt"" and ""Sắc nét"" → **CAMERA**  
+- ""Cấu hình ổn"" → **PERFORMANCE**  
+- ""Mỏng nhẹ"" → **DESIGN**  
+- ""Nói chung tổng quát thì ok vs tầm khúc giá"" → **GENERAL** (as it refers to overall value for money)  
+- ""Quá tuyệt vời"" → **GENERAL** (as it's a general positive sentiment about the product)
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- CAMERA: Positive (""quá tuyêt"", ""sắc nét"")  
+- PERFORMANCE: Positive (""ổn"")  
+- DESIGN: Positive (""mỏng nhẹ"")  
+- GENERAL: Positive (""tốt"", ""ok vs tầm khúc giá"", ""quá tuyệt vời"")  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+cot,28,"Bắt wifi quá kém luôn, nhiều khi muốn đập đt
+Chơi game thì kế wifi vẫn lag, dc cái dòng máy đẹp","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""Bắt wifi quá kém luôn"" → expresses a strong negative sentiment about the device's ability to connect to Wi-Fi.  
+- ""nhiều khi muốn đập đt"" → expresses frustration, indicating a negative sentiment towards the overall performance or reliability of the device.  
+- ""Chơi game thì kế wifi vẫn lag"" → indicates that even when using Wi-Fi, the device lags during gaming, which is a negative sentiment.  
+- ""dc cái dòng máy đẹp"" → expresses a positive sentiment about the design or appearance of the device.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""Bắt wifi quá kém luôn"" → relates to **PERFORMANCE** (Wi-Fi connectivity is part of device performance).  
+- ""nhiều khi muốn đập đt"" → relates to **GENERAL** (overall frustration with the device).  
+- ""Chơi game thì kế wifi vẫn lag"" → also relates to **PERFORMANCE** (device performance during gaming).  
+- ""dc cái dòng máy đẹp"" → relates to **DESIGN** (appearance of the device).
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- PERFORMANCE: Negative (due to poor Wi-Fi and lag during gaming).  
+- GENERAL: Negative (frustration expressed by wanting to break the phone).  
+- DESIGN: Positive (praise for the phone's appearance).
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+cot,29,"GPU A70 cao vậy mà bạn PUBG HDR dưới nhị. Còn tuy chọn hỗ trợ HD Ultra mà. Số hiệu nặng còn mảnh hồn cả snapdragon 710 một số mấy khác ngang ngửa 712 những tiến trình kèm hơn 710. Chỉ mới hơn 710 thời còn tes hiệu năng ngang ngửa được với 712 xiaomi, vivo,..thông số thì tốt, đấu đá thì tốt. Trại nghiệm lúc đầu tốt, sau thấy nạn. PUBG không còn mượt nữa dù là chơi HD...","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The user expresses opinions about the GPU performance, gaming experience (PUBG), and comparison with other processors like Snapdragon 710, 712, and others. Key expressions include ""cau vậy mà bạn PUBG HDR dưới nhị"", ""số hiệu nặng còn mảnh hồn cả"", ""snapdragon 710 một số mấy khác ngang ngửa 712"", ""chỉ mới hơn 710 thời còn tes hiệu năng ngang ngửa được với 712 xiaomi, vivo"", ""trại nghiệm lúc đầu tốt, sau thấy nạn"", and ""PUBG không còn mượt nữa dù là chơi HD"".
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""GPU A70 cao vậy mà bạn PUBG HDR dưới nhị"" → **PERFORMANCE** (refers to GPU performance in a game).  
+- ""số hiệu nặng còn mảnh hồn cả"" → **PERFORMANCE** (implies poor performance under heavy load).  
+- ""snapdragon 710 một số mấy khác ngang ngửa 712"" → **PERFORMANCE** (comparing chip performance).  
+- ""chỉ mới hơn 710 thời còn tes hiệu năng ngang ngửa được với 712 xiaomi, vivo"" → **PERFORMANCE** (comparing chip performance).  
+- ""trại nghiệm lúc đầu tốt, sau thấy nạn"" → **GENERAL** (overall user experience over time).  
+- ""PUBG không còn mượt nữa dù là chơi HD"" → **PERFORMANCE** (game performance degrades over time).
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- **PERFORMANCE**: Negative (""số hiệu nặng còn mảnh hồn cả"", ""PUBG không còn mượt nữa"")  
+- **GENERAL**: Negative (""trại nghiệm lúc đầu tốt, sau thấy nạn"")
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+cot,30,"Chơi thì rất ổn cấu hình ổn cho giá tầm 3 triệu này nhưng một điều khiến tôi rất khó chịu khi sử dụng chiếc điện thoại này vì bắt wifi quá yếu mặc dù đã cập nhật phần mềm lên 10 mà vẫn bắt wifi rất yêu,mong nhà sx khắc phục lỗi này.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""rất ổn cấu hình"" → positive sentiment about performance  
+- ""cho giá tầm 3 triệu này"" → positive sentiment about price  
+- ""rất khó chịu khi sử dụng"" → negative sentiment about a feature (Wi-Fi)  
+- ""bắt wifi quá yếu"" → negative sentiment about Wi-Fi performance  
+- ""dù đã cập nhật phần mềm lên 10"" → neutral or context for the issue  
+- ""vẫn bắt wifi rất yếu"" → negative sentiment about Wi-Fi performance  
+- ""mong nhà sx khắc phục lỗi này"" → indicates a problem, but not an opinion expression itself  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""rất ổn cấu hình"" → PERFORMANCE  
+- ""cho giá tầm 3 triệu này"" → PRICE  
+- ""rất khó chịu khi sử dụng"" → GENERAL (as it refers to overall usability)  
+- ""bắt wifi quá yếu"" → FEATURES (Wi-Fi is a feature)  
+- ""vẫn bắt wifi rất yếu"" → FEATURES (Wi-Fi is a feature)  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- PERFORMANCE → Positive  
+- PRICE → Positive  
+- GENERAL → Negative (due to the frustration expressed)  
+- FEATURES → Negative (Wi-Fi performance is poor)  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+cot,31,Mới mua mà k cài được app messenger vói nhaccuatui trong Ch đem đến hỏi nhân viên thì nhân viên cũng k biết xử lí,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'STORAGE', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The opinion expressions in the comment are: ""k cài được app messenger vói nhaccuatui"" (cannot install messenger and nhaccuatui apps) and ""nhân viên cũng k biết xử lí"" (the staff also don't know how to handle it). These express dissatisfaction with the device's functionality and customer service.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""k cài được app messenger vói nhaccuatui"" relates to the **GENERAL** aspect, as it refers to the overall usability or functionality of the device.  
+- ""nhân viên cũng k biết xử lí"" relates to the **SER&ACC** (Service & Accessories) aspect, as it concerns the support provided by the staff.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- For **GENERAL**, the inability to install apps indicates a **Negative** sentiment.  
+- For **SER&ACC**, the staff not knowing how to handle the issue also indicates a **Negative** sentiment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+cot,32,"Mình nhận máy hôm 5/10, pin ổn, camera tạm, sóng 4g Viettel ngay trung tâm thành phố thì 2-3 vạch, màn hình thì như người bị viên gan b vàng vàng.nản","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""pin ổn"" → opinion about battery (positive)  
+- ""camera tạm"" → opinion about camera (neutral or slightly negative, but interpreted as neutral here)  
+- ""sóng 4g Viettel ngay trung tâm thành phố thì 2-3 vạch"" → opinion about network performance (negative)  
+- ""màn hình thì như người bị viên gan b vàng vàng"" → opinion about screen (negative)  
+- ""nản"" → overall sentiment (negative), but it's a general feeling and not tied to a specific aspect  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""pin ổn"" → BATTERY  
+- ""camera tạm"" → CAMERA  
+- ""sóng 4g Viettel ngay trung tâm thành phố thì 2-3 vạch"" → PERFORMANCE (network performance is part of device performance)  
+- ""màn hình thì như người bị viên gan b vàng vàng"" → SCREEN  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- BATTERY: Positive (""ổn"")  
+- CAMERA: Neutral (""tạm"" implies average or acceptable, not clearly positive or negative)  
+- PERFORMANCE: Negative (poor 4G signal even in city center)  
+- SCREEN: Negative (""vàng vàng"" suggests yellowish tint, which is undesirable)  
+
+Final JSON:  
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+cot,33,Cho mình hỏi mấy mình bị rơi như thế này sửa chữa bao nhiêu vậy ad..ad xem định giá giùm mình với....,[],[],"Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The comment does not contain any explicit opinion expressions or sentiment words. It is a question asking about repair costs and pricing.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+Since there are no explicit opinions, there are no aspects to map.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+No aspects were extracted, so no sentiment assignment is needed.
+
+Final JSON:
+{
+  ""aspects"": []
+}",Correct,
+cot,34,Có flat cũng như không đèn lên trước xong ms chụp chẳng nhìn thấy cái gì...còn về sau chưa bik,"[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The comment contains the following opinion expressions:  
+- ""chẳng nhìn thấy cái gì"" (can't see anything) – indicates a negative experience with the camera.  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""chẳng nhìn thấy cái gì"" relates to the **CAMERA** aspect, as it refers to the result of taking a photo.  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- The phrase ""chẳng nhìn thấy cái gì"" expresses dissatisfaction, so the sentiment for **CAMERA** is **Negative**.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+cot,35,Tất cả đều Ok. Nhưng về khoảng sóng 4g thì rất tệ. Chơi game fps ping rất cao. Loa nghe rất to và rõ. Nhiệt độ máy cũng khá mát,"[{'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""Tất cả đều Ok"" → indicates a positive sentiment about the general aspects.  
+- ""về khoảng sóng 4g thì rất tệ"" → negative sentiment about the network (4G) performance.  
+- ""chơi game fps ping rất cao"" → negative sentiment about performance (high ping during gaming).  
+- ""Loa nghe rất to và rõ"" → positive sentiment about speaker/audio quality.  
+- ""Nhiệt độ máy cũng khá mát"" → positive sentiment about the device's temperature (thermal management).  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""Tất cả đều Ok"" → GENERAL  
+- ""về khoảng sóng 4g thì rất tệ"" → PERFORMANCE (network performance is part of overall performance)  
+- ""chơi game fps ping rất cao"" → PERFORMANCE (game performance and latency)  
+- ""Loa nghe rất to và rõ"" → SOUND (not directly listed, but closest is SER&ACC which includes accessories and features like speakers)  
+- ""Nhiệt độ máy cũng khá mát"" → PERFORMANCE (thermal performance)  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- GENERAL → Positive (""Tất cả đều Ok"")  
+- PERFORMANCE → Negative (""rất tệ"", ""ping rất cao"") – both are negative, so assign Negative  
+- SER&ACC → Positive (""Loa nghe rất to và rõ"")  
+- PERFORMANCE → Positive (""Nhiệt độ máy cũng khá mát"") – this is a positive statement about thermal performance  
+
+Since PERFORMANCE is mentioned twice with conflicting sentiments, we need to resolve this by determining the dominant or most relevant sentiment. However, since the user explicitly mentions ""khoảng sóng 4g rất tệ"" and ""chơi game fps ping rất cao"" as negative points, and only ""nhiệt độ máy cũng khá mát"" as a positive point, the overall sentiment for PERFORMANCE is **Negative**.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect; Gán sai polarity,
+cot,36,Quá tốt pin trâu dụng thích 2 3 ngày ko cần sac máy mát cấu hình cho game khỏe OK,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The opinion expressions in the comment are: ""Quá tốt"", ""pin trâu"", ""dụng thích"", ""2 3 ngày ko cần sac"", ""máy mát"", ""cấu hình cho game khỏe"", ""OK"". These express positive sentiments about various aspects of the product.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""Quá tốt"" is a general positive sentiment and maps to **GENERAL**.  
+- ""Pin trâu"" (long-lasting battery) maps to **BATTERY**.  
+- ""Dụng thích"" (lasts for 2-3 days without charging) also relates to **BATTERY**.  
+- ""Ko cần sac"" (no need to charge) reinforces the **BATTERY** aspect.  
+- ""Máy mát"" (cool device) relates to **PERFORMANCE** or **DESIGN**, but since it refers to operational temperature, it's better mapped to **PERFORMANCE**.  
+- ""Cấu hình cho game khỏe"" (good configuration for gaming) maps to **PERFORMANCE**.  
+- ""OK"" is a general positive affirmation and maps to **GENERAL**.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- **BATTERY**: Positive (multiple expressions indicate long battery life).  
+- **PERFORMANCE**: Positive (""máy mát"", ""cấu hình cho game khỏe"").  
+- **GENERAL**: Positive (""Quá tốt"", ""OK"").
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Correct,
+cot,37,"Chơi game bị nhảy cảm ứng, 1 ngón di chuyển 1 ngón ra kill, khi lướt ngón ra kill thì ngón di chuyển bị mất","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+The comment mentions ""chơi game bị nhảy cảm ứng"" (playing games, the touch screen jumps), ""1 ngón di chuyển 1 ngón ra kill"" (one finger moves, one finger kills), and ""khi lướt ngón ra kill thì ngón di chuyển bị mất"" (when swiping to kill, the moving finger is lost). These expressions indicate issues with touch responsiveness and multi-touch functionality during gameplay.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+The issues described relate to the performance of the device's touch screen during gaming, which falls under the **PERFORMANCE** aspect label.
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+The expressions convey a negative experience with the touch screen behavior during gameplay, so the sentiment for **PERFORMANCE** is **Negative**.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+cot,38,"Sản phẩm rất tuyệt vời, nhân viên vui vẻ nhiệt tình, pin trâu, chơi game rất mượt.","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""rất tuyệt vời"" (very good) → positive sentiment  
+- ""nhân viên vui vẻ nhiệt tình"" (staff are cheerful and enthusiastic) → positive sentiment  
+- ""pin trâu"" (battery lasts a long time) → positive sentiment (colloquial expression for long-lasting battery)  
+- ""chơi game rất mượt"" (plays games very smoothly) → positive sentiment  
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""rất tuyệt vời"" → GENERAL (general satisfaction with the product)  
+- ""nhân viên vui vẻ nhiệt tình"" → SER&ACC (service and accessories, referring to customer service)  
+- ""pin trâu"" → BATTERY (battery life)  
+- ""chơi game rất mượt"" → PERFORMANCE (device performance when gaming)  
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- GENERAL → Positive  
+- SER&ACC → Positive  
+- BATTERY → Positive  
+- PERFORMANCE → Positive  
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""}
+  ]
+}",Correct,
+cot,39,"Sản phẩm mình mua dùng tốt không xảy ra lỗi như các bạn nói, chơi game tốt 9/10 camera thì cho 8/10 hoi tổng quan là 1 sản phẩm tốt trong tầm giá","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","Reasoning:  
+Step 1: Identify opinion expressions in the comment.  
+- ""dùng tốt không xảy ra lỗi"" → indicates positive sentiment about the product's performance or general quality.  
+- ""chơi game tốt 9/10"" → indicates positive sentiment about performance (specifically gaming).  
+- ""camera thì cho 8/10"" → indicates positive sentiment about the camera.  
+- ""tổng quan là 1 sản phẩm tốt trong tầm giá"" → indicates positive sentiment about the product overall, possibly related to price or general value.
+
+Step 2: Map each opinion expression to one allowed aspect label.  
+- ""dùng tốt không xảy ra lỗi"" → GENERAL (as it refers to the overall usability and reliability of the product).  
+- ""chơi game tốt 9/10"" → PERFORMANCE (as it relates to the device’s ability to run games).  
+- ""camera thì cho 8/10"" → CAMERA (explicitly mentions the camera).  
+- ""tổng quan là 1 sản phẩm tốt trong tầm giá"" → PRICE (implies that the product is good for its price point).
+
+Step 3: Assign sentiment polarity to each extracted aspect.  
+- GENERAL → Positive (""dùng tốt không xảy ra lỗi"")  
+- PERFORMANCE → Positive (""chơi game tốt 9/10"")  
+- CAMERA → Positive (""camera thì cho 8/10"")  
+- PRICE → Positive (""tổng quan là 1 sản phẩm tốt trong tầm giá"")
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",Gán sai polarity,
+reasoning_before_json,0,Mình thấy cái này ngon mà vân tay nhạy hiệu năng mạnh mà pin thì hơi yếu nói chung là tốt 5 sao,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions ""hiệu năng mạnh"" (strong performance) and ""vân tay nhạy"" (sensitive fingerprint sensor), which are related to the PERFORMANCE and FEATURES aspects, respectively. It also says ""pin thì hơi yếu"" (battery is a bit weak), indicating a slightly negative sentiment towards BATTERY. The overall sentiment is positive (""tốt 5 sao"" - great, 5 stars). Therefore, the aspects identified are PERFORMANCE (Positive), FEATURES (Positive), and BATTERY (Negative).
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,1,Mới mua máy này.ok.chất.mượt như 1 số chỗ.chạy ok.tóm lại là mk săn thành công sau 1 tuần mong nó,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:  
+The comment is brief and contains limited information, but it mentions the user successfully ""săn thành công"" (got a good deal) after a week, which implies satisfaction with the purchase. There's no specific mention of any aspect like battery, camera, design, etc. The general sentiment seems positive due to the successful purchase and the use of words like ""ok,"" ""chất,"" and ""mượt."" Since there are no explicit aspects mentioned, only the GENERAL aspect can be inferred with a Positive sentiment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,2,"Mình mua được 25 ngay rồi. Nói thật mọi thứ rất tuyệt vời không thể chê vào đây được, nhưng cái gì cũng có khuyết điểm của nó cả A51 này có mỗi 1 cái là kết nối bluetooth vơi loa kéo là kém. Còn mòn mọi mặt là rất ko.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses the user's experience with a product, specifically mentioning Bluetooth connectivity with a speaker as a drawback (""kém"") and praising everything else (""rất tuyệt vời không thể chê vào đây được""). The aspect ""PERFORMANCE"" is relevant here since Bluetooth connectivity falls under device performance. The sentiment for PERFORMANCE is Negative due to the criticism of Bluetooth performance. Other aspects are not explicitly mentioned or supported by the text.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,3,Nói chung cũng được. Nhưng phần viết tin nhắn hơi bực bội một chút.không hiển thị đầy đủ ví dụ như dấu sắc huyền hỏi ngã nặng.phải nhấn và giữ mới có. Làm mất  thời gian quá,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'GENERAL', 'sentiment': 'Neutral'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses the general usability of the device (""Nói chung cũng được"" translates to ""It's okay in general"") which relates to the GENERAL aspect and is neutral. However, it also mentions issues with the messaging feature (""phần viết tin nhắn hơi bực bội một chút"" translates to ""the messaging part is a bit annoying""), which relates to the FEATURES aspect and has a Negative sentiment. Additionally, the comment points out that certain characters (accents) are not displayed properly and require holding down keys to input, which affects the PERFORMANCE aspect negatively due to the inconvenience caused.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Không tách đúng aspect,
+reasoning_before_json,4,Điện thoại mình mới mua hôm qua hết pin sạc 7 tiếng mà không đầy pin  vậy mà nói sạc nhanh thua cái điện bình thường nữa nên nghĩ lại khi mua điện thoại này,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses the battery performance of the phone, specifically mentioning that it took 7 hours to charge but did not fully charge. This indicates dissatisfaction with the battery's charging speed and efficiency. The aspect ""BATTERY"" is clearly mentioned, and the sentiment expressed is negative due to the frustration with the charging experience.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,5,Đã dùng được hơn năm và đã mất. Máy tốt nên kg nói về ưu điểm. Về khuyết điểm là . Vân tay khá tệ khi ra mồ hôi tay là kg mở được. Phải lau khô cả phím home. Cái này phải học hỏi binh đoàn android. Đã lên đến 20 chai mà không có mở khóa gương mặt. Về bảo mật thì tôi bị mất máy. Phải dùng ip mới tìm được ip và kg tìm được. Ai cg nói là nó biến thành cục gạch tôi không tin.,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses the user's experience with a device after using it for over five years. The main focus is on the fingerprint sensor (""vân tay khá tệ khi ra mồ hôi tay là kg mở được"") and facial recognition feature (""đã lên đến 20 chai mà không có mở khóa gương mặt""). These are aspects related to ""FEATURES"" (specific features like fingerprint and facial recognition). The sentiment toward these features is clearly negative due to the malfunctioning of the fingerprint sensor and the absence of facial unlock functionality. No other aspects are explicitly mentioned or supported by the comment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,6,Máy mua được hơn  một tháng  cập nhật phần mềm mới giờ  đđịnh vị cứ tắt mở hao pin nóng máy chán quá,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses the phone's battery life and performance issues after a software update. The user mentions that the phone is draining battery quickly (""hao pin""), getting hot (""nóng máy""), and is now unresponsive or slow (""chán quá""), which indicates dissatisfaction with both **BATTERY** and **PERFORMANCE** aspects.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+reasoning_before_json,7,Máy dùng cũng ok nhưng chơi game hơi dật .......................................,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'GENERAL', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions ""Máy dùng cũng ok"" which translates to ""The device is also okay to use,"" indicating a neutral sentiment towards the GENERAL aspect. The phrase ""chơi game hơi dật"" translates to ""plays games a bit laggy,"" which suggests a negative sentiment towards the PERFORMANCE aspect.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+reasoning_before_json,8,Mua sản phẩm về thường xuyên bị tình trạnh tự động gửi sms trừ tiền. Đã thử lấy sim mới lắp vào để không cũng tự bị trù tiền.,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses an issue where the product (likely a mobile phone or SIM-related device) automatically sends SMS and deducts money from the user's account, even after replacing the SIM card. This indicates a problem with the product's functionality, which falls under the ""FEATURES"" aspect. The sentiment is clearly negative due to the inconvenience and unexpected behavior described.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,9,"Tốt sài mấy ngày đầu vẫn bình thường, pin trâu, với giá này thì dc vậy là tốt lắm r, cầm thấy chắc tay, phù hợp nhu cầu, đặc biệt là nhân viên phục vụ siêu tốt luôn","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","Reasoning:  
+The comment mentions several aspects of the product. ""Pin trâu"" (long-lasting battery) indicates a positive sentiment towards the BATTERY aspect. ""Cầm thấy chắc tay"" (feels solid in hand) and ""phù hợp nhu cầu"" (suitable for needs) suggest a positive sentiment towards the DESIGN aspect. The mention of ""nhân viên phục vụ siêu tốt luôn"" (service staff are super good) points to a positive sentiment towards the SER&ACC (Service & Accessories) aspect. The rest of the comment is neutral or general.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,10,"mình thấy kiểu dáng của ip11 cũng rất đẹp,giá tiền hợp lý trong bộ 3 ip,chỉ có màn hình là bị cắt giảm chưa hợp lý lắm.","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions ""kiểu dáng của ip11 cũng rất đẹp"" (the design of the iPhone 11 is also very beautiful), which indicates a **Positive** sentiment towards the **DESIGN** aspect. It also states ""giá tiền hợp lý trong bộ 3 ip"" (the price is reasonable among the three iPhones), indicating a **Positive** sentiment towards the **PRICE** aspect. Finally, it says ""chỉ có màn hình là bị cắt giảm chưa hợp lý lắm"" (only the screen has been reduced in a somewhat unreasonable way), which indicates a **Negative** sentiment towards the **SCREEN** aspect.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+reasoning_before_json,11,Mới rước e nó về đc tuần nói chung khá ổn ...pin sài lặt vặt lướt web đc 2 ngày ... thiết kế đẹp ổn trong tầm giá cho 5*,"[{'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","Reasoning:  
+The comment mentions ""pin sài lặt vặt lướt web đc 2 ngày"" which refers to battery life being sufficient for light use (browsing the web) for two days, indicating a **Positive** sentiment towards **BATTERY**. It also states ""thiết kế đẹp ổn trong tầm giá"" meaning the design is good for its price range, indicating a **Positive** sentiment towards **DESIGN**. The overall tone is neutral or positive, but only the aspects of BATTERY and DESIGN are explicitly mentioned with clear sentiments.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Gán sai polarity,
+reasoning_before_json,12,"Mua đúng 1 tuần, hàng kém, đã trả lại chấp nhận lỗ 20% không muốn bình luận gì thêm.","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","Reasoning:  
+The comment expresses dissatisfaction with the product, mentioning that it was purchased just one week ago and was of poor quality (""hàng kém""), leading to a return and a 20% loss (""chấp nhận lỗ 20%""). The sentiment is clearly negative. Since the comment does not mention any specific aspect (like battery, camera, design, etc.), the general sentiment about the product is considered under the ""GENERAL"" aspect.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+reasoning_before_json,13,điện thoại đẹp.camera ok pin ổn.nhân viên bán hàng vui vẻ nhiệt tình.mọi thứ điều ok,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","Reasoning:  
+The comment mentions several aspects. ""điện thoại đẹp"" refers to the DESIGN and has a Positive sentiment. ""camera ok"" refers to the CAMERA and has a Neutral sentiment. ""pin ổn"" refers to the BATTERY and has a Neutral sentiment. ""nhân viên bán hàng vui vẻ nhiệt tình"" refers to SER&ACC (service and accessories) and has a Positive sentiment. ""mọi thứ điều ok"" is a general statement, referring to GENERAL with a Neutral sentiment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""}
+  ]
+}",Gán sai polarity,
+reasoning_before_json,14,Mới ra mua thì ko có tặng gì .giờ lại có quà tặng . dùng thì đc tiếc ko có samsung pay vỏ bằng nhựa nên dễ bị trầy mặc dù đeo ốp còn mọi thứ đều ok..giá tàm này hơi mắc nói chubg thích là mua thui,"[{'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'SER&ACC', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions several aspects. First, the user talks about ""ko có tặng gì"" (no gifts given) and ""lại có quà tặng"" (now there are gifts), which relates to the **SER&ACC** (Service & Accessories) aspect with a **Negative** sentiment initially and then a **Positive** sentiment later. However, since the sentiment is mixed but not clearly stated as positive or negative in the final context, we consider it **Neutral** for SER&ACC.  
+
+Next, the user says ""dùng thì đc"" (it works fine), indicating a **Positive** sentiment towards the **GENERAL** aspect.  
+
+Then, the user expresses dissatisfaction with ""ko có samsung pay"" (no Samsung Pay), which relates to **FEATURES** with a **Negative** sentiment.  
+
+The mention of ""vỏ bằng nhựa nên dễ bị trầy"" (plastic body that gets scratched easily) refers to the **DESIGN** aspect with a **Negative** sentiment.  
+
+The phrase ""mọi thứ đều ok"" (everything else is okay) supports a **Positive** sentiment for the **GENERAL** aspect again, but since GENERAL was already mentioned, we consolidate it into one entry.  
+
+Lastly, the user says ""giá tàm này hơi mắc"" (the price is a bit expensive), which refers to the **PRICE** aspect with a **Negative** sentiment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Negative""}
+  ]
+}",Không tách đúng aspect; Gán sai polarity,
+reasoning_before_json,15,Sản phẩm dùng rất oki tôi rất hài lòng pin rất trâu và chụp ảnh rất nét và đẹp tôi đánh giá vivo s1pro là máy có tầm giá trung rất hợp lý chơi game tốt và chụp ảnh nét và máy vận hành mượt và tôi đánh giá IPhone vs sam sungs20 .utrall là 100 điểm thì tôi đánh giá vivo s1pro là 85 điểm,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:  
+The comment discusses several aspects of the product, which is identified as ""vivo s1pro."" The user mentions satisfaction with the battery life (""pin rất trâu""), camera quality (""chụp ảnh rất nét và đẹp""), performance (""chơi game tốt,"" ""máy vận hành mượt""), and overall value for money (""tầm giá trung rất hợp lý""). These correspond to the aspects BATTERY, CAMERA, PERFORMANCE, and GENERAL. The sentiment toward each of these aspects is clearly positive. The mention of comparison with other brands (iPhone and Samsung S20) does not provide sentiment or aspect information relevant to the current product. Therefore, only the supported aspects are included.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,16,"Nhanh hao pin, không làm gì cũng hao, làm sao để hiển thị thông báo trên màn hình khoá","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Neutral'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions ""nhanh hao pin"" (fast battery drain), which indicates a negative sentiment towards the BATTERY aspect. The second part of the comment asks how to display notifications on the lock screen, which relates to FEATURES, but it is a question and does not express a clear sentiment. Therefore, only the BATTERY aspect is extracted with a Negative sentiment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,17,"Sạt thì nhanh nhưng pin cũg xài nhanh hêt
+Máy nhanh nóng
+Cảm ứng ko nhãy lăm chắc do xài cường lực
+- 3 cái nhược điểm mà mh đã xài máy trong 1 tháng qua,còn lại thì máy này xài rất ok.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:
+The comment discusses several aspects of a device. The phrase ""pin cũg xài nhanh hêt"" refers to the BATTERY and expresses a Negative sentiment due to fast battery drainage. ""Máy nhanh nóng"" relates to PERFORMANCE and indicates a Negative sentiment because the device heats up quickly. ""Cảm ứng ko nhãy lăm chắc do xài cường lực"" refers to the SCREEN (touchscreen responsiveness) and expresses a Negative sentiment as well, indicating that the touchscreen is not very responsive, possibly due to a screen protector. The rest of the comment (""còn lại thì máy này xài rất ok"") is a general positive statement about the device, which falls under the GENERAL aspect with a Positive sentiment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect; Gán sai polarity,
+reasoning_before_json,18,Mình mới mua.Dùng 1 ngày thấy pin trâu.cũng mượt. Dùng ok. Dùng làm máy phụ cày game ngon . Còn thời gian sẽ trả lời về sau máy ntn .😃 tầm giá đó là ổn,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","Reasoning:  
+The comment mentions ""pin trâu"" (battery is slow/weak), indicating a **Negative** sentiment towards the **BATTERY** aspect. It also says ""cũng mượt"" (also smooth) and ""dùng ok"" (it's okay to use), which are **Positive** sentiments towards **PERFORMANCE**. The phrase ""tầm giá đó là ổn"" (the price is reasonable for that range) indicates a **Positive** sentiment towards **PRICE**. Other aspects are not explicitly mentioned or supported by the comment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Gán sai polarity,
+reasoning_before_json,19,Dạ cho em hỏi. 11 pro max sạc vào rất nóng máy. Xài bằng sạc dự phòng mua ở tgdd luôn. Đã thử lấy sạc sạc cho máy khác thì lại không nóng. Do dòng nay sạc nóng vậy hay sao ạ.,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","Reasoning:  
+The user is commenting on the heating issue when charging the iPhone 11 Pro Max. This directly relates to the **BATTERY** aspect, as it involves charging and heat generation. The sentiment is **Negative** because the user expresses concern about the device getting hot while charging, which is an undesirable experience.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+reasoning_before_json,20,"Sử dụng được đúng 2 tháng. Bây giờ màn hình hay bị đơ ko thao tác được, phải tắt máy rồi mở lại mới thao tác đc tiếp tục trên màn hình. Tắt nguồn, khởi động lại vài chục lần rồi vẫn không ăn thua. Mong có hướng giải quyết","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses an issue with the screen (màn hình) of the device, specifically that it becomes unresponsive (hay bị đơ ko thao tác được), requiring the user to restart the device multiple times without success. This indicates a negative sentiment toward the SCREEN aspect.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,21,Ok mọi thứ. Nhưng k hiểu tại sao từ lúc mình mua máy tại tgdd về sạc 2h30p đầy. Sau 2 tháng sd thì h sạc tận 3h. Xin chỉ cách khắc phục ạ,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses the battery charging time of the device, mentioning that it initially took 2.5 hours to charge fully but now takes 3 hours after two months of use. This indicates a concern about the performance of the battery over time, which falls under the ""BATTERY"" aspect. The sentiment is Negative as the user is expressing dissatisfaction with the increased charging time.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,22,"Vsmart active 3 rất ổn , giá cả tốt, chúc tập đoàn vingroup ngày càng vương cao, sản xuất nhiều sản phẩm thông minh hơn nữa.","[{'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'PRICE', 'sentiment': 'Positive'}]","Reasoning:  
+The comment mentions ""giá cả tốt"" (good price), which indicates a positive sentiment towards the **PRICE** aspect. The rest of the comment is general praise and does not specifically mention any other aspects like battery, camera, design, etc. Therefore, only the **PRICE** aspect is supported by the comment with a **Positive** sentiment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,23,"máy ngon, mượt, không thấy đơ cảm ứng như mọi người đã nói trên này, pin tốt sạc nhanh nữa, mọi người yên tâm khi mua a70 này vì samsung biết lắng nghe người dùng nên thường xuyên cập nhật bản vá lỗi ...","[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:  
+The comment discusses several aspects of the phone. The phrase ""máy ngon, mượt, không thấy đơ cảm ứng"" indicates positive sentiment towards PERFORMANCE. The mention of ""pin tốt sạc nhanh"" refers positively to BATTERY. The overall tone about the product and updates suggests a general POSITIVE sentiment towards GENERAL.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,24,Mình đã xài 2  cái updat lên rồi loa hát rè như muốn đức cái màn nhỉ vậy đó kg đáng đồng tiền minh bỏ ra voi 14990 thua rồi,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","[{'aspect': 'SER&ACC', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses the user's dissatisfaction with the speaker (loa hát) of a product, describing it as ""rè như muốn đức cái màn nhỉ"" (which translates to something like ""crackling like it wants to break the screen""), indicating a negative experience. This refers to the ""SER&ACC"" (Service & Accessories) aspect, specifically the audio quality of the product. The mention of price (""14990"") and the sentiment of regret (""kg đáng đồng tiền minh bỏ ra"") also relates to the ""PRICE"" aspect. However, the primary focus is on the poor performance of the speaker, which falls under ""SER&ACC."" The other parts of the comment express dissatisfaction with the value for money, which can be attributed to the ""PRICE"" aspect.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,25,"Sản phẩm không tốt máy chạy chậm nhiều lúc bị đơ ,mới mua chưa đc 1 tháng nhưng muốn đổi quá","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions that the product is not good (""không tốt""), runs slowly (""máy chạy chậm""), and sometimes freezes (""nhiều lúc bị đơ""). These are all related to the **PERFORMANCE** aspect of the product. The user also expresses dissatisfaction with the product, indicating a **Negative** sentiment towards PERFORMANCE. No other aspects are explicitly mentioned in the comment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,26,"Ko giống như trong ảnh mô tả, cảm biến vân tay ko giống như màu máy. 1 sao là đủ","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}]","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions that the fingerprint sensor does not match the color of the device as described in the image, which indicates dissatisfaction with the product's appearance or design. The user also gives a 1-star rating, reinforcing a negative sentiment. The aspect related to this is ""DESIGN"" since it refers to the visual or physical characteristics of the product.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+reasoning_before_json,27,Quá tuyệt vời. Camera chụp đêm ngày gì cũng quá tuyêt. Sắc nét. Cấu hình ổn. Mỏng nhẹ. Nói chung tổng quát thì ok vs tầm khúc giá ♥,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","Reasoning:  
+The comment mentions ""Camera chụp đêm ngày gì cũng quá tuyêt. Sắc nét"" which indicates a positive sentiment towards the CAMERA aspect. It also mentions ""Cấu hình ổn"" (stable configuration) related to PERFORMANCE, and ""Mỏng nhẹ"" (thin and light) related to DESIGN. The phrase ""tổng quát thì ok vs tầm khúc giá"" suggests a neutral sentiment towards GENERAL (overall) as it implies it's acceptable for its price range. No negative sentiments are expressed.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""}
+  ]
+}",Thiếu aspect; Gán sai polarity,
+reasoning_before_json,28,"Bắt wifi quá kém luôn, nhiều khi muốn đập đt
+Chơi game thì kế wifi vẫn lag, dc cái dòng máy đẹp","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","Reasoning:  
+The comment mentions ""bắt wifi quá kém"" (very poor Wi-Fi connection) and ""chơi game thì kể wifi vẫn lag"" (still lagging when playing games on Wi-Fi), which indicate a negative sentiment towards the **PERFORMANCE** aspect. The phrase ""dòng máy đẹp"" (the phone is beautiful) refers to the **DESIGN** aspect and expresses a **Positive** sentiment.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,29,"GPU A70 cao vậy mà bạn PUBG HDR dưới nhị. Còn tuy chọn hỗ trợ HD Ultra mà. Số hiệu nặng còn mảnh hồn cả snapdragon 710 một số mấy khác ngang ngửa 712 những tiến trình kèm hơn 710. Chỉ mới hơn 710 thời còn tes hiệu năng ngang ngửa được với 712 xiaomi, vivo,..thông số thì tốt, đấu đá thì tốt. Trại nghiệm lúc đầu tốt, sau thấy nạn. PUBG không còn mượt nữa dù là chơi HD...","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:
+The comment discusses the performance of a GPU (A70) in the context of running PUBG in HDR mode, indicating that while the hardware specifications are good, the actual gaming experience deteriorates over time, leading to a less smooth gameplay. This relates to the ""PERFORMANCE"" aspect. The sentiment is negative due to the declining performance and dissatisfaction with the gaming experience.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Gán sai polarity,
+reasoning_before_json,30,"Chơi thì rất ổn cấu hình ổn cho giá tầm 3 triệu này nhưng một điều khiến tôi rất khó chịu khi sử dụng chiếc điện thoại này vì bắt wifi quá yếu mặc dù đã cập nhật phần mềm lên 10 mà vẫn bắt wifi rất yêu,mong nhà sx khắc phục lỗi này.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses the phone's performance (""chơi thì rất ổn cấu hình ổn cho giá tầm 3 triệu này"") which indicates a **Positive** sentiment towards **PERFORMANCE**. However, the user expresses dissatisfaction with the **wifi connectivity** (""bắt wifi quá yếu""), which is related to **FEATURES** (as it refers to a functional aspect of the device). The sentiment towards **FEATURES** is **Negative** due to the frustration expressed.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,31,Mới mua mà k cài được app messenger vói nhaccuatui trong Ch đem đến hỏi nhân viên thì nhân viên cũng k biết xử lí,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'STORAGE', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions that the user was unable to install apps like Messenger and Nhaccuatui on their new device, and when they asked the staff for help, the staff also didn't know how to resolve the issue. This indicates a problem with the device's functionality, which relates to the **GENERAL** aspect. The sentiment expressed is **Negative** due to the frustration caused by the inability to use essential apps and lack of support from the staff.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,32,"Mình nhận máy hôm 5/10, pin ổn, camera tạm, sóng 4g Viettel ngay trung tâm thành phố thì 2-3 vạch, màn hình thì như người bị viên gan b vàng vàng.nản","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions several aspects of the phone. ""Pin ổn"" (battery is stable) indicates a **Positive** sentiment for the **BATTERY** aspect. ""Camera tạm"" (camera is okay) suggests a **Neutral** sentiment for the **CAMERA** aspect. ""Màn hình thì như người bị viên gan b vàng vàng"" (the screen looks yellowish, like someone with jaundice) implies a **Negative** sentiment for the **SCREEN** aspect. The mention of 4G signal strength (""sóng 4g Viettel ngay trung tâm thành phố thì 2-3 vạch"") relates to **PERFORMANCE**, and the weak signal indicates a **Negative** sentiment. No other aspects are explicitly mentioned or supported by the text.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,33,Cho mình hỏi mấy mình bị rơi như thế này sửa chữa bao nhiêu vậy ad..ad xem định giá giùm mình với....,[],"[{'aspect': 'SER&ACC', 'sentiment': 'Neutral'}]","Reasoning:  
+The user is asking about the cost of repairing a phone that was dropped, which relates to the ""SER&ACC"" (Service & Accessories) aspect. The sentiment is neutral because the comment is a question seeking information and does not express positive or negative feelings.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Neutral""}
+  ]
+}",Không tách đúng aspect,
+reasoning_before_json,34,Có flat cũng như không đèn lên trước xong ms chụp chẳng nhìn thấy cái gì...còn về sau chưa bik,"[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","Reasoning:  
+The comment mentions ""Có flat cũng như không đèn lên trước xong ms chụp chẳng nhìn thấy cái gì..."" which translates to something like ""There's a flash, but it's like there's no light before taking the photo, and then you can't see anything..."" This indicates dissatisfaction with the camera's performance in low-light conditions. The aspect being discussed is **CAMERA**, and the sentiment expressed is **Negative**.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Negative""}
+  ]
+}",Correct,
+reasoning_before_json,35,Tất cả đều Ok. Nhưng về khoảng sóng 4g thì rất tệ. Chơi game fps ping rất cao. Loa nghe rất to và rõ. Nhiệt độ máy cũng khá mát,"[{'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","Reasoning:  
+The comment mentions several aspects of the phone. ""Khoảng sóng 4g thì rất tệ"" indicates a negative sentiment towards the **PERFORMANCE** (specifically network performance). ""Chơi game fps ping rất cao"" reinforces the negative sentiment about **PERFORMANCE**. ""Loa nghe rất to và rõ"" is a positive sentiment towards **SOUND** (which maps to **SER&ACC**). ""Nhiệt độ máy cũng khá mát"" is a positive sentiment towards **PERFORMANCE** (related to thermal management). The phrase ""Tất cả đều Ok"" suggests a general positive sentiment towards **GENERAL**, but since specific aspects are mentioned, we focus on those.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,36,Quá tốt pin trâu dụng thích 2 3 ngày ko cần sac máy mát cấu hình cho game khỏe OK,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","Reasoning:  
+The comment mentions ""Quá tốt pin trâu dụng thích 2 3 ngày ko cần sac máy mát cấu hình cho game khỏe OK,"" which translates to ""Battery life is very good, lasts 2-3 days without charging, the phone is cool, and the configuration is good for gaming."" This indicates a positive sentiment towards the BATTERY (battery life) and PERFORMANCE (configuration for gaming). There is no mention of other aspects like CAMERA, DESIGN, etc., so they are not included.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,37,"Chơi game bị nhảy cảm ứng, 1 ngón di chuyển 1 ngón ra kill, khi lướt ngón ra kill thì ngón di chuyển bị mất","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","Reasoning:  
+The comment discusses an issue with touch sensitivity while playing games, specifically mentioning that one finger is used for movement and another for attacking, but when the attack finger moves, the movement finger loses control. This indicates a problem with the device's touch screen performance, which falls under the ""PERFORMANCE"" aspect. The sentiment expressed is clearly negative due to the frustration described.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",Thiếu aspect; Không tách đúng aspect,
+reasoning_before_json,38,"Sản phẩm rất tuyệt vời, nhân viên vui vẻ nhiệt tình, pin trâu, chơi game rất mượt.","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","Reasoning:  
+The comment mentions ""pin trâu"" (long battery life), which is a positive sentiment related to the BATTERY aspect. It also mentions ""chơi game rất mượt"" (smooth gaming performance), indicating a positive sentiment related to PERFORMANCE. Additionally, it mentions ""nhân viên vui vẻ nhiệt tình"" (friendly and enthusiastic staff), which relates to the SER&ACC (Service & Accessories) aspect with a positive sentiment. The overall tone of the comment is positive.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect,
+reasoning_before_json,39,"Sản phẩm mình mua dùng tốt không xảy ra lỗi như các bạn nói, chơi game tốt 9/10 camera thì cho 8/10 hoi tổng quan là 1 sản phẩm tốt trong tầm giá","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","Reasoning:  
+The comment discusses the product's performance and camera quality, giving scores (9/10 for gaming and 8/10 for the camera). It also mentions that the product is good for its price. Based on this, the aspects ""PERFORMANCE"" and ""CAMERA"" are positively evaluated. The mention of ""tốt trong tầm giá"" indicates a positive sentiment toward ""PRICE."" No negative or neutral sentiments are expressed for any aspect.
+
+Final JSON:
+{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",Thiếu aspect; Gán sai polarity,

@@ -1,0 +1,11 @@
+﻿query_id,group,query,expected_top1_id,top1_id,top5_ids,hit@1,hit@5
+Q001,keyword_exact,hướng dẫn đăng ký học phần học kỳ 1,SV001,SV001,"SV001, SV010, SV037, SV036, SV031",1,1
+Q002,keyword_exact,lệ phí đào tạo và cách tải biên lai,SV003,SV003,"SV003, SV028, SV002, SV010, SV001",1,1
+Q003,keyword_exact,lịch thi học kỳ 2 đổi phòng thi,SV007,SV007,"SV007, SV001, SV006, SV025, SV033",1,1
+Q004,keyword_exact,internship mùa hè nộp CV,SV009,SV009,"SV009, SV012, SV021, SV018, SV010",1,1
+Q005,keyword_exact,gia hạn sách trên cổng thư viện,SV015,SV015,"SV015, SV016, SV017, SV001, SV040",1,1
+Q006,semantic,tôi muốn xin chỗ ở trong trường cho năm học mới,SV018,SV002,"SV002, SV033, SV019, SV001, SV018",0,1
+Q007,semantic,làm thế nào để yêu cầu xem lại điểm bài kiểm tra cuối kỳ,SV026,SV026,"SV026, SV006, SV025, SV001, SV036",1,1
+Q008,semantic,cách sắp xếp thời gian khi vừa đi học vừa làm thêm,SV039,SV023,"SV023, SV039, SV006, SV033, SV025",0,1
+Q009,semantic,tôi cần giấy chứng minh mình đang học tại trường,SV024,SV024,"SV024, SV008, SV027, SV036, SV010",1,1
+Q010,semantic,tôi thanh toán hai lần thì có lấy lại tiền được không,SV028,SV028,"SV028, SV035, SV002, SV034, SV003",1,1

@@ -1,0 +1,266 @@
+[
+    {
+        "query_id": "Q001",
+        "query": "hướng dẫn đăng ký học phần học kỳ 1",
+        "group": "keyword_exact",
+        "expected_item_ids": [
+            "SV001",
+            "SV023"
+        ],
+        "expected_top1_id": "SV001",
+        "suggested_filter": {},
+        "reason": "SV001 chứa trực tiếp hướng dẫn đăng ký, hủy và điều chỉnh học phần học kỳ 1; SV023 cũng liên quan đến hệ thống đăng ký học phần."
+    },
+    {
+        "query_id": "Q002",
+        "query": "lệ phí đào tạo và cách tải biên lai",
+        "group": "keyword_exact",
+        "expected_item_ids": [
+            "SV003",
+            "SV002",
+            "SV028"
+        ],
+        "expected_top1_id": "SV003",
+        "suggested_filter": {},
+        "reason": "SV003 đề cập trực tiếp lệ phí đào tạo và cách tải biên lai điện tử; SV002 và SV028 liên quan đến thanh toán và xử lý các khoản học phí."
+    },
+    {
+        "query_id": "Q003",
+        "query": "lịch thi học kỳ 2 đổi phòng thi",
+        "group": "keyword_exact",
+        "expected_item_ids": [
+            "SV007",
+            "SV006"
+        ],
+        "expected_top1_id": "SV007",
+        "suggested_filter": {},
+        "reason": "SV007 là thông báo cập nhật lịch thi học kỳ 2 do thay đổi phòng thi; SV006 cũng chứa thông tin về ca thi và phòng thi."
+    },
+    {
+        "query_id": "Q004",
+        "query": "internship mùa hè nộp CV",
+        "group": "keyword_exact",
+        "expected_item_ids": [
+            "SV009",
+            "SV010",
+            "SV011"
+        ],
+        "expected_top1_id": "SV009",
+        "suggested_filter": {},
+        "reason": "SV009 chứa trực tiếp chương trình internship mùa hè và yêu cầu nộp CV; SV010 và SV011 liên quan đến đăng ký và báo cáo thực tập."
+    },
+    {
+        "query_id": "Q005",
+        "query": "gia hạn sách trên cổng thư viện",
+        "group": "keyword_exact",
+        "expected_item_ids": [
+            "SV015",
+            "SV017",
+            "SV040"
+        ],
+        "expected_top1_id": "SV015",
+        "suggested_filter": {},
+        "reason": "SV015 giải đáp trực tiếp cách gia hạn sách trên tài khoản thư viện; SV017 và SV040 cũng liên quan đến các dịch vụ trực tuyến của thư viện."
+    },
+    {
+        "query_id": "Q006",
+        "query": "tôi muốn xin chỗ ở trong trường cho năm học mới",
+        "group": "semantic",
+        "expected_item_ids": [
+            "SV018",
+            "SV020",
+            "SV019"
+        ],
+        "expected_top1_id": "SV018",
+        "suggested_filter": {},
+        "reason": "Cụm chỗ ở trong trường tương đương với nơi ở sinh viên hoặc ký túc xá; SV018 hướng dẫn đăng ký chỗ ở cho năm học mới."
+    },
+    {
+        "query_id": "Q007",
+        "query": "làm thế nào để yêu cầu xem lại điểm bài kiểm tra cuối kỳ",
+        "group": "semantic",
+        "expected_item_ids": [
+            "SV026",
+            "SV025"
+        ],
+        "expected_top1_id": "SV026",
+        "suggested_filter": {},
+        "reason": "Yêu cầu xem lại điểm tương ứng với quy trình phúc khảo; SV026 mô tả các bước gửi yêu cầu phúc khảo kết quả cuối kỳ."
+    },
+    {
+        "query_id": "Q008",
+        "query": "cách sắp xếp thời gian khi vừa đi học vừa làm thêm",
+        "group": "semantic",
+        "expected_item_ids": [
+            "SV039"
+        ],
+        "expected_top1_id": "SV039",
+        "suggested_filter": {},
+        "reason": "SV039 tư vấn cân bằng việc học, làm thêm và nghỉ ngơi, đồng thời hướng dẫn lập kế hoạch và ưu tiên thời hạn."
+    },
+    {
+        "query_id": "Q009",
+        "query": "tôi cần giấy chứng minh mình đang học tại trường",
+        "group": "semantic",
+        "expected_item_ids": [
+            "SV024",
+            "SV035"
+        ],
+        "expected_top1_id": "SV024",
+        "suggested_filter": {},
+        "reason": "Giấy chứng minh đang học tương ứng với giấy xác nhận sinh viên; SV024 hướng dẫn yêu cầu giấy xác nhận đang học."
+    },
+    {
+        "query_id": "Q010",
+        "query": "tôi thanh toán hai lần thì có lấy lại tiền được không",
+        "group": "semantic",
+        "expected_item_ids": [
+            "SV028",
+            "SV003",
+            "SV002"
+        ],
+        "expected_top1_id": "SV028",
+        "suggested_filter": {},
+        "reason": "SV028 giải đáp trực tiếp trường hợp đóng dư hoặc thanh toán học phí hai lần và quy trình hoàn trả khoản thu thừa."
+    },
+    {
+        "query_id": "Q011",
+        "query": "video giới thiệu phòng ở và khu giặt đồ trong ký túc xá",
+        "group": "metadata_filter",
+        "expected_item_ids": [
+            "SV020"
+        ],
+        "expected_top1_id": "SV020",
+        "suggested_filter": {
+            "type": "video",
+            "category": "ký túc xá"
+        },
+        "reason": "SV020 là video thuộc category ký túc xá, giới thiệu phòng ở, khu giặt đồ, nhà ăn và không gian sinh hoạt chung."
+    },
+    {
+        "query_id": "Q012",
+        "query": "infographic của phòng khảo thí về cách xem lại điểm thi",
+        "group": "metadata_filter",
+        "expected_item_ids": [
+            "SV026"
+        ],
+        "expected_top1_id": "SV026",
+        "suggested_filter": {
+            "type": "image",
+            "source": "phòng khảo thí"
+        },
+        "reason": "SV026 là hình ảnh do phòng khảo thí phát hành, mô tả quy trình phúc khảo và xem lại kết quả thi."
+    },
+    {
+        "query_id": "Q013",
+        "query": "bản ghi âm hướng dẫn tìm sách điện tử trong thư viện",
+        "group": "metadata_filter",
+        "expected_item_ids": [
+            "SV017"
+        ],
+        "expected_top1_id": "SV017",
+        "suggested_filter": {
+            "type": "audio",
+            "category": "thư viện"
+        },
+        "reason": "SV017 là audio thuộc category thư viện, hướng dẫn tra cứu sách điện tử, bài báo và luận văn."
+    },
+    {
+        "query_id": "Q014",
+        "query": "thông báo của phòng công tác sinh viên về hỗ trợ tài chính sau tháng 8 năm 2026",
+        "group": "metadata_filter",
+        "expected_item_ids": [
+            "SV027"
+        ],
+        "expected_top1_id": "SV027",
+        "suggested_filter": {
+            "type": "announcement",
+            "source": "phòng công tác sinh viên",
+            "date": {
+                "$gte": "2026-08-01"
+            }
+        },
+        "reason": "SV027 là thông báo của phòng công tác sinh viên, đăng ngày 2026-08-12 và cung cấp thông tin hỗ trợ vay vốn học tập."
+    },
+    {
+        "query_id": "Q015",
+        "query": "thông báo học vụ có hạn đăng ký trong tháng 9 về đề tài tốt nghiệp",
+        "group": "metadata_filter",
+        "expected_item_ids": [
+            "SV037"
+        ],
+        "expected_top1_id": "SV037",
+        "suggested_filter": {
+            "type": "announcement",
+            "category": "học vụ",
+            "metadata.deadline": {
+                "$gte": "2026-09-01",
+                "$lte": "2026-09-30"
+            }
+        },
+        "reason": "SV037 là thông báo học vụ về đăng ký đề tài khóa luận và có deadline ngày 2026-09-15."
+    },
+    {
+        "query_id": "Q016",
+        "query": "đóng tiền rồi mà hình như bị tính hai lần, xử lý sao",
+        "group": "noisy_hard",
+        "expected_item_ids": [
+            "SV028",
+            "SV002",
+            "SV003"
+        ],
+        "expected_top1_id": "SV028",
+        "suggested_filter": {},
+        "reason": "Truy vấn không dùng từ khóa hoàn trả khoản thu thừa nhưng mô tả đúng tình huống thanh toán hai lần trong SV028."
+    },
+    {
+        "query_id": "Q017",
+        "query": "cái chỗ ở sinh viên có phòng giặt với chỗ ăn không vậy",
+        "group": "noisy_hard",
+        "expected_item_ids": [
+            "SV020",
+            "SV018",
+            "SV019"
+        ],
+        "expected_top1_id": "SV020",
+        "suggested_filter": {},
+        "reason": "Truy vấn dùng ngôn ngữ hội thoại và không nói trực tiếp ký túc xá; SV020 giới thiệu khu giặt đồ, nhà ăn và phòng ở."
+    },
+    {
+        "query_id": "Q018",
+        "query": "mai thi cần đem gì??? có được cầm điện thoại không",
+        "group": "noisy_hard",
+        "expected_item_ids": [
+            "SV008",
+            "SV007",
+            "SV006"
+        ],
+        "expected_top1_id": "SV008",
+        "suggested_filter": {},
+        "reason": "SV008 nhắc sinh viên mang thẻ hoặc giấy tờ tùy thân và không sử dụng điện thoại trong kỳ thi."
+    },
+    {
+        "query_id": "Q019",
+        "query": "muốn đi làm công ty hè, cần gửi CV ở đâu",
+        "group": "noisy_hard",
+        "expected_item_ids": [
+            "SV009",
+            "SV010"
+        ],
+        "expected_top1_id": "SV009",
+        "suggested_filter": {},
+        "reason": "Truy vấn không dùng từ thực tập nhưng mô tả chương trình làm việc tại doanh nghiệp mùa hè; SV009 yêu cầu nộp CV qua cổng việc làm."
+    },
+    {
+        "query_id": "Q020",
+        "query": "wifi thư viện không vào được help",
+        "group": "noisy_hard",
+        "expected_item_ids": [
+            "SV032",
+            "SV031"
+        ],
+        "expected_top1_id": "SV032",
+        "suggested_filter": {},
+        "reason": "SV032 hướng dẫn kết nối lại Wi-Fi tại thư viện khi không đăng nhập được; SV031 hỗ trợ kích hoạt email trường dùng để đăng nhập mạng."
+    }
+]

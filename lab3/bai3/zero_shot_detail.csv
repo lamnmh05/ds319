@@ -1,0 +1,260 @@
+﻿index,comment,gold,prediction,raw_output,valid_json,aspect_accuracy,exact_match,missing_aspects,extra_aspects
+0,Mình thấy cái này ngon mà vân tay nhạy hiệu năng mạnh mà pin thì hơi yếu nói chung là tốt 5 sao,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",True,0.75,False,['FEATURES'],[]
+1,Mới mua máy này.ok.chất.mượt như 1 số chỗ.chạy ok.tóm lại là mk săn thành công sau 1 tuần mong nó,"[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""}
+  ]
+}",True,0.3333333333333333,False,"['GENERAL', 'FEATURES']",[]
+2,"Mình mua được 25 ngay rồi. Nói thật mọi thứ rất tuyệt vời không thể chê vào đây được, nhưng cái gì cũng có khuyết điểm của nó cả A51 này có mỗi 1 cái là kết nối bluetooth vơi loa kéo là kém. Còn mòn mọi mặt là rất ko.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,True,[],[]
+3,Nói chung cũng được. Nhưng phần viết tin nhắn hơi bực bội một chút.không hiển thị đầy đủ ví dụ như dấu sắc huyền hỏi ngã nặng.phải nhấn và giữ mới có. Làm mất  thời gian quá,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'GENERAL', 'sentiment': 'Neutral'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,True,[],[]
+4,Điện thoại mình mới mua hôm qua hết pin sạc 7 tiếng mà không đầy pin  vậy mà nói sạc nhanh thua cái điện bình thường nữa nên nghĩ lại khi mua điện thoại này,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.5,False,['GENERAL'],[]
+5,Đã dùng được hơn năm và đã mất. Máy tốt nên kg nói về ưu điểm. Về khuyết điểm là . Vân tay khá tệ khi ra mồ hôi tay là kg mở được. Phải lau khô cả phím home. Cái này phải học hỏi binh đoàn android. Đã lên đến 20 chai mà không có mở khóa gương mặt. Về bảo mật thì tôi bị mất máy. Phải dùng ip mới tìm được ip và kg tìm được. Ai cg nói là nó biến thành cục gạch tôi không tin.,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.25,False,['GENERAL'],"['PERFORMANCE', 'SER&ACC']"
+6,Máy mua được hơn  một tháng  cập nhật phần mềm mới giờ  đđịnh vị cứ tắt mở hao pin nóng máy chán quá,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,True,[],[]
+7,Máy dùng cũng ok nhưng chơi game hơi dật .......................................,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Neutral'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.5,False,['GENERAL'],[]
+8,Mua sản phẩm về thường xuyên bị tình trạnh tự động gửi sms trừ tiền. Đã thử lấy sim mới lắp vào để không cũng tự bị trù tiền.,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.0,False,['PERFORMANCE'],['FEATURES']
+9,"Tốt sài mấy ngày đầu vẫn bình thường, pin trâu, với giá này thì dc vậy là tốt lắm r, cầm thấy chắc tay, phù hợp nhu cầu, đặc biệt là nhân viên phục vụ siêu tốt luôn","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""}
+  ]
+}",True,0.6,False,['GENERAL'],['DESIGN']
+10,"mình thấy kiểu dáng của ip11 cũng rất đẹp,giá tiền hợp lý trong bộ 3 ip,chỉ có màn hình là bị cắt giảm chưa hợp lý lắm.","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,True,[],[]
+11,Mới rước e nó về đc tuần nói chung khá ổn ...pin sài lặt vặt lướt web đc 2 ngày ... thiết kế đẹp ổn trong tầm giá cho 5*,"[{'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",True,1.0,False,[],[]
+12,"Mua đúng 1 tuần, hàng kém, đã trả lại chấp nhận lỗ 20% không muốn bình luận gì thêm.","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,True,[],[]
+13,điện thoại đẹp.camera ok pin ổn.nhân viên bán hàng vui vẻ nhiệt tình.mọi thứ điều ok,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Neutral""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",True,1.0,False,[],[]
+14,Mới ra mua thì ko có tặng gì .giờ lại có quà tặng . dùng thì đc tiếc ko có samsung pay vỏ bằng nhựa nên dễ bị trầy mặc dù đeo ốp còn mọi thứ đều ok..giá tàm này hơi mắc nói chubg thích là mua thui,"[{'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'PRICE', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Negative'}, {'aspect': 'FEATURES', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {""aspect"": ""PRICE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Neutral""}
+  ]
+}",True,0.6,False,['GENERAL'],['FEATURES']
+15,Sản phẩm dùng rất oki tôi rất hài lòng pin rất trâu và chụp ảnh rất nét và đẹp tôi đánh giá vivo s1pro là máy có tầm giá trung rất hợp lý chơi game tốt và chụp ảnh nét và máy vận hành mượt và tôi đánh giá IPhone vs sam sungs20 .utrall là 100 điểm thì tôi đánh giá vivo s1pro là 85 điểm,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",True,0.8,False,[],['GENERAL']
+16,"Nhanh hao pin, không làm gì cũng hao, làm sao để hiển thị thông báo trên màn hình khoá","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Neutral'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Neutral""}
+  ]
+}",True,0.3333333333333333,False,['PERFORMANCE'],['SCREEN']
+17,"Sạt thì nhanh nhưng pin cũg xài nhanh hêt
+Máy nhanh nóng
+Cảm ứng ko nhãy lăm chắc do xài cường lực
+- 3 cái nhược điểm mà mh đã xài máy trong 1 tháng qua,còn lại thì máy này xài rất ok.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",True,0.6,False,['FEATURES'],['SCREEN']
+18,Mình mới mua.Dùng 1 ngày thấy pin trâu.cũng mượt. Dùng ok. Dùng làm máy phụ cày game ngon . Còn thời gian sẽ trả lời về sau máy ntn .😃 tầm giá đó là ổn,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",True,1.0,False,[],[]
+19,Dạ cho em hỏi. 11 pro max sạc vào rất nóng máy. Xài bằng sạc dự phòng mua ở tgdd luôn. Đã thử lấy sạc sạc cho máy khác thì lại không nóng. Do dòng nay sạc nóng vậy hay sao ạ.,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,True,[],[]
+20,"Sử dụng được đúng 2 tháng. Bây giờ màn hình hay bị đơ ko thao tác được, phải tắt máy rồi mở lại mới thao tác đc tiếp tục trên màn hình. Tắt nguồn, khởi động lại vài chục lần rồi vẫn không ăn thua. Mong có hướng giải quyết","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.0,False,['PERFORMANCE'],['SCREEN']
+21,Ok mọi thứ. Nhưng k hiểu tại sao từ lúc mình mua máy tại tgdd về sạc 2h30p đầy. Sau 2 tháng sd thì h sạc tận 3h. Xin chỉ cách khắc phục ạ,"[{'aspect': 'BATTERY', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.5,False,['GENERAL'],[]
+22,"Vsmart active 3 rất ổn , giá cả tốt, chúc tập đoàn vingroup ngày càng vương cao, sản xuất nhiều sản phẩm thông minh hơn nữa.","[{'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",True,0.6666666666666666,False,['SER&ACC'],[]
+23,"máy ngon, mượt, không thấy đơ cảm ứng như mọi người đã nói trên này, pin tốt sạc nhanh nữa, mọi người yên tâm khi mua a70 này vì samsung biết lắng nghe người dùng nên thường xuyên cập nhật bản vá lỗi ...","[{'aspect': 'FEATURES', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""}
+  ]
+}",True,0.6,False,"['FEATURES', 'SER&ACC']",[]
+24,Mình đã xài 2  cái updat lên rồi loa hát rè như muốn đức cái màn nhỉ vậy đó kg đáng đồng tiền minh bỏ ra voi 14990 thua rồi,"[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","[{'aspect': 'SOUND', 'sentiment': 'Negative'}, {'aspect': 'PRICE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""SOUND"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.3333333333333333,False,['FEATURES'],['SOUND']
+25,"Sản phẩm không tốt máy chạy chậm nhiều lúc bị đơ ,mới mua chưa đc 1 tháng nhưng muốn đổi quá","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'GENERAL', 'sentiment': 'Negative'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.5,False,['GENERAL'],[]
+26,"Ko giống như trong ảnh mô tả, cảm biến vân tay ko giống như màu máy. 1 sao là đủ","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}]","[{'aspect': 'DESIGN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,True,[],[]
+27,Quá tuyệt vời. Camera chụp đêm ngày gì cũng quá tuyêt. Sắc nét. Cấu hình ổn. Mỏng nhẹ. Nói chung tổng quát thì ok vs tầm khúc giá ♥,"[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""},
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Neutral""}
+  ]
+}",True,1.0,True,[],[]
+28,"Bắt wifi quá kém luôn, nhiều khi muốn đập đt
+Chơi game thì kế wifi vẫn lag, dc cái dòng máy đẹp","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'DESIGN', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""DESIGN"", ""sentiment"": ""Positive""}
+  ]
+}",True,0.6666666666666666,False,['FEATURES'],[]
+29,"GPU A70 cao vậy mà bạn PUBG HDR dưới nhị. Còn tuy chọn hỗ trợ HD Ultra mà. Số hiệu nặng còn mảnh hồn cả snapdragon 710 một số mấy khác ngang ngửa 712 những tiến trình kèm hơn 710. Chỉ mới hơn 710 thời còn tes hiệu năng ngang ngửa được với 712 xiaomi, vivo,..thông số thì tốt, đấu đá thì tốt. Trại nghiệm lúc đầu tốt, sau thấy nạn. PUBG không còn mượt nữa dù là chơi HD...","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,False,[],[]
+30,"Chơi thì rất ổn cấu hình ổn cho giá tầm 3 triệu này nhưng một điều khiến tôi rất khó chịu khi sử dụng chiếc điện thoại này vì bắt wifi quá yếu mặc dù đã cập nhật phần mềm lên 10 mà vẫn bắt wifi rất yêu,mong nhà sx khắc phục lỗi này.","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}]","[{'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}, {'aspect': 'FEATURES', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""FEATURES"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,False,[],[]
+31,Mới mua mà k cài được app messenger vói nhaccuatui trong Ch đem đến hỏi nhân viên thì nhân viên cũng k biết xử lí,"[{'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'STORAGE', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Negative'}]","[{'aspect': 'GENERAL', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.0,False,"['STORAGE', 'PERFORMANCE', 'SER&ACC']",['GENERAL']
+32,"Mình nhận máy hôm 5/10, pin ổn, camera tạm, sóng 4g Viettel ngay trung tâm thành phố thì 2-3 vạch, màn hình thì như người bị viên gan b vàng vàng.nản","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'CAMERA', 'sentiment': 'Neutral'}, {'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Negative'}, {'aspect': 'SCREEN', 'sentiment': 'Negative'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.6,False,['FEATURES'],['PERFORMANCE']
+33,Cho mình hỏi mấy mình bị rơi như thế này sửa chữa bao nhiêu vậy ad..ad xem định giá giùm mình với....,[],[],"{
+  ""aspects"": []
+}",True,1.0,True,[],[]
+34,Có flat cũng như không đèn lên trước xong ms chụp chẳng nhìn thấy cái gì...còn về sau chưa bik,"[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","[{'aspect': 'CAMERA', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Negative""}
+  ]
+}",True,1.0,True,[],[]
+35,Tất cả đều Ok. Nhưng về khoảng sóng 4g thì rất tệ. Chơi game fps ping rất cao. Loa nghe rất to và rõ. Nhiệt độ máy cũng khá mát,"[{'aspect': 'FEATURES', 'sentiment': 'Neutral'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Negative'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Neutral'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Negative""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Neutral""}
+  ]
+}",True,0.4,False,['FEATURES'],"['BATTERY', 'SER&ACC']"
+36,Quá tốt pin trâu dụng thích 2 3 ngày ko cần sac máy mát cấu hình cho game khỏe OK,"[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""}
+  ]
+}",True,0.6666666666666666,False,['GENERAL'],[]
+37,"Chơi game bị nhảy cảm ứng, 1 ngón di chuyển 1 ngón ra kill, khi lướt ngón ra kill thì ngón di chuyển bị mất","[{'aspect': 'FEATURES', 'sentiment': 'Negative'}]","[{'aspect': 'SCREEN', 'sentiment': 'Negative'}]","{
+  ""aspects"": [
+    {""aspect"": ""SCREEN"", ""sentiment"": ""Negative""}
+  ]
+}",True,0.0,False,['FEATURES'],['SCREEN']
+38,"Sản phẩm rất tuyệt vời, nhân viên vui vẻ nhiệt tình, pin trâu, chơi game rất mượt.","[{'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'SER&ACC', 'sentiment': 'Positive'}, {'aspect': 'BATTERY', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""SER&ACC"", ""sentiment"": ""Positive""},
+    {""aspect"": ""BATTERY"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""}
+  ]
+}",True,1.0,True,[],[]
+39,"Sản phẩm mình mua dùng tốt không xảy ra lỗi như các bạn nói, chơi game tốt 9/10 camera thì cho 8/10 hoi tổng quan là 1 sản phẩm tốt trong tầm giá","[{'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Neutral'}, {'aspect': 'GENERAL', 'sentiment': 'Positive'}]","[{'aspect': 'GENERAL', 'sentiment': 'Positive'}, {'aspect': 'PERFORMANCE', 'sentiment': 'Positive'}, {'aspect': 'CAMERA', 'sentiment': 'Positive'}, {'aspect': 'PRICE', 'sentiment': 'Positive'}]","{
+  ""aspects"": [
+    {""aspect"": ""GENERAL"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PERFORMANCE"", ""sentiment"": ""Positive""},
+    {""aspect"": ""CAMERA"", ""sentiment"": ""Positive""},
+    {""aspect"": ""PRICE"", ""sentiment"": ""Positive""}
+  ]
+}",True,1.0,False,[],[]

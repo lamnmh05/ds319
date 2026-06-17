@@ -1,0 +1,6 @@
+﻿query_id,group,query,expected_top1_id,top1_id,top5_ids,hit@1,hit@5
+Q011,metadata_filter,video giới thiệu phòng ở và khu giặt đồ trong ký túc xá,SV020,SV020,"SV020, SV038",1,1
+Q012,metadata_filter,infographic của phòng khảo thí về cách xem lại điểm thi,SV026,SV026,SV026,1,1
+Q013,metadata_filter,bản ghi âm hướng dẫn tìm sách điện tử trong thư viện,SV017,SV017,SV017,1,1
+Q014,metadata_filter,thông báo của phòng công tác sinh viên về hỗ trợ tài chính sau tháng 8 năm 2026,SV027,SV027,SV027,1,1
+Q015,metadata_filter,thông báo học vụ có hạn đăng ký trong tháng 9 về đề tài tốt nghiệp,SV037,SV037,SV037,1,1

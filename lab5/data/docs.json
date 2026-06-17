@@ -1,0 +1,1202 @@
+[
+    {
+        "id": "SV001",
+        "title": "Hướng dẫn đăng ký học phần học kỳ 1",
+        "type": "document",
+        "extension": "pdf",
+        "category": "học vụ",
+        "date": "2026-07-15",
+        "desc": "Tài liệu hướng dẫn sinh viên đăng ký, hủy và điều chỉnh học phần trên cổng đào tạo.",
+        "textData": "Sinh viên đăng nhập cổng đào tạo, kiểm tra điều kiện tiên quyết và chọn lớp còn chỗ. Thời gian điều chỉnh học phần kết thúc vào ngày 2026-08-05.",
+        "transcript": "",
+        "people": [
+            "Cố vấn học tập"
+        ],
+        "organizations": [
+            "Phòng Đào tạo"
+        ],
+        "tags": [
+            "đăng ký học phần",
+            "học kỳ 1",
+            "hủy môn",
+            "điều chỉnh môn"
+        ],
+        "source": "phòng đào tạo",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Cổng đào tạo trực tuyến",
+            "priority": "cao",
+            "deadline": "2026-08-05"
+        }
+    },
+    {
+        "id": "SV002",
+        "title": "Thông báo thu học phí học kỳ 1",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "học phí",
+        "date": "2026-07-20",
+        "desc": "Thông báo thời gian và phương thức thanh toán học phí cho học kỳ mới.",
+        "textData": "Sinh viên thanh toán học phí qua cổng thanh toán trực tuyến hoặc ngân hàng liên kết. Sau hạn đóng, các học phần chưa hoàn tất nghĩa vụ tài chính có thể bị tạm khóa.",
+        "transcript": "",
+        "people": [
+            "Sinh viên toàn trường"
+        ],
+        "organizations": [
+            "Phòng Kế hoạch - Tài chính"
+        ],
+        "tags": [
+            "học phí",
+            "thanh toán",
+            "học kỳ 1",
+            "nghĩa vụ tài chính"
+        ],
+        "source": "phòng kế hoạch - tài chính",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Cổng thanh toán trực tuyến",
+            "priority": "cao",
+            "deadline": "2026-08-15"
+        }
+    },
+    {
+        "id": "SV003",
+        "title": "Giải đáp về lệ phí đào tạo",
+        "type": "faq",
+        "extension": "txt",
+        "category": "học phí",
+        "date": "2026-07-22",
+        "desc": "Các câu hỏi thường gặp về lệ phí đào tạo, khoản thu bổ sung và cách xem biên lai.",
+        "textData": "Lệ phí đào tạo được hiển thị theo từng học phần trên cổng sinh viên. Sinh viên có thể tải biên lai điện tử sau khi giao dịch được xác nhận.",
+        "transcript": "",
+        "people": [
+            "Nhân viên tài chính"
+        ],
+        "organizations": [
+            "Phòng Kế hoạch - Tài chính"
+        ],
+        "tags": [
+            "lệ phí đào tạo",
+            "biên lai",
+            "khoản thu",
+            "học phí"
+        ],
+        "source": "phòng kế hoạch - tài chính",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Cổng sinh viên",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV004",
+        "title": "Poster học bổng Khuyến khích học tập",
+        "type": "image",
+        "extension": "png",
+        "category": "học bổng",
+        "date": "2026-08-01",
+        "desc": "Poster giới thiệu điều kiện xét học bổng dành cho sinh viên có kết quả học tập và rèn luyện tốt.",
+        "textData": "",
+        "transcript": "",
+        "people": [
+            "Sinh viên chính quy"
+        ],
+        "organizations": [
+            "Phòng Công tác Sinh viên"
+        ],
+        "tags": [
+            "học bổng",
+            "khuyến khích học tập",
+            "điểm rèn luyện",
+            "thành tích"
+        ],
+        "source": "phòng công tác sinh viên",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Bảng tin sinh viên",
+            "priority": "cao",
+            "deadline": "2026-08-20"
+        }
+    },
+    {
+        "id": "SV005",
+        "title": "Video hướng dẫn nộp hồ sơ học bổng",
+        "type": "video",
+        "extension": "mp4",
+        "category": "học bổng",
+        "date": "2026-08-03",
+        "desc": "Video minh họa quy trình chuẩn bị và tải hồ sơ học bổng lên hệ thống.",
+        "textData": "",
+        "transcript": "Sinh viên chuẩn bị bảng điểm, minh chứng hoạt động và đơn đăng ký. Các tệp được tải lên mục Học bổng trên cổng sinh viên trước thời hạn.",
+        "people": [
+            "Chuyên viên hỗ trợ học bổng"
+        ],
+        "organizations": [
+            "Phòng Công tác Sinh viên"
+        ],
+        "tags": [
+            "nộp hồ sơ",
+            "học bổng",
+            "minh chứng",
+            "cổng sinh viên"
+        ],
+        "source": "phòng công tác sinh viên",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Kênh video sinh viên",
+            "priority": "cao",
+            "deadline": "2026-08-20"
+        }
+    },
+    {
+        "id": "SV006",
+        "title": "Kế hoạch kiểm tra cuối kỳ học kỳ hè",
+        "type": "document",
+        "extension": "pdf",
+        "category": "lịch thi",
+        "date": "2026-06-25",
+        "desc": "Kế hoạch tổ chức các bài kiểm tra cuối kỳ cho học kỳ hè.",
+        "textData": "Danh sách môn thi, ca thi và phòng thi được công bố theo từng khoa. Sinh viên phải kiểm tra lịch cá nhân và có mặt trước giờ thi 20 phút.",
+        "transcript": "",
+        "people": [
+            "Sinh viên học kỳ hè",
+            "Cán bộ coi thi"
+        ],
+        "organizations": [
+            "Phòng Khảo thí"
+        ],
+        "tags": [
+            "kiểm tra cuối kỳ",
+            "ca thi",
+            "phòng thi",
+            "học kỳ hè"
+        ],
+        "source": "phòng khảo thí",
+        "metadata": {
+            "semester": "2025-2026-Hè",
+            "location": "Các phòng học A và B",
+            "priority": "cao",
+            "deadline": "2026-07-01"
+        }
+    },
+    {
+        "id": "SV007",
+        "title": "Lịch thi học kỳ 2 cập nhật",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "lịch thi",
+        "date": "2026-04-28",
+        "desc": "Thông báo cập nhật lịch thi do thay đổi phòng thi của một số học phần.",
+        "textData": "Sinh viên xem lại lịch thi trên cổng đào tạo trước ngày thi. Những môn có thay đổi được đánh dấu bằng màu đỏ trong danh sách.",
+        "transcript": "",
+        "people": [
+            "Sinh viên dự thi"
+        ],
+        "organizations": [
+            "Phòng Khảo thí",
+            "Phòng Đào tạo"
+        ],
+        "tags": [
+            "lịch thi",
+            "đổi phòng thi",
+            "học kỳ 2",
+            "cập nhật"
+        ],
+        "source": "phòng khảo thí",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng đào tạo trực tuyến",
+            "priority": "khẩn"
+        }
+    },
+    {
+        "id": "SV008",
+        "title": "Audio lưu ý trước kỳ thi",
+        "type": "audio",
+        "extension": "mp3",
+        "category": "lịch thi",
+        "date": "2026-05-02",
+        "desc": "Bản tin âm thanh nhắc sinh viên chuẩn bị giấy tờ và tuân thủ quy chế thi.",
+        "textData": "",
+        "transcript": "Sinh viên mang theo thẻ sinh viên hoặc giấy tờ tùy thân hợp lệ. Không sử dụng điện thoại, tài liệu trái phép và phải có mặt đúng giờ.",
+        "people": [
+            "Cán bộ coi thi"
+        ],
+        "organizations": [
+            "Phòng Khảo thí"
+        ],
+        "tags": [
+            "quy chế thi",
+            "thẻ sinh viên",
+            "đúng giờ",
+            "kỳ thi"
+        ],
+        "source": "phòng khảo thí",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Hệ thống phát thanh nội bộ",
+            "priority": "cao"
+        }
+    },
+    {
+        "id": "SV009",
+        "title": "Chương trình internship doanh nghiệp mùa hè",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "thực tập",
+        "date": "2026-03-10",
+        "desc": "Thông báo tuyển sinh viên tham gia chương trình internship tại các doanh nghiệp công nghệ đối tác.",
+        "textData": "Chương trình dành cho sinh viên năm ba và năm tư có kiến thức lập trình cơ bản. Ứng viên nộp CV và bảng điểm qua cổng việc làm sinh viên.",
+        "transcript": "",
+        "people": [
+            "Sinh viên năm ba",
+            "Sinh viên năm tư"
+        ],
+        "organizations": [
+            "Khoa CNTT",
+            "Trung tâm Quan hệ Doanh nghiệp"
+        ],
+        "tags": [
+            "internship",
+            "doanh nghiệp",
+            "CV",
+            "thực tập hè"
+        ],
+        "source": "khoa CNTT",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng việc làm sinh viên",
+            "priority": "cao",
+            "deadline": "2026-03-31"
+        }
+    },
+    {
+        "id": "SV010",
+        "title": "Hướng dẫn đăng ký thực tập tốt nghiệp",
+        "type": "document",
+        "extension": "docx",
+        "category": "thực tập",
+        "date": "2026-02-20",
+        "desc": "Tài liệu quy định điều kiện, biểu mẫu và quy trình đăng ký thực tập tốt nghiệp.",
+        "textData": "Sinh viên cần hoàn thành số tín chỉ tối thiểu và được cố vấn học tập xác nhận. Hồ sơ gồm phiếu đăng ký, kế hoạch thực tập và thông tin đơn vị tiếp nhận.",
+        "transcript": "",
+        "people": [
+            "Cố vấn học tập",
+            "Giảng viên hướng dẫn"
+        ],
+        "organizations": [
+            "Khoa CNTT",
+            "Phòng Đào tạo"
+        ],
+        "tags": [
+            "thực tập",
+            "tốt nghiệp",
+            "biểu mẫu",
+            "đơn vị tiếp nhận"
+        ],
+        "source": "khoa CNTT",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Văn phòng khoa CNTT",
+            "priority": "cao",
+            "deadline": "2026-03-15"
+        }
+    },
+    {
+        "id": "SV011",
+        "title": "FAQ về báo cáo thực tập",
+        "type": "faq",
+        "extension": "txt",
+        "category": "thực tập",
+        "date": "2026-04-05",
+        "desc": "Giải đáp các câu hỏi thường gặp về cấu trúc báo cáo, nhật ký và xác nhận thực tập.",
+        "textData": "Báo cáo cần có phần giới thiệu đơn vị, công việc đã thực hiện, kết quả và tự đánh giá. Nhật ký phải có xác nhận định kỳ của người hướng dẫn tại doanh nghiệp.",
+        "transcript": "",
+        "people": [
+            "Giảng viên hướng dẫn",
+            "Người hướng dẫn doanh nghiệp"
+        ],
+        "organizations": [
+            "Khoa CNTT"
+        ],
+        "tags": [
+            "báo cáo thực tập",
+            "nhật ký",
+            "xác nhận",
+            "internship"
+        ],
+        "source": "khoa CNTT",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng học vụ khoa",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV012",
+        "title": "Ảnh sơ đồ ngày hội tuyển dụng",
+        "type": "image",
+        "extension": "jpg",
+        "category": "sự kiện",
+        "date": "2026-03-18",
+        "desc": "Sơ đồ các khu vực gian hàng doanh nghiệp, bàn tư vấn CV và khu phỏng vấn nhanh trong ngày hội việc làm.",
+        "textData": "",
+        "transcript": "",
+        "people": [
+            "Nhà tuyển dụng",
+            "Sinh viên tìm việc"
+        ],
+        "organizations": [
+            "Trung tâm Quan hệ Doanh nghiệp"
+        ],
+        "tags": [
+            "ngày hội việc làm",
+            "gian hàng",
+            "phỏng vấn",
+            "CV"
+        ],
+        "source": "trung tâm quan hệ doanh nghiệp",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Hội trường và sân trung tâm",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV013",
+        "title": "Video giới thiệu Câu lạc bộ Lập trình",
+        "type": "video",
+        "extension": "mp4",
+        "category": "câu lạc bộ",
+        "date": "2026-09-05",
+        "desc": "Video giới thiệu hoạt động học thuật, cuộc thi và dự án cộng đồng của Câu lạc bộ Lập trình.",
+        "textData": "",
+        "transcript": "Câu lạc bộ tổ chức sinh hoạt thuật toán hằng tuần, workshop phát triển phần mềm và các đội thi lập trình. Thành viên mới có thể đăng ký trực tuyến.",
+        "people": [
+            "Ban Chủ nhiệm Câu lạc bộ"
+        ],
+        "organizations": [
+            "Câu lạc bộ Lập trình",
+            "Khoa CNTT"
+        ],
+        "tags": [
+            "câu lạc bộ",
+            "lập trình",
+            "thuật toán",
+            "workshop"
+        ],
+        "source": "câu lạc bộ lập trình",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Phòng C203",
+            "priority": "trung bình",
+            "deadline": "2026-09-20"
+        }
+    },
+    {
+        "id": "SV014",
+        "title": "Thông báo tuyển thành viên đội truyền thông",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "câu lạc bộ",
+        "date": "2026-09-08",
+        "desc": "Tuyển sinh viên tham gia các nhóm thiết kế, nội dung, quay dựng và quản trị mạng xã hội.",
+        "textData": "Ứng viên điền biểu mẫu và gửi một sản phẩm mẫu phù hợp với vị trí đăng ký. Vòng trao đổi trực tiếp được tổ chức sau khi đóng đơn.",
+        "transcript": "",
+        "people": [
+            "Ban Truyền thông Sinh viên"
+        ],
+        "organizations": [
+            "Đoàn Thanh niên",
+            "Hội Sinh viên"
+        ],
+        "tags": [
+            "tuyển thành viên",
+            "truyền thông",
+            "thiết kế",
+            "quay dựng"
+        ],
+        "source": "hội sinh viên",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Văn phòng Hội Sinh viên",
+            "priority": "trung bình",
+            "deadline": "2026-09-25"
+        }
+    },
+    {
+        "id": "SV015",
+        "title": "FAQ mượn và gia hạn sách",
+        "type": "faq",
+        "extension": "txt",
+        "category": "thư viện",
+        "date": "2026-01-12",
+        "desc": "Giải đáp về số lượng sách được mượn, thời gian giữ sách và cách gia hạn trực tuyến.",
+        "textData": "Sinh viên có thể gia hạn sách nếu tài liệu chưa có người đặt trước. Việc gia hạn được thực hiện trên tài khoản thư viện trước ngày đến hạn.",
+        "transcript": "",
+        "people": [
+            "Thủ thư"
+        ],
+        "organizations": [
+            "Thư viện Trường"
+        ],
+        "tags": [
+            "mượn sách",
+            "gia hạn",
+            "tài khoản thư viện",
+            "đặt trước"
+        ],
+        "source": "thư viện",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng thư viện",
+            "priority": "thấp"
+        }
+    },
+    {
+        "id": "SV016",
+        "title": "Sơ đồ khu vực tự học thư viện",
+        "type": "image",
+        "extension": "png",
+        "category": "thư viện",
+        "date": "2026-01-15",
+        "desc": "Bản đồ chỉ dẫn khu tự học yên tĩnh, phòng thảo luận nhóm, quầy mượn trả và khu máy tính.",
+        "textData": "",
+        "transcript": "",
+        "people": [
+            "Sinh viên sử dụng thư viện"
+        ],
+        "organizations": [
+            "Thư viện Trường"
+        ],
+        "tags": [
+            "khu tự học",
+            "phòng thảo luận",
+            "quầy mượn trả",
+            "bản đồ thư viện"
+        ],
+        "source": "thư viện",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Tòa nhà Thư viện",
+            "priority": "thấp"
+        }
+    },
+    {
+        "id": "SV017",
+        "title": "Audio hướng dẫn tra cứu tài liệu số",
+        "type": "audio",
+        "extension": "mp3",
+        "category": "thư viện",
+        "date": "2026-01-18",
+        "desc": "Bản hướng dẫn bằng âm thanh về cách tìm sách điện tử, bài báo và luận văn trong thư viện số.",
+        "textData": "",
+        "transcript": "Người học đăng nhập bằng tài khoản sinh viên, nhập từ khóa hoặc tên tác giả và sử dụng bộ lọc năm xuất bản. Tài liệu được cấp phép có thể đọc trực tuyến hoặc tải về.",
+        "people": [
+            "Thủ thư hướng dẫn"
+        ],
+        "organizations": [
+            "Thư viện Trường"
+        ],
+        "tags": [
+            "thư viện số",
+            "sách điện tử",
+            "bài báo",
+            "tra cứu"
+        ],
+        "source": "thư viện",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng thư viện số",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV018",
+        "title": "Thông báo đăng ký nơi ở sinh viên",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "ký túc xá",
+        "date": "2026-07-01",
+        "desc": "Thông báo tiếp nhận hồ sơ đăng ký nơi ở sinh viên cho năm học mới.",
+        "textData": "Sinh viên có nhu cầu lưu trú điền đơn trực tuyến và tải minh chứng thuộc diện ưu tiên nếu có. Kết quả xét chỗ ở được công bố theo từng đợt.",
+        "transcript": "",
+        "people": [
+            "Sinh viên có nhu cầu lưu trú"
+        ],
+        "organizations": [
+            "Ban Quản lý Ký túc xá"
+        ],
+        "tags": [
+            "nơi ở sinh viên",
+            "đăng ký chỗ ở",
+            "lưu trú",
+            "ký túc xá"
+        ],
+        "source": "ban quản lý ký túc xá",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Cổng dịch vụ sinh viên",
+            "priority": "cao",
+            "deadline": "2026-07-25"
+        }
+    },
+    {
+        "id": "SV019",
+        "title": "Nội quy ký túc xá năm học mới",
+        "type": "document",
+        "extension": "pdf",
+        "category": "ký túc xá",
+        "date": "2026-07-05",
+        "desc": "Quy định về giờ ra vào, an toàn, vệ sinh và sử dụng thiết bị tại khu lưu trú.",
+        "textData": "Sinh viên phải tuân thủ giờ đóng mở cổng, giữ gìn tài sản chung và không tự ý sử dụng thiết bị công suất lớn. Khách đến thăm cần đăng ký tại quầy trực.",
+        "transcript": "",
+        "people": [
+            "Sinh viên nội trú",
+            "Nhân viên trực"
+        ],
+        "organizations": [
+            "Ban Quản lý Ký túc xá"
+        ],
+        "tags": [
+            "nội quy",
+            "giờ ra vào",
+            "an toàn",
+            "sinh viên nội trú"
+        ],
+        "source": "ban quản lý ký túc xá",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Khu ký túc xá",
+            "priority": "cao"
+        }
+    },
+    {
+        "id": "SV020",
+        "title": "Video tham quan khu lưu trú sinh viên",
+        "type": "video",
+        "extension": "mp4",
+        "category": "ký túc xá",
+        "date": "2026-07-08",
+        "desc": "Video giới thiệu phòng ở, khu giặt đồ, nhà ăn và không gian sinh hoạt chung của ký túc xá.",
+        "textData": "",
+        "transcript": "Khu lưu trú có phòng ở tiêu chuẩn, khu giặt sấy tự phục vụ, nhà ăn và phòng sinh hoạt chung. Sinh viên có thể đăng ký chỗ ở theo từng học kỳ.",
+        "people": [
+            "Nhân viên quản lý khu lưu trú"
+        ],
+        "organizations": [
+            "Ban Quản lý Ký túc xá"
+        ],
+        "tags": [
+            "khu lưu trú",
+            "phòng ở",
+            "nhà ăn",
+            "ký túc xá"
+        ],
+        "source": "ban quản lý ký túc xá",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Khu ký túc xá",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV021",
+        "title": "Thông báo hội thảo kỹ năng viết CV",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "sự kiện",
+        "date": "2026-03-22",
+        "desc": "Mời sinh viên tham dự hội thảo về cách trình bày CV và chuẩn bị phỏng vấn.",
+        "textData": "Diễn giả sẽ hướng dẫn chọn thông tin nổi bật, mô tả dự án và trả lời câu hỏi phỏng vấn. Sinh viên đăng ký trước để được nhận tài liệu thực hành.",
+        "transcript": "",
+        "people": [
+            "Chuyên gia tuyển dụng"
+        ],
+        "organizations": [
+            "Trung tâm Quan hệ Doanh nghiệp"
+        ],
+        "tags": [
+            "viết CV",
+            "phỏng vấn",
+            "kỹ năng nghề nghiệp",
+            "hội thảo"
+        ],
+        "source": "trung tâm quan hệ doanh nghiệp",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Hội trường B",
+            "priority": "trung bình",
+            "deadline": "2026-03-28"
+        }
+    },
+    {
+        "id": "SV022",
+        "title": "Video tổng kết ngày hội văn hóa",
+        "type": "video",
+        "extension": "mp4",
+        "category": "sự kiện",
+        "date": "2026-04-15",
+        "desc": "Video ghi lại các gian hàng ẩm thực, tiết mục biểu diễn và hoạt động giao lưu văn hóa.",
+        "textData": "",
+        "transcript": "Ngày hội có các gian hàng giới thiệu món ăn, trang phục và trò chơi truyền thống. Sinh viên quốc tế và sinh viên trong nước cùng tham gia biểu diễn.",
+        "people": [
+            "Sinh viên quốc tế",
+            "Đại diện các câu lạc bộ"
+        ],
+        "organizations": [
+            "Phòng Hợp tác Quốc tế",
+            "Hội Sinh viên"
+        ],
+        "tags": [
+            "ngày hội văn hóa",
+            "ẩm thực",
+            "biểu diễn",
+            "giao lưu"
+        ],
+        "source": "phòng hợp tác quốc tế",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Sân trung tâm",
+            "priority": "thấp"
+        }
+    },
+    {
+        "id": "SV023",
+        "title": "Thông báo bảo trì cổng sinh viên",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "học vụ",
+        "date": "2026-08-10",
+        "desc": "Cổng sinh viên tạm ngừng phục vụ để nâng cấp hệ thống đăng ký học phần.",
+        "textData": "Hệ thống dự kiến gián đoạn từ 22 giờ đến 2 giờ sáng hôm sau. Sinh viên nên hoàn tất thao tác quan trọng trước thời gian bảo trì.",
+        "transcript": "",
+        "people": [
+            "Người dùng cổng sinh viên"
+        ],
+        "organizations": [
+            "Trung tâm Công nghệ Thông tin"
+        ],
+        "tags": [
+            "bảo trì",
+            "cổng sinh viên",
+            "đăng ký học phần",
+            "gián đoạn"
+        ],
+        "source": "trung tâm công nghệ thông tin",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Hệ thống trực tuyến",
+            "priority": "cao"
+        }
+    },
+    {
+        "id": "SV024",
+        "title": "FAQ về xin xác nhận sinh viên",
+        "type": "faq",
+        "extension": "txt",
+        "category": "học vụ",
+        "date": "2026-02-01",
+        "desc": "Hướng dẫn yêu cầu giấy xác nhận đang học để bổ sung hồ sơ hành chính.",
+        "textData": "Sinh viên gửi yêu cầu trên cổng dịch vụ và chọn mục đích sử dụng. Bản điện tử được cấp sau khi hồ sơ được kiểm tra.",
+        "transcript": "",
+        "people": [
+            "Chuyên viên học vụ"
+        ],
+        "organizations": [
+            "Phòng Công tác Sinh viên"
+        ],
+        "tags": [
+            "xác nhận sinh viên",
+            "giấy tờ",
+            "hồ sơ hành chính",
+            "dịch vụ trực tuyến"
+        ],
+        "source": "phòng công tác sinh viên",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng dịch vụ sinh viên",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV025",
+        "title": "Biểu mẫu xin hoãn thi",
+        "type": "document",
+        "extension": "docx",
+        "category": "lịch thi",
+        "date": "2026-05-05",
+        "desc": "Biểu mẫu và hướng dẫn nộp đơn xin hoãn thi trong trường hợp có lý do chính đáng.",
+        "textData": "Sinh viên điền đầy đủ thông tin học phần, ca thi và lý do đề nghị. Đơn phải kèm minh chứng và được nộp trước hoặc ngay sau ngày thi theo quy định.",
+        "transcript": "",
+        "people": [
+            "Sinh viên dự thi",
+            "Cố vấn học tập"
+        ],
+        "organizations": [
+            "Phòng Khảo thí"
+        ],
+        "tags": [
+            "hoãn thi",
+            "biểu mẫu",
+            "minh chứng",
+            "ca thi"
+        ],
+        "source": "phòng khảo thí",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Phòng Khảo thí",
+            "priority": "cao"
+        }
+    },
+    {
+        "id": "SV026",
+        "title": "Infographic quy trình phúc khảo điểm thi",
+        "type": "image",
+        "extension": "jpg",
+        "category": "lịch thi",
+        "date": "2026-06-01",
+        "desc": "Infographic mô tả các bước gửi yêu cầu xem lại kết quả kiểm tra cuối kỳ và thời gian phản hồi.",
+        "textData": "",
+        "transcript": "",
+        "people": [
+            "Sinh viên yêu cầu phúc khảo"
+        ],
+        "organizations": [
+            "Phòng Khảo thí"
+        ],
+        "tags": [
+            "phúc khảo",
+            "điểm thi",
+            "kiểm tra cuối kỳ",
+            "kết quả"
+        ],
+        "source": "phòng khảo thí",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng khảo thí",
+            "priority": "cao",
+            "deadline": "2026-06-10"
+        }
+    },
+    {
+        "id": "SV027",
+        "title": "Thông báo hỗ trợ vay vốn học tập",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "học phí",
+        "date": "2026-08-12",
+        "desc": "Thông tin về hồ sơ xác nhận để sinh viên tiếp cận chương trình vay vốn phục vụ học tập.",
+        "textData": "Sinh viên thuộc diện có nhu cầu được hướng dẫn xin giấy xác nhận và chuẩn bị hồ sơ theo yêu cầu của đơn vị cho vay. Nhà trường không thu phí xác nhận.",
+        "transcript": "",
+        "people": [
+            "Sinh viên có nhu cầu vay vốn"
+        ],
+        "organizations": [
+            "Phòng Công tác Sinh viên"
+        ],
+        "tags": [
+            "vay vốn",
+            "hỗ trợ tài chính",
+            "học tập",
+            "xác nhận"
+        ],
+        "source": "phòng công tác sinh viên",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Cổng dịch vụ sinh viên",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV028",
+        "title": "FAQ hoàn trả khoản thu thừa",
+        "type": "faq",
+        "extension": "txt",
+        "category": "học phí",
+        "date": "2026-08-18",
+        "desc": "Giải đáp cách xử lý khi sinh viên đóng dư học phí hoặc thanh toán hai lần.",
+        "textData": "Khoản thu thừa được đối soát và có thể chuyển sang học kỳ sau hoặc hoàn trả theo yêu cầu. Sinh viên cần cung cấp mã giao dịch và thông tin tài khoản nhận tiền.",
+        "transcript": "",
+        "people": [
+            "Nhân viên đối soát"
+        ],
+        "organizations": [
+            "Phòng Kế hoạch - Tài chính"
+        ],
+        "tags": [
+            "thu thừa",
+            "hoàn tiền",
+            "học phí",
+            "mã giao dịch"
+        ],
+        "source": "phòng kế hoạch - tài chính",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Cổng hỗ trợ tài chính",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV029",
+        "title": "Thông báo cuộc thi ý tưởng khởi nghiệp",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "sự kiện",
+        "date": "2026-09-01",
+        "desc": "Phát động cuộc thi dành cho các nhóm sinh viên có ý tưởng sản phẩm hoặc dịch vụ mới.",
+        "textData": "Mỗi nhóm nộp bản mô tả vấn đề, giải pháp, khách hàng mục tiêu và kế hoạch thử nghiệm. Các đội vào vòng trong sẽ được cố vấn hoàn thiện mô hình.",
+        "transcript": "",
+        "people": [
+            "Sinh viên khởi nghiệp",
+            "Cố vấn doanh nghiệp"
+        ],
+        "organizations": [
+            "Trung tâm Đổi mới Sáng tạo"
+        ],
+        "tags": [
+            "khởi nghiệp",
+            "ý tưởng",
+            "đổi mới sáng tạo",
+            "cuộc thi"
+        ],
+        "source": "trung tâm đổi mới sáng tạo",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Cổng cuộc thi sinh viên",
+            "priority": "cao",
+            "deadline": "2026-09-30"
+        }
+    },
+    {
+        "id": "SV030",
+        "title": "Audio giới thiệu chương trình trao đổi sinh viên",
+        "type": "audio",
+        "extension": "mp3",
+        "category": "học bổng",
+        "date": "2026-02-15",
+        "desc": "Bản tin âm thanh giới thiệu cơ hội học tập một học kỳ tại trường đối tác.",
+        "textData": "",
+        "transcript": "Chương trình trao đổi yêu cầu kết quả học tập tốt, ngoại ngữ phù hợp và kế hoạch học tập rõ ràng. Một số suất hỗ trợ chi phí được xét cùng hồ sơ.",
+        "people": [
+            "Điều phối viên trao đổi sinh viên"
+        ],
+        "organizations": [
+            "Phòng Hợp tác Quốc tế"
+        ],
+        "tags": [
+            "trao đổi sinh viên",
+            "hỗ trợ chi phí",
+            "ngoại ngữ",
+            "học bổng"
+        ],
+        "source": "phòng hợp tác quốc tế",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Phòng Hợp tác Quốc tế",
+            "priority": "cao",
+            "deadline": "2026-03-10"
+        }
+    },
+    {
+        "id": "SV031",
+        "title": "Tài liệu hướng dẫn sử dụng email trường",
+        "type": "document",
+        "extension": "pdf",
+        "category": "học vụ",
+        "date": "2026-08-25",
+        "desc": "Hướng dẫn kích hoạt email trường, đổi mật khẩu và sử dụng tài khoản để truy cập dịch vụ học tập.",
+        "textData": "Sinh viên kích hoạt tài khoản bằng mã số sinh viên và mã xác minh. Email trường được dùng để nhận thông báo học vụ và đăng nhập các hệ thống được cấp phép.",
+        "transcript": "",
+        "people": [
+            "Sinh viên mới"
+        ],
+        "organizations": [
+            "Trung tâm Công nghệ Thông tin"
+        ],
+        "tags": [
+            "email trường",
+            "kích hoạt tài khoản",
+            "mật khẩu",
+            "sinh viên mới"
+        ],
+        "source": "trung tâm công nghệ thông tin",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Cổng hỗ trợ CNTT",
+            "priority": "cao"
+        }
+    },
+    {
+        "id": "SV032",
+        "title": "Video hướng dẫn kết nối Wi-Fi khuôn viên",
+        "type": "video",
+        "extension": "mp4",
+        "category": "thư viện",
+        "date": "2026-08-27",
+        "desc": "Video hướng dẫn đăng nhập mạng Wi-Fi dành cho sinh viên tại thư viện và khu học tập.",
+        "textData": "",
+        "transcript": "Chọn mạng Wi-Fi sinh viên, nhập email trường và mật khẩu hiện tại. Nếu không kết nối được, hãy quên mạng cũ rồi đăng nhập lại.",
+        "people": [
+            "Kỹ thuật viên hỗ trợ"
+        ],
+        "organizations": [
+            "Trung tâm Công nghệ Thông tin",
+            "Thư viện Trường"
+        ],
+        "tags": [
+            "Wi-Fi",
+            "email trường",
+            "kết nối mạng",
+            "thư viện"
+        ],
+        "source": "trung tâm công nghệ thông tin",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Thư viện và khu học tập",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV033",
+        "title": "Thông báo khám sức khỏe đầu khóa",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "sự kiện",
+        "date": "2026-09-03",
+        "desc": "Lịch khám sức khỏe dành cho sinh viên khóa mới theo từng lớp.",
+        "textData": "Sinh viên đến đúng khung giờ, mang theo thẻ sinh viên tạm thời và phiếu thông tin sức khỏe. Trường hợp vắng mặt cần đăng ký lịch bổ sung.",
+        "transcript": "",
+        "people": [
+            "Sinh viên khóa mới",
+            "Nhân viên y tế"
+        ],
+        "organizations": [
+            "Trạm Y tế Trường",
+            "Phòng Công tác Sinh viên"
+        ],
+        "tags": [
+            "khám sức khỏe",
+            "đầu khóa",
+            "sinh viên mới",
+            "lịch khám"
+        ],
+        "source": "trạm y tế trường",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Khu Y tế",
+            "priority": "cao",
+            "deadline": "2026-09-12"
+        }
+    },
+    {
+        "id": "SV034",
+        "title": "Infographic phòng tránh lừa đảo trực tuyến",
+        "type": "image",
+        "extension": "png",
+        "category": "sự kiện",
+        "date": "2026-03-05",
+        "desc": "Infographic cảnh báo các hình thức giả mạo học bổng, việc làm và yêu cầu chuyển tiền qua mạng.",
+        "textData": "",
+        "transcript": "",
+        "people": [
+            "Sinh viên sử dụng mạng xã hội"
+        ],
+        "organizations": [
+            "Trung tâm Công nghệ Thông tin",
+            "Phòng Công tác Sinh viên"
+        ],
+        "tags": [
+            "lừa đảo trực tuyến",
+            "giả mạo",
+            "an toàn thông tin",
+            "chuyển tiền"
+        ],
+        "source": "trung tâm công nghệ thông tin",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng thông tin sinh viên",
+            "priority": "cao"
+        }
+    },
+    {
+        "id": "SV035",
+        "title": "FAQ cấp lại thẻ sinh viên",
+        "type": "faq",
+        "extension": "txt",
+        "category": "học vụ",
+        "date": "2026-01-25",
+        "desc": "Giải đáp quy trình báo mất, nộp lệ phí và nhận lại thẻ sinh viên.",
+        "textData": "Sinh viên khai báo mất thẻ trên cổng dịch vụ và nộp yêu cầu cấp lại. Trong thời gian chờ, có thể sử dụng giấy xác nhận điện tử khi cần.",
+        "transcript": "",
+        "people": [
+            "Chuyên viên hỗ trợ sinh viên"
+        ],
+        "organizations": [
+            "Phòng Công tác Sinh viên"
+        ],
+        "tags": [
+            "mất thẻ",
+            "cấp lại thẻ",
+            "lệ phí",
+            "xác nhận điện tử"
+        ],
+        "source": "phòng công tác sinh viên",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng dịch vụ sinh viên",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV036",
+        "title": "Tài liệu quy định xét tốt nghiệp",
+        "type": "document",
+        "extension": "pdf",
+        "category": "học vụ",
+        "date": "2026-05-20",
+        "desc": "Quy định về tín chỉ tích lũy, chuẩn đầu ra và thủ tục xét công nhận tốt nghiệp.",
+        "textData": "Sinh viên phải hoàn thành chương trình đào tạo, đạt chuẩn ngoại ngữ và không còn nghĩa vụ tài chính. Hồ sơ được rà soát theo đợt trước khi hội đồng xét tốt nghiệp.",
+        "transcript": "",
+        "people": [
+            "Sinh viên năm cuối",
+            "Hội đồng xét tốt nghiệp"
+        ],
+        "organizations": [
+            "Phòng Đào tạo"
+        ],
+        "tags": [
+            "xét tốt nghiệp",
+            "tín chỉ",
+            "chuẩn đầu ra",
+            "nghĩa vụ tài chính"
+        ],
+        "source": "phòng đào tạo",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Cổng đào tạo trực tuyến",
+            "priority": "cao",
+            "deadline": "2026-06-05"
+        }
+    },
+    {
+        "id": "SV037",
+        "title": "Thông báo đăng ký đề tài khóa luận",
+        "type": "announcement",
+        "extension": "txt",
+        "category": "học vụ",
+        "date": "2026-08-30",
+        "desc": "Thông báo danh sách đề tài và quy trình đăng ký khóa luận tốt nghiệp tại Khoa CNTT.",
+        "textData": "Sinh viên xem mô tả đề tài, liên hệ giảng viên dự kiến hướng dẫn và nộp nguyện vọng trên hệ thống. Khoa sẽ phân công dựa trên điều kiện học tập và số lượng đăng ký.",
+        "transcript": "",
+        "people": [
+            "Sinh viên năm cuối",
+            "Giảng viên hướng dẫn"
+        ],
+        "organizations": [
+            "Khoa CNTT"
+        ],
+        "tags": [
+            "khóa luận",
+            "đề tài",
+            "giảng viên hướng dẫn",
+            "đăng ký"
+        ],
+        "source": "khoa CNTT",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Cổng học vụ khoa",
+            "priority": "cao",
+            "deadline": "2026-09-15"
+        }
+    },
+    {
+        "id": "SV038",
+        "title": "Video hướng dẫn sơ tán khi có sự cố",
+        "type": "video",
+        "extension": "mp4",
+        "category": "ký túc xá",
+        "date": "2026-07-12",
+        "desc": "Video mô phỏng đường thoát hiểm và điểm tập kết dành cho sinh viên ở khu lưu trú.",
+        "textData": "",
+        "transcript": "Khi có báo động, sinh viên rời phòng theo lối thoát hiểm gần nhất, không sử dụng thang máy và di chuyển đến điểm tập kết. Làm theo hướng dẫn của nhân viên an toàn.",
+        "people": [
+            "Nhân viên an toàn",
+            "Sinh viên nội trú"
+        ],
+        "organizations": [
+            "Ban Quản lý Ký túc xá"
+        ],
+        "tags": [
+            "sơ tán",
+            "thoát hiểm",
+            "điểm tập kết",
+            "khu lưu trú"
+        ],
+        "source": "ban quản lý ký túc xá",
+        "metadata": {
+            "semester": "2026-2027-1",
+            "location": "Khu ký túc xá",
+            "priority": "khẩn"
+        }
+    },
+    {
+        "id": "SV039",
+        "title": "Audio tư vấn cân bằng học tập và công việc",
+        "type": "audio",
+        "extension": "mp3",
+        "category": "học vụ",
+        "date": "2026-03-12",
+        "desc": "Chương trình tư vấn giúp sinh viên sắp xếp thời gian giữa việc học, làm thêm và nghỉ ngơi.",
+        "textData": "",
+        "transcript": "Sinh viên nên lập kế hoạch tuần, ưu tiên thời hạn học tập và giới hạn số giờ làm thêm. Khi quá tải, hãy trao đổi với cố vấn học tập hoặc bộ phận hỗ trợ.",
+        "people": [
+            "Chuyên viên tư vấn",
+            "Cố vấn học tập"
+        ],
+        "organizations": [
+            "Trung tâm Hỗ trợ Sinh viên"
+        ],
+        "tags": [
+            "cân bằng",
+            "học tập",
+            "làm thêm",
+            "quản lý thời gian"
+        ],
+        "source": "trung tâm hỗ trợ sinh viên",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Kênh phát thanh sinh viên",
+            "priority": "trung bình"
+        }
+    },
+    {
+        "id": "SV040",
+        "title": "FAQ đăng ký phòng học nhóm",
+        "type": "faq",
+        "extension": "txt",
+        "category": "thư viện",
+        "date": "2026-02-10",
+        "desc": "Hướng dẫn đặt phòng học nhóm, thời lượng sử dụng và quy định hủy lịch.",
+        "textData": "Mỗi nhóm đặt phòng qua cổng thư viện và xác nhận trước giờ sử dụng. Lịch không được xác nhận có thể tự động hủy để nhường cho nhóm khác.",
+        "transcript": "",
+        "people": [
+            "Sinh viên học nhóm"
+        ],
+        "organizations": [
+            "Thư viện Trường"
+        ],
+        "tags": [
+            "phòng học nhóm",
+            "đặt phòng",
+            "hủy lịch",
+            "thư viện"
+        ],
+        "source": "thư viện",
+        "metadata": {
+            "semester": "2025-2026-2",
+            "location": "Tầng 3 Thư viện",
+            "priority": "thấp"
+        }
+    }
+]
